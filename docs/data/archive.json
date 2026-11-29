@@ -1,8 +1,856 @@
 {
   "schema_version": 4,
-  "last_checked": "2026-11-29T02:07:12+00:00",
+  "last_checked": "2026-11-29T10:25:38+00:00",
   "mode": "full_text",
   "articles": [
+    {
+      "id": "f9a418b877d8786f",
+      "title": "VIGO Photonics podsumowuje III kwartał 2026: kontynuacja dynamicznego wzrostu przychodów, wyników oraz portfela zamówień",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261129/vigo-photonics-podsumowuje-iii-kwartal-2026-kontynuacja-dynamicznego-wzrostu",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-11-29T10:25:38+00:00",
+      "body": [
+        {
+          "type": "heading",
+          "text": "Komunikat od Vigo Photonics SA"
+        },
+        {
+          "type": "paragraph",
+          "text": "VIGO Photonics S.A. (WSE: VGO), globalny technologiczny producent zaawansowanych fotonicznych detektorów i modułów detekcyjnych średniej podczerwieni oraz materiałów półprzewodnikowych opublikował wyniki finansowe za III kwartał i 9 miesięcy 2026."
+        },
+        {
+          "type": "paragraph",
+          "text": "Po 9 miesiącach 2026 skonsolidowane przychody VIGO Photonics wyniosły 88,5 mln zł (+34,8% r/r), skorygowana EBITDA 17,3 mln zł (x3 r/r), a skorygowany zysk netto wyniósł 5 mln zł (w porównaniu do -1,7 mln zł rok wcześniej). Skorygowany zysk netto stanowi sumę wyniku netto, podatku odroczonego oraz zdarzeń jednorazowych (w tym kosztów operacyjnych związanych z akwizycją aktywów InfraRed Associates, sfinalizowaną w marcu 2026)."
+        },
+        {
+          "type": "paragraph",
+          "text": "W samym III kwartale 2026 roku skonsolidowane przychody VIGO Photonics wyniosły 34,5 mln zł (+29,4% r/r), skorygowana EBITDA 6,1 mln zł (+118% r/r), a skorygowany zysk netto 1,7 mln zł (w porównaniu do straty 0,3 mln zł w III kwartale 2025)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wartość sprzedaży detektorów i modułów detekcyjnych po 9 miesiącach 2026 wyniosła 81,2 mln zł (+35% r/r), a materiałów półprzewodnikowych 7,3 mln zł (+30% r/r). W ujęciu segmentowym w tym okresie segment przemysłowy wygenerował 48,5 mln zł (+76% r/r) przychodów, a segment wojskowy 16,7 mln zł (-5% r/r). Z kolei sprzedaż w segmencie transportowym wyniosła 11,3 mln zł (+28% r/r)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wartość nowych zamówień (order intake) na koniec października 2026 wynosiła 124,8 mln zł (+38% r/r) i była już wyższa o 23% niż wartość nowych zamówień z całego 2025 roku (101,4 mln zł). Łączny backlog (obejmujący kontrakty oraz backlog nowych zamówień) wyniósł na koniec października 2026 87,4 mln zł i był wyższy w ujęciu r/r o 74%. Wartość podawanego backlogu nie uwzględnia zamówień i kontraktów dla zakładu w Stuart, przejętego przez Vigo Photonics Corp. od InfraRed Associates."
+        },
+        {
+          "type": "paragraph",
+          "text": "III kwartał to kolejny okres, w którym silny portfel zamówień, backlog oraz kontrybucja wyników amerykańskiej spółki napędzają dynamiczny wzrost przychodów i zysków. Po 9 miesiącach, po odjęciu jednorazowych kosztów, związanych z akwizycją zanotowaliśmy trzykrotny wzrost zysku EBITDA w ujęciu rok do roku. Kolejne rekordy bije nasz portfel zamówień – na koniec października wyniósł on prawie 125 mln zł, co oznacza wzrost o 38% w ujęciu rok do roku i wynik wyższy już o 23% niż w całym 2025 roku. Zgodnie z tym co komunikowaliśmy w poprzednim kwartale, koszty ogólnego zarządu i sprzedaży utrzymują się na stabilnym poziomie, a w III kwartale ich relacja do przychodów była znacząco niższa – zarówno w porównaniu z I kwartałem br., jak i rok do roku. Przewidujemy, że w nadchodzących kwartałach, udział tych kosztów będzie utrzymywał się na stabilnym poziomie – mówi Adam Piotrowski, prezes zarządu VIGO Photonics."
+        },
+        {
+          "type": "paragraph",
+          "text": "W ujęciu geograficznym, po 9 miesiącach 2026 sprzedaż na rynkach europejskich utrzymywała się na stabilnym poziomie rok do roku, a sprzedaż w Polsce (segment wojskowy) wzrosła o 16% r/r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sprzedaż na rynku amerykańskim zwiększyła się trzykrotnie w porównaniu do 9 miesięcy 2025 roku. W strukturze sprzedaży VIGO za 9 miesięcy 2026 rynek europejski odpowiadał za 37%, amerykański za 25%, a Polski za 16% sprzedaży łącznie."
+        },
+        {
+          "type": "paragraph",
+          "text": "W lipcu br. VIGO Photonics zostało wpisane na listę podmiotów objętych zakazem eksportu z Chin towarów typu dual-use. W ocenie zarządu, na chwilę obecną, decyzja ta nie ma krytycznego znaczenia dla spółki, w tym na przychody i zyski core-businessu, czyli produkcji i sprzedaży detektorów oraz modułów podczerwieni, a także na planowane przychody i zyski z produkcji i sprzedaży matryc podczerwieni. Decyzja Ministerstwa Handlu ChRL może mieć wpływ jedynie na segment materiałów półprzewodnikowych (8,8% przychodów VIGO w 2025 roku) – spółka ma ograniczony dostęp do podłoży InP niezbędnych do wolumenowych produkcji warstw półprzewodnikowych. Spółka posiada alternatywnego dostawcę tych podłoży, ulokowanego w Europie, jednak dostawca posiada ograniczone moce produkcyjne."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisanie Spółki na chińską listę sankcji wprowadziło pewne utrudnienia do działalności operacyjnej, zwłaszcza wymusiło konieczność zmiany niektórych dostawców, a także spowodowało kilkuprocentowy wzrost kosztów materiałów, co nie będzie miało znaczącego wpływu na wyniki operacyjne. Natomiast sankcje te nie mają znaczącego wpływu na rozwój biznesu – w tym roku spodziewamy się rekordowych wyników zarówno w segmencie materiałów półprzewodnikowych, jak i w segmencie detektorów. W ujęciu geograficznym znacząco poprawimy sprzedaż na rynku amerykańskim, a zwłaszcza azjatyckim. Paradoksalnie, wpisanie VIGO na listę sankcji mogło przyczynić się do zwiększenia rozpoznawalności Spółki - mówi Łukasz Piekarski, członek zarządu VIGO Photonics."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pozyskanie finansowania na uruchomienie produkcji matryc dla wojska"
+        },
+        {
+          "type": "paragraph",
+          "text": "VIGO Photonics konsekwentnie realizuje strategię umacniania pozycji w sektorze obronnym. Spółka pozyskała w lipcu br. ok. 63 mln zł w drodze emisji akcji serii G, co pozwoli na sfinansowanie uruchomienia pełnoskalowej produkcji matryc podczerwieni – technologii, która obok projektów amunicyjnych, będzie kluczowym elementem systemów wizyjnych w najnowocześniejszych pojazdach polskiej armii."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pozyskane środki w pierwszej kolejności przeznaczymy na zakup specjalistycznego wyposażenia linii produkcyjnej do produkcji chłodzonych matryc podczerwieni, a także sfinalizowanie transferu technologii od naszych partnerów. Inwestycja pozwoli nam na skokowe zwiększenie mocy produkcyjnych. Zgodnie z naszym harmonogramem, rozpoczęliśmy już zakup maszyn i wyposażenia. Spółka dostarczyła do PCO testową serię matryc MWIR i obecnie klient przeprowadza wymagane testy kwalifikacyjne produktu. Po ich zakończeniu spodziewamy się pierwszych seryjnych zamówień. Zakończenie budowy linii produkcyjnej oraz osiągnięcie pełnych mocy operacyjnych planowane jest na 2027 rok – mówi Adam Piotrowski."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wydarzenia branżowe"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wrzesień br. był dla Spółki również okresem intensywnej aktywności promocyjnej. Zespół VIGO wziął udział w 8 wydarzeniach branżowych na 3 kontynentach (w Europie, Azji oraz Ameryce Północnej), prezentując nasze technologie i nawiązując nowe relacje biznesowe. Jednym z kluczowych wydarzeń był Międzynarodowy Salon Przemysłu Obronnego (MSPO). Na stoisku spółki odwiedzający mieli okazję zobaczyć działającą chłodzoną matrycę podczerwieni, zintegrowaną z kamerą termowizyjną. Dużym zainteresowaniem cieszył się także demonstrator FIREMAN, który wykorzystując 32-elementowy moduł wykrywał płomień zapalniczki a następnie gasił go podmuchem powietrza. Podczas targów spółka podpisała list intencyjny z Polskim Pierścieniem Amunicyjnym dotyczący współpracy w obszarze precyzyjnej i inteligentnej amunicji artyleryjskiej oraz rozwoju systemów optoelektronicznych przeznaczonych dla dronów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zrealizowane wydarzenia branżowe w 2026:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Arizona Photonics Days 2026 (USA)"
+        },
+        {
+          "type": "paragraph",
+          "text": "PIC Summit USA 2026 (USA)"
+        },
+        {
+          "type": "paragraph",
+          "text": "SPIE Photonics West 2026 (USA)"
+        },
+        {
+          "type": "paragraph",
+          "text": "OPTRO2026 (Francja)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Loitering Munition Systems Summit (USA)"
+        },
+        {
+          "type": "paragraph",
+          "text": "EPIC Technology Meeting on Integrated Photonics and Packaging at PHIX (Holandia)"
+        },
+        {
+          "type": "paragraph",
+          "text": "SpaceShield Summit 2026 (Polska)"
+        },
+        {
+          "type": "paragraph",
+          "text": "EPIC Technology Meeting on Photonics for Defense (Francja)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Belgian‑Polish Space4Defence Event (Polska)"
+        },
+        {
+          "type": "paragraph",
+          "text": "SPIE Photonics Europe (Francja)"
+        },
+        {
+          "type": "paragraph",
+          "text": "SAHA Expo (Turcja)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hardware Forum (Łódź)"
+        },
+        {
+          "type": "paragraph",
+          "text": "5th Polish Economic & Technology Forum in Switzerland (Szwajcaria)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Forum Nauki i Biznesu: innowacje, granty, dual use (Rzeszów)"
+        },
+        {
+          "type": "paragraph",
+          "text": "QSIP 2026 (Francja)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Eurosatory 2026 (Francja)"
+        },
+        {
+          "type": "paragraph",
+          "text": "SMD Symposium (USA)"
+        },
+        {
+          "type": "paragraph",
+          "text": "SEMICON Taiwan (Taiwan)"
+        },
+        {
+          "type": "paragraph",
+          "text": "MSPO (Polska)"
+        },
+        {
+          "type": "paragraph",
+          "text": "CIOE (Chiny)"
+        },
+        {
+          "type": "paragraph",
+          "text": "FLAIR (Francja)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sympozjum Techniki Laserowej (Polska)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Polish Photonics and Optics in Thuringia (Niemcy)"
+        },
+        {
+          "type": "paragraph",
+          "text": "SEMICON West (USA)"
+        },
+        {
+          "type": "heading",
+          "text": "AUSA (USA)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Photonics Days Berlin (Niemcy)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Polish-Indian Business Forum (Indie)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Swiss-Polish Networking Event (Polska)"
+        },
+        {
+          "type": "paragraph",
+          "text": "VIGO Photonics S.A. (WSE: VGO) to globalny producent wysoko technologicznych rozwiązań - najbardziej zaawansowanych fotonicznych detektorów średniej podczerwieni, modułów im dedykowanych oraz materiałów półprzewodnikowych. Innowacyjne urządzenia znalazły uznanie i zastosowanie u licznych międzynarodowych klientów z branży przemysłowej i transportowej, ochrony środowiska, medycyny, obrony i bezpieczeństwa. Jakość detektorów VIGO Photonics została potwierdzona także podczas misji NASA na Marsie (m.in. w łaziku Curiosity) i wykryciu przez nie śladów metanu na tej planecie."
+        },
+        {
+          "type": "paragraph",
+          "text": "VIGO Photonics z powodzeniem rozwija działalność w zakresie produkcji materiałów półprzewodnikowych. W tym celu Spółka udoskonaliła i wykorzystuje technikę epitaksji (nakładania warstw wybranych kryształów na podłoże krystaliczne) z użyciem pierwiastków z grup III-V układu okresowego. W swojej strategii rozwoju VIGO Photonics zamierza dostarczać na globalny rynek fotoniczne układy scalone PIC (ang. Photonic Integrated Circuits) oparte na wytworzonych w ten sposób półprzewodnikach. Układy te znajdą liczne zastosowania w branży elektroniki konsumenckiej. Celem Spółki jest także osiągnięcie pozycji lidera na rodzącym się europejskim rynku chipów krzemowych."
+        },
+        {
+          "type": "paragraph",
+          "text": "VIGO Photonics (d. VIGO System) rozpoczęła działalność w 1987 roku, a od 2014 roku jest notowana na głównym rynku Giełdy Papierów Wartościowych w Warszawie. VIGO Photonics ma siedzibę w Ożarowie Mazowieckim i posiada spółkę zależną w Stanach Zjednoczonych. Spółka zatrudnia ok. 200 wysokiej klasy specjalistów i naukowców. W sierpniu 2022 Spółka zmieniła nazwę na VIGO Photonics, wcześniej znana była pod nazwą VIGO System."
+        },
+        {
+          "type": "paragraph",
+          "text": "Źródło: Vigo Photonics SA"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "29.11.2026 09:55",
+      "content_sha256": "bfb852ba0f22c7891be3bdc5a372ef541f2b286ddd82289a5efc0138fd635bcc",
+      "date": "2026-11-29",
+      "saved_at": "2026-11-29T10:25:38+00:00",
+      "content_checked_at": "2026-11-29T10:25:38+00:00",
+      "published_time": "09:55",
+      "published_at": "2026-11-29T09:55+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "VIGO Photonics S.A. (WSE: VGO), globalny technologiczny producent zaawansowanych fotonicznych detektorów i modułów detekcyjnych średniej podczerwieni oraz materiałów półprzewodnikowych opublikował wyniki finansowe za III kwartał i 9 miesięcy 2026.",
+          "Po 9 miesiącach 2026 skonsolidowane przychody VIGO Photonics wyniosły 88,5 mln zł (+34,8% r/r), skorygowana EBITDA 17,3 mln zł (x3 r/r), a skorygowany zysk netto wyniósł 5 mln zł (w porównaniu do -1,7 mln zł rok wcześniej).",
+          "W samym III kwartale 2026 roku skonsolidowane przychody VIGO Photonics wyniosły 34,5 mln zł (+29,4% r/r), skorygowana EBITDA 6,1 mln zł (+118% r/r), a skorygowany zysk netto 1,7 mln zł (w porównaniu do straty 0,3 mln zł w III kwartale 2025)."
+        ],
+        "interest_score": 67,
+        "impact_score": 52,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "VIGO Photonics S.A. (WSE: VGO), globalny technologiczny producent zaawansowanych fotonicznych detektorów i modułów detekcyjnych średniej podczerwieni oraz materiałów półprzewodnikowych opublikował wyniki finansowe za III kwartał i 9 miesięcy 2026."
+          },
+          {
+            "factor": "Zmiana kapitału lub wypłaty",
+            "excerpt": "Skorygowany zysk netto stanowi sumę wyniku netto, podatku odroczonego oraz zdarzeń jednorazowych (w tym kosztów operacyjnych związanych z akwizycją aktywów InfraRed Associates, sfinalizowaną w marcu 2026)."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "bfb852ba0f22c7891be3bdc5a372ef541f2b286ddd82289a5efc0138fd635bcc"
+      }
+    },
+    {
+      "id": "be233846a1e31acc",
+      "title": "Esotiq & Henderson poprawia rentowność. Zysk netto w III kwartale wyższy o około 37%",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261129/esotiq-henderson-poprawia-rentownosc-zysk-netto-w-iii-kwartale-wyzszy-o-okolo",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-11-29T10:25:38+00:00",
+      "body": [
+        {
+          "type": "heading",
+          "text": "Komunikat od Esotiq & Henderson"
+        },
+        {
+          "type": "paragraph",
+          "text": "Grupa Esotiq & Henderson osiągnęła po dziewięciu miesiącach 2026 roku 253,9 mln zł skonsolidowanych przychodów, o 8,1% więcej niż rok wcześniej. W III kwartale przychody wzrosły o około 4% r/r, zysk operacyjny o około 21%, a zysk netto o około 37%. Poprawie wyników operacyjnych towarzyszyły wyższe przepływy pieniężne z działalności operacyjnej, zmniejszenie wartości zapasów oraz ograniczenie zadłużenia bankowego."
+        },
+        {
+          "type": "paragraph",
+          "text": "W III kwartale 2026 roku Grupa osiągnęła 96,1 mln zł przychodów, 10,1 mln zł EBITDA (+16,3% r/r), około 5,2 mln zł zysku operacyjnego oraz około 3,3 mln zł zysku netto. Marża EBITDA wzrosła do 10,5% wobec 9,3% w analogicznym okresie poprzedniego roku."
+        },
+        {
+          "type": "paragraph",
+          "text": "Narastająco po dziewięciu miesiącach Grupa wypracowała 170 mln zł zysku brutto na sprzedaży (+7,8% r/r), 25,3 mln zł EBITDA (+12,2% r/r), 11,4 mln zł zysku operacyjnego (+13,8% r/r) oraz 5,8 mln zł zysku netto (+3% r/r). Marża EBITDA wzrosła z 9,6% do 10%, natomiast marża brutto na sprzedaży wyniosła 67% wobec 67,2% rok wcześniej."
+        },
+        {
+          "type": "paragraph",
+          "text": "Poprawa przepływów pieniężnych i ograniczenie zadłużenia"
+        },
+        {
+          "type": "paragraph",
+          "text": "Po dziewięciu miesiącach przepływy pieniężne z działalności operacyjnej wyniosły 15,4 mln zł wobec minus 4,3 mln zł rok wcześniej. Na koniec września wartość zapasów wyniosła 83,6 mln zł i była niższa o 17,6% r/r, a krótkoterminowe zadłużenie bankowe spadło o 35,6% do 19,3 mln zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "–Jesteśmy zadowoleni z osiągniętych wyników. Utrzymanie marży brutto na wysokim poziomie 67% wobec 67,2% przed rokiem, przy jednoczesnym wzroście przychodów i rentowności, redukcji zapasów o 17,6% oraz poprawie ich struktury, nie było łatwym zadaniem. To pokazuje ogromny potencjał marki, siłę zespołu i skuteczność podejmowanych działań. Po ubiegłorocznych inwestycjach koncentrujemy się na coraz lepszym wykorzystaniu potencjału, który zbudowaliśmy. Wyniki trzeciego kwartału pokazują, że wzrost sprzedaży przekłada się na jeszcze szybszą poprawę wyników operacyjnych. Jednocześnie konsekwentnie pracujemy nad dalszym zwiększaniem efektywności naszej działalności. Przed nami ważny okres sprzedażowy związany z Black Friday i sezonem świątecznym, którego efekty będziemy oceniać nie tylko przez pryzmat dynamiki sprzedaży, ale również osiągniętej marży i poziomu zapasów po zakończeniu sezonu – mówi Julka Justyna Derdzikowska, CEO Esotiq & Henderson."
+        },
+        {
+          "type": "paragraph",
+          "text": "Efektywność sieci stacjonarnej i rozwój e-commerce"
+        },
+        {
+          "type": "paragraph",
+          "text": "Po dziewięciu miesiącach sprzedaż salonów własnych w Polsce wzrosła o 8,5% r/r, a przychody w przeliczeniu na metr kwadratowy ich pracującej powierzchni handlowej zwiększyły się o około 5,9%. Łączna sprzedaż stacjonarna wzrosła o 3,1% r/r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Grupa kontynuuje audyt sieci sprzedaży, analizując potencjał poszczególnych lokalizacji i zamykając najsłabsze salony. Na koniec września sieć Esotiq w Polsce obejmowała 263 salony, w tym 74 własne i 189 franczyzowych, o łącznej powierzchni 16,8 tys. m². Wraz z placówkami zagranicznymi sieć liczyła 280 salonów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sprzedaż internetowa po dziewięciu miesiącach osiągnęła 81,1 mln zł, wzrastając o 14,8% r/r, i odpowiadała za około 32% skonsolidowanych przychodów Grupy. Dynamika sprzedaży w tym kanale pozostaje wyższa niż dynamika przychodów Grupy ogółem."
+        },
+        {
+          "type": "paragraph",
+          "text": "Grupa rozwija dodatkowe formy dotarcia do klientek, w tym TikTok Shop, sprzedaż afiliacyjną oraz transmisje sprzedażowe na żywo, których celem jest pozyskiwanie nowych klientek i wspieranie sprzedaży we własnych kanałach dystrybucji. W salonach własnych kontynuowane jest wdrażanie mobilnego modelu obsługi sprzedaży."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rozwój sprzedaży zagranicznej i oferty produktowej"
+        },
+        {
+          "type": "paragraph",
+          "text": "Grupa rozwija sprzedaż zagraniczną, dostosowując model dystrybucji do specyfiki poszczególnych rynków. Współpraca z lokalnymi partnerami handlowymi, sprzedaż hurtowa i e-commerce pozwalają zwiększać obecność marki bez konieczności budowania własnej sieci salonów na każdym rynku."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wśród nowych kierunków rozwoju znajdują się Kazachstan i kraje bałkańskie. Grupa pracuje również nad zwiększeniem sprzedaży na wybranych rynkach Europy Zachodniej."
+        },
+        {
+          "type": "paragraph",
+          "text": "W Europie Środkowej Esotiq rozwija sprzedaż internetową w Czechach i na Słowacji. We wrześniu Grupa nabyła spółkę w Czechach, a otwarcie pierwszego własnego salonu w Pradze planowane jest na połowę grudnia 2026 roku."
+        },
+        {
+          "type": "paragraph",
+          "text": "W III kwartale marka wprowadziła kolekcje Hot Drops by Julia Wieniawa oraz Nudes by Juls, a kolekcja Eva Minge x Esotiq została zaprezentowana podczas Paris Fashion Week."
+        },
+        {
+          "type": "paragraph",
+          "text": "Przygotowując ofertę na sezon wiosna–lato 2027, Grupa rozwija poszczególne kategorie produktowe z uwzględnieniem ich roli w strukturze sprzedaży. Segment premium ma wspierać wzrost wartości koszyka zakupowego, marka Bloovii docierać do młodszych klientek, a bielizna sensualna umożliwiać rozwój sprzedaży w wyspecjalizowanych kanałach dystrybucji. Rozszerzenie kolekcji strojów kąpielowych ma wzmacniać sprzedaż w pierwszej części roku. Planowane zwiększenie udziału produkcji w Polsce i Europie ma skrócić terminy dostaw i ułatwić dostosowanie oferty do popytu."
+        },
+        {
+          "type": "paragraph",
+          "text": "– Na rynkach zagranicznych zależy nam przede wszystkim na zwiększaniu sprzedaży do obecnych partnerów i pozyskiwaniu nowych odbiorców. Chcemy, aby prowadzone rozmowy i realizowane projekty przekładały się na regularne zamówienia. Nie na każdym rynku będziemy budować własną sieć salonów. Wybieramy taki model sprzedaży, który daje nam najlepsze możliwości rozwoju na danym rynku. Podobnie podchodzimy do oferty produktowej – widzimy miejsce na nowe kategorie i grupy klientek, ale istotny jest dla nas zarówno potencjał sprzedażowy, jak i marżowy tych projektów – dodaje Julka Justyna Derdzikowska."
+        },
+        {
+          "type": "paragraph",
+          "text": "Początek IV kwartału"
+        },
+        {
+          "type": "paragraph",
+          "text": "Zgodnie z opublikowanymi szacunkowymi danymi sprzedażowymi, w październiku skonsolidowane przychody Grupy wyniosły około 24,5 mln zł (+3% r/r), a sprzedaż internetowa wzrosła o 35% r/r do około 6 mln zł. Szacunkowa marża brutto na sprzedaży wyniosła 66% i była o 2 p.p. wyższa niż rok wcześniej."
+        },
+        {
+          "type": "paragraph",
+          "text": "Według miesięcznych raportów sprzedażowych szacunkowe przychody Grupy po dziesięciu miesiącach 2026 roku wyniosły około 274,3 mln zł (+7% r/r), w tym około 86,5 mln zł ze sprzedaży internetowej (+15% r/r)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na poziomie jednostkowym Esotiq & Henderson S.A. osiągnęła po dziewięciu miesiącach 250,7 mln zł przychodów (+8,4% r/r), 166,3 mln zł zysku brutto na sprzedaży (+8,1% r/r), 12 mln zł zysku operacyjnego (+13,7% r/r) oraz 6,3 mln zł zysku netto (+2,3% r/r). W samym III kwartale zysk operacyjny wzrósł o 17,2% r/r do 5,6 mln zł, a zysk netto o 26% r/r do 3,6 mln zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "Esotiq & Henderson S.A. to firma z ponad 25-letnim doświadczeniem, specjalizująca się w projektowaniu i sprzedaży bielizny damskiej i męskiej."
+        },
+        {
+          "type": "paragraph",
+          "text": "Źródło: Esotiq & Henderson"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "29.11.2026 09:55",
+      "content_sha256": "775f9500032abf76aa832ddc8310a3d1142c240af48142efe8d4987451f1bcf1",
+      "date": "2026-11-29",
+      "saved_at": "2026-11-29T10:25:38+00:00",
+      "content_checked_at": "2026-11-29T10:25:38+00:00",
+      "published_time": "09:55",
+      "published_at": "2026-11-29T09:55+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "W III kwartale przychody wzrosły o około 4% r/r, zysk operacyjny o około 21%, a zysk netto o około 37%.",
+          "W III kwartale 2026 roku Grupa osiągnęła 96,1 mln zł przychodów, 10,1 mln zł EBITDA (+16,3% r/r), około 5,2 mln zł zysku operacyjnego oraz około 3,3 mln zł zysku netto.",
+          "Na poziomie jednostkowym Esotiq & Henderson S.A. osiągnęła po dziewięciu miesiącach 250,7 mln zł przychodów (+8,4% r/r), 166,3 mln zł zysku brutto na sprzedaży (+8,1% r/r), 12 mln zł zysku operacyjnego (+13,7% r/r) oraz 6,3 mln zł zysku netto (+2,3% r/r)."
+        ],
+        "interest_score": 69,
+        "impact_score": 54,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "Grupa Esotiq & Henderson osiągnęła po dziewięciu miesiącach 2026 roku 253,9 mln zł skonsolidowanych przychodów, o 8,1% więcej niż rok wcześniej."
+          },
+          {
+            "factor": "Ryzyko operacyjne lub finansowe",
+            "excerpt": "Poprawie wyników operacyjnych towarzyszyły wyższe przepływy pieniężne z działalności operacyjnej, zmniejszenie wartości zapasów oraz ograniczenie zadłużenia bankowego."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "775f9500032abf76aa832ddc8310a3d1142c240af48142efe8d4987451f1bcf1"
+      }
+    },
+    {
+      "id": "b78e7963e851d4ed",
+      "title": "Trans Polonia w trzecim kwartale również notuje ogromne wzrosty – 145% przychody i o 215% EBITDA",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261129/trans-polonia-w-trzecim-kwartale-rowniez-notuje-ogromne-wzrosty-145-przychody-i",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "przemysl"
+      ],
+      "companies": [
+        "Trans Polonia"
+      ],
+      "match_reasons": {
+        "przemysl": [
+          "Firma: Trans Polonia"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-11-29T10:25:38+00:00",
+      "body": [
+        {
+          "type": "heading",
+          "text": "Komunikat od Trans Polonia SA"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trans Polonia Group (TPG), notowany na GPW operator transportowo-logistyczny specjalizujący się w przewozie ładunków płynnych, utrzymał wysoką dynamikę wzrostu w III kwartale 2026 roku. W okresie od stycznia do września Grupa osiągnęła przychody na poziomie 396,8 mln zł, co oznacza wzrost o 145% rok do roku. EBITDA wyniosła 37,2 mln zł wobec 11,8 mln zł w analogicznym okresie ubiegłego roku. Rezultaty odzwierciedlają utrzymującą się większą skalę działalności po przejęciu Nijman/Zeetank oraz dalszą pracę nad integracją biznesów, rozwojem relacji z klientami i wykorzystaniem potencjału połączonej organizacji."
+        },
+        {
+          "type": "paragraph",
+          "text": "W III kwartale 2026 roku Grupa Trans Polonia osiągnęła przychody w wysokości 396,8 mln zł, a EBITDA wyniosła 37,2 mln zł. To kolejny okres, w którym wyniki Grupy uwzględniają działalność Trans Polonii oraz Nijman/Zeetank, wzmacniając jej pozycję na europejskim rynku transportu specjalistycznego."
+        },
+        {
+          "type": "paragraph",
+          "text": "– Za nami kolejny kwartał intensywnej pracy nad zapewnieniem stabilności biznesu i sprawnym funkcjonowaniem połączonych organizacji. Koncentrujemy się zarówno na utrzymaniu wysokiej jakości obsługi naszych dotychczasowych klientów i realizacji kontraktów, jak i na pozyskiwaniu nowych zleceń oraz rozwijaniu kolejnych możliwości biznesowych. Połączenie Trans Polonii i Nijman/Zeetank daje nam znacznie większe możliwości działania, ale ich pełne wykorzystanie wymaga konsekwentnej pracy operacyjnej, handlowej i organizacyjnej. To właśnie na tym skupiamy się każdego dnia – komentuje Dariusz Cegielski, Prezes Zarządu Trans Polonia Group."
+        },
+        {
+          "type": "paragraph",
+          "text": "Największym segmentem działalności Grupy pozostawał transport płynnej chemii, który wygenerował 220,0 mln zł przychodów, o 79% więcej niż rok wcześniej. Istotnym motorem wzrostu był również transport paliw – przychody w tym obszarze wyniosły 70,8 mln zł wobec 9,8 mln zł w III kwartale 2025 roku. W dalszym ciągu istotnym obszarem działalności pozostaje się transport szkła, który wygenerował 72,0 mln zł przychodów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Łącznie transport płynnej chemii odpowiadał za 55,4% przychodów Grupy, transport paliw za 17,8%, a transport szkła za 18,1%. Pozostałe przychody pochodziły m.in. z transportu płynnych produktów spożywczych, mas bitumicznych oraz cementu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Równolegle Zarząd Trans Polonia konsekwentnie realizuje strategię wzrostu opartą na konsolidacji europejskiego rynku transportu towarów niebezpiecznych. W III kwartale prowadzone były dalsze prace nad kolejnymi procesami akwizycyjnymi, wpisującymi się w długoterminowe założenia rozwoju Grupy. TPG analizuje możliwości wzmacniania swojej pozycji na rynkach europejskich zarówno poprzez rozwój organiczny, jak i przejęcia podmiotów o komplementarnych kompetencjach, zasobach oraz relacjach z klientami."
+        },
+        {
+          "type": "paragraph",
+          "text": "– Budowanie dużej europejskiej grupy transportowej wymaga nie tylko konsekwentnego rozwoju istniejącego biznesu, ale również umiejętnego wykorzystywania okazji do dalszej konsolidacji rynku. Nie zwalniamy tempa w tym obszarze. W dalszym ciągu pracujemy nad kolejnymi procesami akwizycyjnymi, które mogłyby wzmacniać naszą skalę, kompetencje i obecność geograficzną. Jednocześnie naszym priorytetem pozostaje stabilny rozwój obecnej działalności, budowanie długofalowych relacji z klientami i efektywne wykorzystanie potencjału, który stworzyliśmy dzięki przejęciu Nijman/Zeetank – dodaje Dariusz Cegielski."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trans Polonia Group to czołowy operator transportowo-logistyczny specjalizujący się w przewozach płynnych surowców chemicznych i spożywczych, paliw (LPG) oraz mas bitumicznych i cementu oraz szkła. Grupa działa na terenie całej Europy, posiadając 6 lokalizacji operacyjnych: dwie w Polsce oraz oddziały i przedstawicielstwa w Holandii, Niemczech, Hiszpanii, Belgii i Wielkiej Brytanii."
+        },
+        {
+          "type": "paragraph",
+          "text": "Flota Grupy liczy ponad 1000 drogowych jednostek transportowych oraz 530 tankkontenerów, czyniąc ją jednym z największych i najbardziej wyspecjalizowanych operatorów w Europie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trans Polonia jest spółką notowaną na Giełdzie Papierów Wartościowych w Warszawie od 2008 roku."
+        },
+        {
+          "type": "paragraph",
+          "text": "Źródło: Trans Polonia SA"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "29.11.2026 09:52",
+      "content_sha256": "90b12257fee88e3903930a010270b766020c4dbf9329b26f362a621cedf71bef",
+      "date": "2026-11-29",
+      "saved_at": "2026-11-29T10:25:38+00:00",
+      "content_checked_at": "2026-11-29T10:25:38+00:00",
+      "published_time": "09:52",
+      "published_at": "2026-11-29T09:52+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Trans Polonia Group (TPG), notowany na GPW operator transportowo-logistyczny specjalizujący się w przewozie ładunków płynnych, utrzymał wysoką dynamikę wzrostu w III kwartale 2026 roku.",
+          "W III kwartale 2026 roku Grupa Trans Polonia osiągnęła przychody w wysokości 396,8 mln zł, a EBITDA wyniosła 37,2 mln zł.",
+          "Istotnym motorem wzrostu był również transport paliw – przychody w tym obszarze wyniosły 70,8 mln zł wobec 9,8 mln zł w III kwartale 2025 roku."
+        ],
+        "interest_score": 67,
+        "impact_score": 62,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "W okresie od stycznia do września Grupa osiągnęła przychody na poziomie 396,8 mln zł, co oznacza wzrost o 145% rok do roku."
+          },
+          {
+            "factor": "Zmiana kapitału lub wypłaty",
+            "excerpt": "Rezultaty odzwierciedlają utrzymującą się większą skalę działalności po przejęciu Nijman/Zeetank oraz dalszą pracę nad integracją biznesów, rozwojem relacji z klientami i wykorzystaniem potencjału połączonej organizacji."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "Budimex",
+            "sections": [
+              "przemysl"
+            ],
+            "terms": [
+              "budownictw*",
+              "infrastruktur*",
+              "kolej*",
+              "drog*",
+              "kontrakt*"
+            ],
+            "reason": "Budownictwo infrastrukturalne i kolejowe; możliwy związek z popytem na inwestycje i kontrakty.",
+            "source": "https://budimex.pl/o-nas/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "kolej*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "90b12257fee88e3903930a010270b766020c4dbf9329b26f362a621cedf71bef"
+      }
+    },
+    {
+      "id": "fef2deb2f2407aef",
+      "title": "ORLEN odbiera pierwszą dostawę LNG z Plaquemines. Więcej gazu z USA dla Polski i regionu",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261129/orlen-odbiera-pierwsza-dostawe-lng-z-plaquemines-wiecej-gazu-z-usa-dla-polski-i",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "energia"
+      ],
+      "companies": [
+        "Orlen"
+      ],
+      "match_reasons": {
+        "energia": [
+          "Firma: Orlen",
+          "Temat: gazu"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-11-29T10:25:38+00:00",
+      "body": [
+        {
+          "type": "heading",
+          "text": "Komunikat od Orlen SA"
+        },
+        {
+          "type": "paragraph",
+          "text": "Do Polski dotarła pierwsza dostawa LNG dla ORLEN realizowana w ramach długoterminowego kontraktu z Venture Global Plaquemines LNG. Ładunek, odpowiadający prawie 95 mln m³ gazu ziemnego po regazyfikacji, dostarczył gazowiec „Święta Barbara” z floty ORLEN, a transport z Luizjany do Polski trwał 22 dni. Rozpoczęcie dostaw z tego źródła wzmacnia portfel zaopatrzenia Grupy i wspiera rozwój Baltic Eagle Gas Hub – regionalnego centrum dostaw i handlu gazem."
+        },
+        {
+          "type": "paragraph",
+          "text": "– Rozpoczynamy realizację kontraktu, który na dwie dekady zapewni nam dostęp do znaczących wolumenów amerykańskiego LNG. To ważne wzmocnienie naszego portfela dostaw i możliwości rozwijania sprzedaży w Polsce oraz Europie Środkowo-Wschodniej. Łącząc długoterminowe zakupy z dostępem do terminali, transportem morskim i kompetencjami handlowymi, budujemy ofertę dla partnerów poszukujących zróżnicowanych źródeł gazu. Dostawa zrealizowana gazowcem z naszej floty pokazuje, jak w ramach jednej grupy łączymy kompetencje handlowe i logistyczne – od zakupu LNG po jego transport do Polski. Rozwijając Baltic Eagle Gas Hub, chcemy wykorzystać potencjał Polski jako bramy dla dostaw LNG z USA do Europy Środkowo-Wschodniej. Nasze ambicje sięgają także rynków azjatyckich – planujemy otwarcie biura handlowego w Singapurze, które pozwoli nam być bliżej tamtejszych odbiorców LNG – mówi Robert Soszyński, Wiceprezes Zarządu ds. Operacyjnych ORLEN ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pierwszy ładunek rozpoczyna dostawy w ramach kontraktu na 4 mln ton LNG rocznie przez 20 lat, co odpowiada około 5,4 mld m³ gazu po regazyfikacji rocznie – łącznie to 80 mln ton LNG, czyli orientacyjnie 108 mld m³ gazu po regazyfikacji. Ładunek dostarczony przez „Świętą Barbarę” odpowiada prawie 95 mln m³ gazu. Transport takiej ilości jednym statkiem umożliwia skroplenie: po schłodzeniu do około –162°C gaz ziemny zajmuje około 600 razy mniej miejsca niż w stanie gazowym i może być przewożony w specjalistycznych zbiornikach kriogenicznych. W terminalu LNG ponownie zamienia się go w gaz i kieruje do sieci przesyłowej."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kontrakt z Venture Global jest realizowany w formule free-on-board (FOB): kupujący odbiera LNG w porcie załadunku i może kierować ładunki do Polski lub na inne rynki. Ta elastyczność uzupełnia skalę dostaw. Plaquemines odpowiada za największą część wolumenu objętego umowami z Venture Global, które wraz z dostawami z Calcasieu Pass obejmują łącznie 5,5 mln ton LNG rocznie, czyli około 7,4 mld m³ gazu po regazyfikacji."
+        },
+        {
+          "type": "paragraph",
+          "text": "Flota ośmiu gazowców, którymi dysponuje Grupa ORLEN, pozwala łączyć zakupy LNG na globalnym rynku z dostawami do Polski i odbiorców zagranicznych oraz elastycznie planować transport zgodnie z potrzebami poszczególnych rynków. Pełni tym samym nie tylko funkcję zaplecza logistycznego, ale także narzędzia rozwoju międzynarodowej działalności handlowej ORLEN."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dostęp do globalnych źródeł gazu, infrastruktura importowa nad Bałtykiem, flota gazowców i połączenia transgraniczne tworzą podstawę koncepcji Baltic Eagle Gas Hub. Wykorzystując te zasoby, ORLEN chce rozwijać sprzedaż i wzmacniać bezpieczeństwo dostaw w Europie Środkowo-Wschodniej. Realizując tę koncepcję, ORLEN korzysta z terminali LNG w Świnoujściu i Kłajpedzie, a także zarezerwował przepustowość w planowanych terminalach FSRU w Zatoce Gdańskiej. Po uwzględnieniu FSRU 1, FSRU 2 i rezerwacji w Kłajpedzie możliwości importowe LNG Grupy mają przekroczyć 16 mld m³ gazu po regazyfikacji rocznie. Rozbudowa infrastruktury umożliwi zwiększenie skali dostaw do Polski i odbiorców w regionie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Porozumienia z partnerami ze Słowacji i Węgier – SPP i MVM ONEnergy – wyznaczają kierunek dalszej ekspansji gazowej Grupy ORLEN, rozwijanej równolegle z możliwościami importowymi. Wykorzystując dostęp do globalnego rynku LNG i infrastruktury nad Bałtykiem, Grupa chce zwiększać sprzedaż i poszerzać wybór źródeł zaopatrzenia dla odbiorców w Europie Środkowo-Wschodniej, łącząc cele biznesowe ze wzmacnianiem bezpieczeństwa energetycznego regionu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Przykładem wykorzystania tego modelu są dostawy do Ukrainy. W 2025 roku ORLEN dostarczył ukraińskim odbiorcom ponad 700 mln m³ gazu, w większości za pośrednictwem terminalu LNG w Świnoujściu. Zdobyte doświadczenie stanowi podstawę dalszego rozwoju współpracy z odbiorcami w regionie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Źródło: Orlen SA"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "29.11.2026 09:51",
+      "content_sha256": "c0d5798090e081cb94aafc76e57e58ccc1e752bed774900e2dd0355335541f94",
+      "date": "2026-11-29",
+      "saved_at": "2026-11-29T10:25:38+00:00",
+      "content_checked_at": "2026-11-29T10:25:38+00:00",
+      "published_time": "09:51",
+      "published_at": "2026-11-29T09:51+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Do Polski dotarła pierwsza dostawa LNG dla ORLEN realizowana w ramach długoterminowego kontraktu z Venture Global Plaquemines LNG.",
+          "Ładunek, odpowiadający prawie 95 mln m³ gazu ziemnego po regazyfikacji, dostarczył gazowiec „Święta Barbara” z floty ORLEN, a transport z Luizjany do Polski trwał 22 dni.",
+          "Plaquemines odpowiada za największą część wolumenu objętego umowami z Venture Global, które wraz z dostawami z Calcasieu Pass obejmują łącznie 5,5 mln ton LNG rocznie, czyli około 7,4 mld m³ gazu po regazyfikacji."
+        ],
+        "interest_score": 47,
+        "impact_score": 36,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "Do Polski dotarła pierwsza dostawa LNG dla ORLEN realizowana w ramach długoterminowego kontraktu z Venture Global Plaquemines LNG."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "Orlen",
+            "sections": [
+              "energia"
+            ],
+            "terms": [
+              "ropa",
+              "ropy",
+              "paliw*",
+              "gaz",
+              "gazu",
+              "energi*",
+              "offshore",
+              "wiatrow*"
+            ],
+            "reason": "Paliwa, gaz i energetyka, w tym morska energetyka wiatrowa.",
+            "source": "https://raportroczny.orlen.pl/sprawozdanie-z-dzialalnosci/nasza-dzialalnosc-w-2025-r/energy/",
+            "relation": "Wymieniona w tekście",
+            "matched_topics": [
+              "gazu"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "c0d5798090e081cb94aafc76e57e58ccc1e752bed774900e2dd0355335541f94"
+      }
+    },
+    {
+      "id": "34e03e7d34f0e703",
+      "title": "MFiPR nie identyfikuje obecnie ryzyka dla wypłat środków UE",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261129/mfipr-nie-identyfikuje-obecnie-ryzyka-dla-wyplat-srodkow-ue",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "finanse"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "finanse": [
+          "Temat: fundusz"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-11-29T10:25:38+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Ministerstwo Funduszy i Polityki Regionalnej nie identyfikuje w tej chwili powstania ryzyka dla wypłacania środków unijnych w Polsce w związku z dotychczasowym brakiem ostatecznego porozumienia ws. nowego budżetu UE na lata 2028-2034 - wynika z odpowiedzi resortu na pytania PAP Biznes."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Wdrożenie kolejnych Wieloletnich Ram Finansowych rozpocznie się za ponad rok, od 1 stycznia 2028 r., więc w tym momencie nie identyfikujemy powstania ryzyka dla wypłacania środków unijnych w Polsce\" - napisał resort w odpowiedzi na pytania PAP Biznes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dodał, że Rada Europejska przyjęła już stanowiska do kluczowych aktów legislacyjnych, niezbędnych dla przygotowania planów partnerstwa krajowego i regionalnego (PPKR)."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Liczymy, że Parlament Europejski sfinalizuje prace nad nimi do końca roku i w przyszłym roku można będzie rozpocząć negocjacje trójstronne między Radą, Parlamentem Europejskim i Komisją Europejską, co pozwoliłoby na przyjęcie pakietu legislacyjnego dla PPKR i polityki spójności w 2027 r.\" - poinformowało ministerstwo funduszy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dodało, że równolegle z negocjacjami dotyczącymi pakietu rozporządzeń, we współpracy z samorządami poszczególnych województw oraz właściwymi resortami, trwają już prace nad projektem polskiego Planu Partnerstwa Krajowego i Regionalnego (PPKR)."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Ma to na celu rozpoczęcie formalnych negocjacji PPKR natychmiast jak będzie to możliwe, czyli jak tylko zostaną uzgodnione ostateczne wersje rozporządzeń UE. Rozpoczęliśmy też już prace nad projektami nowych ustaw i zmian legislacyjnych w zakresie systemu programowania i wdrażania\" - podał MFiPR."
+        },
+        {
+          "type": "paragraph",
+          "text": "Przewodniczący Rady Europejskiej Antonio Costa poinformował w piątek rano, że przywódcom na szczycie w Brukseli nie udało się osiągnąć porozumienia w sprawie nowego budżetu UE na lata 2028-2034. Wcześniej Costa wskazywał, że nowy unijny budżet na lata 2028-2034 musi zostać przyjęty do końca roku."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kancelaria premiera poinformowała w piątek po południu, że ostateczne decyzje dotyczące unijnego budżetu na lata 2028–2034 zapadną na następnym posiedzeniu Rady Europejskiej, a Polska będzie kontynuować działania na rzecz zabezpieczenia swoich interesów w negocjacjach."
+        },
+        {
+          "type": "paragraph",
+          "text": "Premier Donald Tusk po szczycie UE informował, że nawet po uwzględnieniu proponowanych cięć Polska w ramach unijnych funduszy na politykę rolną i spójności będzie mieć ok. 2 mld euro więcej niż w obecnej perspektywie finansowej i pozostanie największym beneficjentem tych środków w ramach UE."
+        },
+        {
+          "type": "paragraph",
+          "text": "Julita Żylińska"
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "jz/ gor/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "29.11.2026 09:43",
+      "content_sha256": "f86082961f902fd67e91cfe69e7196b651dd33660ad62cc689ffe02ba9152fdd",
+      "date": "2026-11-29",
+      "saved_at": "2026-11-29T10:25:38+00:00",
+      "content_checked_at": "2026-11-29T10:25:38+00:00",
+      "published_time": "09:43",
+      "published_at": "2026-11-29T09:43+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Ministerstwo Funduszy i Polityki Regionalnej nie identyfikuje w tej chwili powstania ryzyka dla wypłacania środków unijnych w Polsce w związku z dotychczasowym brakiem ostatecznego porozumienia ws. nowego budżetu UE na lata 2028-2034 - wynika z odpowiedzi resortu na pytania PAP Biznes.",
+          "\"Wdrożenie kolejnych Wieloletnich Ram Finansowych rozpocznie się za ponad rok, od 1 stycznia 2028 r., więc w tym momencie nie identyfikujemy powstania ryzyka dla wypłacania środków unijnych w Polsce\" - napisał resort w odpowiedzi na pytania PAP Biznes.",
+          "Kancelaria premiera poinformowała w piątek po południu, że ostateczne decyzje dotyczące unijnego budżetu na lata 2028–2034 zapadną na następnym posiedzeniu Rady Europejskiej, a Polska będzie kontynuować działania na rzecz zabezpieczenia swoich interesów w negocjacjach."
+        ],
+        "interest_score": 51,
+        "impact_score": 32,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "Ministerstwo Funduszy i Polityki Regionalnej nie identyfikuje w tej chwili powstania ryzyka dla wypłacania środków unijnych w Polsce w związku z dotychczasowym brakiem ostatecznego porozumienia ws. nowego budżetu UE na lata 2028-2034 - wynika z odpowiedzi resortu na pytania PAP Biznes."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "f86082961f902fd67e91cfe69e7196b651dd33660ad62cc689ffe02ba9152fdd"
+      }
+    },
+    {
+      "id": "63d8282b07f27873",
+      "title": "W '26 bodźcem dla rynku obligacji korporacyjnych reforma wskaźników referencyjnych - Michael/Ström DM",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261129/w-26-bodzcem-dla-rynku-obligacji-korporacyjnych-reforma-wskaznikow",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: obligacj"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-11-29T10:25:38+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Koniec roku to tradycyjnie okres zwiększonej aktywności rynku pierwotnego, w tym roku dodatkowym bodźcem dla rynku obligacji korporacyjnych jest reforma wskaźników referencyjnych - ocenił Emil Szweda, główny analityk Michael/Ström Dom Maklerski."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Reforma wskaźników referencyjnych wciąż wiąże się z dozą niepewności. Co bardziej zapobiegliwi emitenci, którzy i tak mieli w planach przeprowadzenie emisji w najbliższych miesiącach, mogli podjąć decyzję o przyspieszeniu swoich planów\" - napisał Szweda."
+        },
+        {
+          "type": "paragraph",
+          "text": "Podał, że Vehis Finanse, który ostatnią szeroko dostępną emisję przeprowadził nieco ponad dwa miesiące temu, wyszedł na rynek z kolejną ofertą, choć tym razem o połowę mniejszą. Z kolei niewykorzystany dotąd prospekt Marvipolu wygasa za trzy miesiące i deweloper zdecydował się na przeprowadzenie emisji o wartości 50 mln zł (poprzednio na 100 mln zł)."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"W obu przypadkach warunki są co najmniej konkurencyjne względem poprzednich ofert. Vehis podniósł proponowaną marżę z 4,1 pkt proc. do 5,5 pkt proc. ponad WIBOR w zamian za skrócenie listy zabezpieczeń, Marvipol natomiast ustali marżę na podstawie zapisów, przy czym zakres ustalono na taki sam lub wyższy niż przy ostatniej emisji dewelopera ze stycznia br. W obydwu wypadkach inwestorzy zyskują potwierdzenie stawianej wcześniej tezy - kompresja marż w kolejnych emisjach dobiegła końca, a emitenci muszą uwzględnić oczekiwania inwestorów dotyczących wynagrodzenia za ryzyko\" - napisał Szweda."
+        },
+        {
+          "type": "paragraph",
+          "text": "Analityk ocenił, że pierwsze miesiące 2027 roku mogą przynieść natomiast spadek aktywności po stronie podaży, co będzie wynikać i z sezonowości rynku, jak i z początkowej niepewności związanej z przejściem na POLSTR."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Zbiegnie się to w czasie z uruchomieniem OKI, a więc zapewne także ze wzrostem popytu na rynkowe papiery dłużne. Catalyst w obecnym kształcie nie zapewnia odpowiedniej płynności. Tu jednak dobra wiadomość - od kwietnia GPW obniża opłaty dla tych członków, którzy obniżą prowizje za zakup obligacji korporacyjnych poniżej 0,1 proc. Promocja ma trwać przez rok\" - napisał Szweda."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "seb/ gor/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "29.11.2026 09:41",
+      "content_sha256": "d41491e26e6a60d5c744bdab112ded315bf447e98ea8d148a441476892ce7384",
+      "date": "2026-11-29",
+      "saved_at": "2026-11-29T10:25:38+00:00",
+      "content_checked_at": "2026-11-29T10:25:38+00:00",
+      "published_time": "09:41",
+      "published_at": "2026-11-29T09:41+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Koniec roku to tradycyjnie okres zwiększonej aktywności rynku pierwotnego, w tym roku dodatkowym bodźcem dla rynku obligacji korporacyjnych jest reforma wskaźników referencyjnych - ocenił Emil Szweda, główny analityk Michael/Ström Dom Maklerski.",
+          "\"Reforma wskaźników referencyjnych wciąż wiąże się z dozą niepewności.",
+          "Vehis podniósł proponowaną marżę z 4,1 pkt proc. do 5,5 pkt proc. ponad WIBOR w zamian za skrócenie listy zabezpieczeń, Marvipol natomiast ustali marżę na podstawie zapisów, przy czym zakres ustalono na taki sam lub wyższy niż przy ostatniej emisji dewelopera ze stycznia br. W obydwu wypadkach inwestorzy zyskują potwierdzenie stawianej wcześniej tezy - kompresja marż w kolejnych emisjach dobiegła końca, a emitenci muszą uwzględnić oczekiwania inwestorów dotyczących wynagrodzenia za ryzyko\" - napisał Szweda."
+        ],
+        "interest_score": 49,
+        "impact_score": 30,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Zmiana kapitału lub wypłaty",
+            "excerpt": "Co bardziej zapobiegliwi emitenci, którzy i tak mieli w planach przeprowadzenie emisji w najbliższych miesiącach, mogli podjąć decyzję o przyspieszeniu swoich planów\" - napisał Szweda."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "Dom Development",
+            "sections": [
+              "nieruchomosci",
+              "makro"
+            ],
+            "terms": [
+              "mieszkani*",
+              "deweloper*",
+              "kredyt*",
+              "stop* procentow*",
+              "nieruchomoś*"
+            ],
+            "reason": "Deweloper mieszkaniowy; temat może dotyczyć popytu, finansowania zakupu i podaży mieszkań.",
+            "source": "https://www.domd.pl/pl-pl/krakow/o-nas",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "deweloper*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "d41491e26e6a60d5c744bdab112ded315bf447e98ea8d148a441476892ce7384"
+      }
+    },
     {
       "id": "e1fe8387d1083119",
       "title": "Do Polski dotarła pierwsza dostawa LNG dla Orlenu z kontraktu z Plaquemines",
@@ -146,7 +994,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-11-29T02:07:12+00:00",
+      "discovered_at": "2026-11-29T10:25:38+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -601,7 +1449,7 @@
       "published_display": "27.11.2026 21:02",
       "content_sha256": "c3c32c326eb50fe8fbe7e9b160510b4c317fd110014cf270c3b8243668cfecda",
       "saved_at": "2026-11-27T22:45:04+00:00",
-      "content_checked_at": "2026-11-29T02:07:12+00:00",
+      "content_checked_at": "2026-11-29T10:25:38+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -2776,7 +3624,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-11-29T02:07:12+00:00",
+      "discovered_at": "2026-11-29T10:25:38+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -3195,7 +4043,7 @@
       "published_display": "27.11.2026 17:02",
       "content_sha256": "db8ec942f78faeba5ddb3bfed6f5fe084bf0df06b04484d5c533504e83c431b4",
       "saved_at": "2026-11-27T22:45:04+00:00",
-      "content_checked_at": "2026-11-29T02:07:12+00:00",
+      "content_checked_at": "2026-11-29T10:25:38+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -638111,7 +638959,7 @@
           "Temat: walut"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638129,7 +638977,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638148,7 +638996,7 @@
           "Temat: surowc"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638166,7 +639014,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638184,7 +639032,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638202,7 +639050,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638220,7 +639068,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638238,7 +639086,7 @@
           "Temat: energety"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638256,7 +639104,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638274,7 +639122,7 @@
           "Temat: przemysł"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638292,7 +639140,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638310,7 +639158,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638328,7 +639176,7 @@
           "Temat: infrastruktur"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638346,7 +639194,7 @@
           "Temat: OZE"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638364,7 +639212,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638384,7 +639232,7 @@
           "Firma: OT Logistics"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638404,7 +639252,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638422,7 +639270,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638440,7 +639288,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638458,7 +639306,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638476,7 +639324,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638494,7 +639342,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638514,7 +639362,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638532,7 +639380,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638550,7 +639398,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638568,7 +639416,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638586,7 +639434,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638606,7 +639454,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638624,7 +639472,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638642,7 +639490,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638660,7 +639508,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638680,7 +639528,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638698,7 +639546,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638716,7 +639564,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638864,7 +639712,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 157,
+      "attempts": 158,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638882,7 +639730,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 157,
+      "attempts": 158,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638900,7 +639748,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 157,
+      "attempts": 158,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638921,7 +639769,7 @@
           "Temat: paliw"
         ]
       },
-      "attempts": 157,
+      "attempts": 158,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638939,7 +639787,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 157,
+      "attempts": 158,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638957,7 +639805,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 157,
+      "attempts": 158,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638978,7 +639826,7 @@
           "Temat: bank"
         ]
       },
-      "attempts": 157,
+      "attempts": 158,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638996,7 +639844,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 157,
+      "attempts": 158,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639014,7 +639862,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639032,7 +639880,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639050,7 +639898,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639068,7 +639916,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639086,7 +639934,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639104,7 +639952,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639124,7 +639972,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639142,7 +639990,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639162,7 +640010,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639180,7 +640028,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639198,7 +640046,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639216,7 +640064,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639236,7 +640084,7 @@
           "Firma: Trans Polonia"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639254,7 +640102,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639272,7 +640120,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639290,7 +640138,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639310,7 +640158,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639328,7 +640176,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639346,7 +640194,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639364,7 +640212,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639382,7 +640230,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639402,7 +640250,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639420,7 +640268,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639438,7 +640286,7 @@
           "Temat: gra"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639456,7 +640304,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639474,7 +640322,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -639492,7 +640340,7 @@
           "Temat: obligacj"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -639510,7 +640358,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -639528,7 +640376,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -639546,11 +640394,15 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     }
   ],
   "warnings": [
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-26/wyniki-finansowe-pcc-exol-2025",
+      "error": "ValueError"
+    },
     {
       "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-26/wyniki-finansowe-benefit-systems-2025",
       "error": "ValueError"
@@ -639833,34 +640685,6 @@
     },
     {
       "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-07/wyniki-finansowe-grupy-ambra-za-iii-kwartal-20252026-r-czat",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-23/wyniki-finansowe-gaming-factory-2025-rok-plany-rozwoju",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-23/wyniki-finansowe-unimot-2025-rok",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-16/mex-polska-wyniki-finansowe-2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-08/grupa-pracuj-wyniki-finansowe-2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-27/wyniki-finansowe-grupy-neuca-2025-rok",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-31/wyniki-finansowe-pcc-rokita-za-2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-27/wyniki-finansowe-grupy-kghm-iv-kwartal-2025-rok",
       "error": "ValueError"
     }
   ],
