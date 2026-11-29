@@ -1,8 +1,951 @@
 {
   "schema_version": 4,
-  "last_checked": "2026-11-29T10:25:38+00:00",
+  "last_checked": "2026-11-29T18:54:57+00:00",
   "mode": "full_text",
   "articles": [
+    {
+      "id": "684b27b11face78f",
+      "title": "Bańka AI pęka? IPO WB Group. Jak inwestować na emeryturę? - Paweł Borys | Procent Składany",
+      "url": "https://strefainwestorow.pl/podcast/procent-skladany/pawel-borys",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "finanse",
+        "technologie",
+        "przemysl"
+      ],
+      "companies": [
+        "PKO BP",
+        "PZU",
+        "Pekao",
+        "Spotify",
+        "WB Group"
+      ],
+      "match_reasons": {
+        "finanse": [
+          "Temat: bank"
+        ],
+        "technologie": [
+          "Temat: AI",
+          "Temat: technologi"
+        ],
+        "przemysl": [
+          "Firma: WB Group"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-11-29T18:54:57+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Większość tegorocznych debiutów na giełdzie w USA, z Anthropic włącznie, jest pod kreską, a wiele spółek technologicznych straciło po 60–80%. Czy bańka AI pęka i czy może się to skończyć kryzysem na miarę 2000 albo 2008 roku? Rozmawiamy z Pawłem Borysem, byłym prezesem PFR, współtwórcą PPK, a dziś partnerem zarządzającym MCI Capital, o korekcie na giełdach, IPO WB Group i o tym, jak mądrze inwestować na emeryturę."
+        },
+        {
+          "type": "paragraph",
+          "text": "Z ponad 20 tegorocznych IPO na giełdzie amerykańskiej ponad 90% jest notowanych poniżej ceny z debiutu, a w wielu sektorach technologicznych kursy spadły o 60–80%. Paweł Borys nie spodziewa się jednak powtórki z pęknięcia bańki internetowej czy globalnego kryzysu finansowego, kiedy giełdy traciły ponad 50%. Jego bazowy scenariusz to poważniejsza korekta, która jeszcze się nie skończyła i może sięgnąć 15–20%. Za ostrożnością przemawiają rozszerzające się spready kredytowe, rosnące zadłużenie hyperscalerów i wysokie wyceny w relacji do przepływów pieniężnych. Fundamenty są jednak zdrowsze niż w 2000 roku, bo to realne firmy z realnymi klientami i przychodami. W Polsce dodatkową niepewność przyniesie rok wyborczy i możliwe obniżki stóp, które uderzą w mocno ważony w indeksach sektor finansowy."
+        },
+        {
+          "type": "paragraph",
+          "text": "W tym odcinku Procent Składany rozmawiamy też o rynku IPO. Paweł Borys wskazuje WB Group jako jeden z najciekawszych debiutów w Europie w przyszłym roku, a Pesę jako kolejnego kandydata na GPW. Dużą część rozmowy poświęcamy inwestowaniu na emeryturę: emeryturom z ZUS na poziomie jednej czwartej ostatniej pensji, PPK z ponad 60 mld zł aktywów, rekordowym depozytom Polaków, OKI i podatkowi od aktywów oraz temu, czy banki zaczną przesuwać pieniądze klientów do funduszy. Mówimy też o wpływie AI na rynek pracy i gospodarkę, a na koniec o inwestycjach MCI i książce „Jak uniknąć emerytalnej katastrofy”."
+        },
+        {
+          "type": "paragraph",
+          "text": "Czy debiut Anthropic na giełdzie zakończy hossę na AI? - Biedrzycki i Machalica | Procent Składany"
+        },
+        {
+          "type": "paragraph",
+          "text": "Zapraszamy do wysłuchania najnowszego odcinka podcastu Procent Składany ."
+        },
+        {
+          "type": "heading",
+          "text": "O czym usłyszysz w podcaście:"
+        },
+        {
+          "type": "paragraph",
+          "text": "01:32 PFR czy PPK? Z którego projektu Paweł Borys jest bardziej dumny"
+        },
+        {
+          "type": "paragraph",
+          "text": "04:14 IPO WB Group i Pesy – najciekawsze debiuty na horyzoncie"
+        },
+        {
+          "type": "paragraph",
+          "text": "06:37 60 mld zł w PPK. Czy warto oszczędzać w programie?"
+        },
+        {
+          "type": "paragraph",
+          "text": "09:05 Emerytura z ZUS: czterokrotnie mniej niż ostatnia pensja"
+        },
+        {
+          "type": "paragraph",
+          "text": "10:14 Fake news o PPK. Czy ktoś sięgnie po nasze oszczędności?"
+        },
+        {
+          "type": "paragraph",
+          "text": "14:45 Rewolucja emerytalna: 6 mln Polaków w PPK, IKE, IKZE i PPE"
+        },
+        {
+          "type": "paragraph",
+          "text": "17:34 Hossa na giełdach, a pieniądze Polaków płyną do CFD i krypto"
+        },
+        {
+          "type": "paragraph",
+          "text": "22:06 Polska rekordzistą w trzymaniu oszczędności na depozytach"
+        },
+        {
+          "type": "paragraph",
+          "text": "23:01 Fundacje rodzinne, family office i polski kapitał w private equity"
+        },
+        {
+          "type": "paragraph",
+          "text": "29:52 Ponad 90% debiutów w USA pod kreską, nawet Anthropic"
+        },
+        {
+          "type": "paragraph",
+          "text": "35:05 OKI: po co nowy produkt, co z IKE i podatek od aktywów"
+        },
+        {
+          "type": "paragraph",
+          "text": "38:26 Banki kontra rynek kapitałowy. Czy depozyty popłyną do funduszy?"
+        },
+        {
+          "type": "paragraph",
+          "text": "43:21 Demografia i ZUS: dwóch pracujących na jednego emeryta"
+        },
+        {
+          "type": "paragraph",
+          "text": "45:48 AI i robotyzacja: szansa dla Polski, zagrożenie dla rynku pracy"
+        },
+        {
+          "type": "paragraph",
+          "text": "53:33 Inwestowanie jako ochrona przed automatyzacją i nierównościami"
+        },
+        {
+          "type": "paragraph",
+          "text": "58:15 Czy pęknięcie bańki AI wywoła kryzys? Korekta o 15–20%"
+        },
+        {
+          "type": "paragraph",
+          "text": "1:00:41 Rok wyborczy i obniżki stóp: co czeka GPW?"
+        },
+        {
+          "type": "paragraph",
+          "text": "1:01:21 MCI: jak AI zwiększa wartość spółek w portfelu"
+        },
+        {
+          "type": "paragraph",
+          "text": "1:04:50 Elon Musk i świat bez pieniędzy?"
+        },
+        {
+          "type": "paragraph",
+          "text": "1:06:30 Dla kogo jest książka „Jak uniknąć emerytalnej katastrofy”?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Rok selekcji na GPW. Na jakie spółki stawiać w 2027? - Sylwia Jaśkiewicz | Procent Składany"
+        },
+        {
+          "type": "heading",
+          "text": "Pobierz podcast:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Podcast Procent Składany (kliknij prawym klawiszem myszy i wybierz \"Zapisz element docelowy jako\")"
+        },
+        {
+          "type": "paragraph",
+          "text": "Słuchaj podcastu w iTunes: Podcast Procent Składany w iTunes"
+        },
+        {
+          "type": "paragraph",
+          "text": "Słuchaj podcastu na Spotify: Słuchaj podcastu na Spotify"
+        },
+        {
+          "type": "heading",
+          "text": "Paweł Borys, MCI Capital"
+        },
+        {
+          "type": "paragraph",
+          "text": "Paweł Borys jest partnerem zarządzającym MCI Capital, funduszu private equity inwestującego w technologie i ochronę zdrowia, oraz prezesem MCI Capital TFI. Przewodniczy Radzie Izby Zarządzających Funduszami i Aktywami. W latach 2016–2024 kierował Polskim Funduszem Rozwoju. Współtworzył program Pracowniczych Planów Kapitałowych i Tarczę Finansową PFR, a także przewodniczył radzie nadzorczej Banku Gospodarstwa Krajowego. Wcześniej, w latach 2010–2016, był dyrektorem zarządzającym w PKO Banku Polskim, gdzie odpowiadał za analizy ekonomiczne, strategię i rozwój grupy kapitałowej oraz relacje inwestorskie. Pracował też w Erste Banku, w Grupie Deutsche Bank (Deutsche Asset Management i DWS), gdzie zarządzał funduszami inwestycyjnymi, oraz w AKJ Investment TFI, gdzie odpowiadał za inwestycje private equity i venture capital. Brał udział w jednych z największych transakcji w polskim sektorze bankowym, m.in. przejęciu Nordea Bank Polska przez PKO BP i zakupie akcji Pekao przez PZU i PFR. Jest absolwentem SGH na kierunku finanse i bankowość. Razem z Bartoszem Marczukiem napisał książkę „Jak uniknąć emerytalnej katastrofy”."
+        },
+        {
+          "type": "paragraph",
+          "text": "----"
+        },
+        {
+          "type": "paragraph",
+          "text": "Zawarte w materiale dane, opracowania, informacje, analizy zostały przygotowane wyłącznie w celach informacyjnych, są tylko i wyłącznie subiektywnymi opiniami autorów i nie są rekomendacjami zawarcia transakcji w rozumieniu § 3 Rozporządzenia Ministra Finansów z dnia 19 października 2005 r. w sprawie informacji stanowiących rekomendacje dotyczące instrumentów finansowych, lub ich emitentów lub wystawców m. in. nie opierają się na żadnej metodzie wyceny walorów oraz nie określają ryzyka inwestycyjnego, nie zawierają bezpośrednich zaleceń podjęcia określonych działań inwestycyjnych, przez co nie mogą być traktowane jako doradztwo finansowe, prawne, podatkowe czy też jakiekolwiek inne doradztwo inwestycyjne w rozumieniu art.76 ustawy z dnia 29 lipca 2005r. o obrocie instrumentami finansowymi. Zgodnie z powyższym autorzy nie ponoszą jakiejkolwiek odpowiedzialności za decyzje inwestycyjne podejmowane na podstawie treści zawartych w artykule albowiem nie jest intencją Usługodawcy dokonywanie bezpośrednich porad inwestycyjnych."
+        }
+      ],
+      "author": "Paweł Biedrzycki",
+      "published_display": "29.11.2026 17:56",
+      "content_sha256": "218cfbf21b951cb6db11acccfb6afa9609ea8e0696daabf20c7f50fa9b16513a",
+      "date": "2026-11-29",
+      "saved_at": "2026-11-29T18:54:57+00:00",
+      "content_checked_at": "2026-11-29T18:54:57+00:00",
+      "published_time": "17:56",
+      "published_at": "2026-11-29T17:56+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Czy bańka AI pęka i czy może się to skończyć kryzysem na miarę 2000 albo 2008 roku?",
+          "Rozmawiamy z Pawłem Borysem, byłym prezesem PFR, współtwórcą PPK, a dziś partnerem zarządzającym MCI Capital, o korekcie na giełdach, IPO WB Group i o tym, jak mądrze inwestować na emeryturę.",
+          "Paweł Borys nie spodziewa się jednak powtórki z pęknięcia bańki internetowej czy globalnego kryzysu finansowego, kiedy giełdy traciły ponad 50%."
+        ],
+        "interest_score": 69,
+        "impact_score": 64,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "Fundamenty są jednak zdrowsze niż w 2000 roku, bo to realne firmy z realnymi klientami i przychodami."
+          },
+          {
+            "factor": "Ryzyko operacyjne lub finansowe",
+            "excerpt": "Za ostrożnością przemawiają rozszerzające się spready kredytowe, rosnące zadłużenie hyperscalerów i wysokie wyceny w relacji do przepływów pieniężnych."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "PKO BP",
+            "sections": [
+              "finanse",
+              "makro"
+            ],
+            "terms": [
+              "stop* procentow*",
+              "RPP",
+              "kredyt*",
+              "bank*",
+              "NBP"
+            ],
+            "reason": "Działalność bankowa; temat może dotyczyć kosztu finansowania, popytu na kredyt lub wyniku odsetkowego.",
+            "source": "https://www.pkobp.pl/o-banku",
+            "relation": "Wymieniona w tekście",
+            "matched_topics": [
+              "kredyt*",
+              "bank*"
+            ],
+            "checked_at": "2026-10-07"
+          },
+          {
+            "name": "Budimex",
+            "sections": [
+              "przemysl"
+            ],
+            "terms": [
+              "budownictw*",
+              "infrastruktur*",
+              "kolej*",
+              "drog*",
+              "kontrakt*"
+            ],
+            "reason": "Budownictwo infrastrukturalne i kolejowe; możliwy związek z popytem na inwestycje i kontrakty.",
+            "source": "https://budimex.pl/o-nas/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "kolej*"
+            ],
+            "checked_at": "2026-10-07"
+          },
+          {
+            "name": "Asseco",
+            "sections": [
+              "technologie"
+            ],
+            "terms": [
+              "oprogramowan*",
+              "informaty*",
+              "cyfryzac*",
+              "AI",
+              "sztuczn* inteligenc*"
+            ],
+            "reason": "Producent oprogramowania; temat może dotyczyć popytu na rozwiązania informatyczne.",
+            "source": "https://inwestor.asseco.com/o-asseco/aktualnosci/asseco-najwiekszym-producentem-oprogramowania-w-europie-srodkowo-wschodniej-5425/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "AI"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "218cfbf21b951cb6db11acccfb6afa9609ea8e0696daabf20c7f50fa9b16513a"
+      }
+    },
+    {
+      "id": "e0d3bc3228208a63",
+      "title": "LPP, Lubawa, Echo Investment, Mercator Medical – kalendarium publikacji raportów za III kwartal na GPW",
+      "url": "https://strefainwestorow.pl/wydarzenia/kalendarium-publikacji-raportow-kwartalnych-5-tydzien-listopad-2026",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "konsumpcja",
+        "nieruchomosci"
+      ],
+      "companies": [
+        "Echo Investment",
+        "GTC",
+        "LPP"
+      ],
+      "match_reasons": {
+        "konsumpcja": [
+          "Firma: LPP"
+        ],
+        "nieruchomosci": [
+          "Firma: Echo Investment"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-11-29T18:54:57+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "W nadchodzącym tygodniu na Giełdzie Papierów Wartościowych w Warszawie opublikowanych zostanie łącznie 38 raportów okresowych. To już końcówka sezonu. Wszystkie raporty zostaną opublikowane w poniedziałek, w ostatni dzień listopada. Jedynie raport LPP, ze względu na przesunięty rok obrotowy, zostanie opublikowany w czwartek."
+        },
+        {
+          "type": "paragraph",
+          "text": "W poniedziałek raport opublikuje Lubawa #LBW z mWIG40, spółka działająca w segmencie wyrobów tekstylnych i sprzętu dla służb mundurowych oraz Echo Investment #ECH, który pokaże sytuację w sektorze deweloperów nieruchomości komercyjnych i mieszkaniowych. Obok nich raport pokaże Mercator Medical #MRC , producent rękawic i wyrobów medycznych jednorazowego użytku. W tym samym dniu uwagę zwrócą również spółki technologiczne: Scanway #SCW , działająca w obszarze optyki satelitarnej i inspekcji przemysłowej, Scope Fluidics #SCP z sektora diagnostyki medycznej oraz Creotech Quantum #CRQ , reprezentująca segment technologii kwantowych i kosmicznych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Z kolei w czwartek, 3 grudnia, zobaczymy jedyny raport z WIG20. Wyniki zaprezentuje LPP #LPP , polski producent i dystrybutor odzieży, właściciel marek takich jak Reserved czy Cropp, którego wyniki zwykle przyciągają szeroką uwagę inwestorów z uwagi na skalę działalności i ekspozycję na rynki zagraniczne."
+        },
+        {
+          "type": "paragraph",
+          "text": "W tabeli poniżej przedstawiamy pełne zestawienie dat publikacji raportów w nadchodzącym tygodniu:"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Nazwa skrócona | Ticker | Nazwa pełna | Raport | Indeks"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Poniedziałek 30 listopada"
+        },
+        {
+          "type": "paragraph",
+          "text": "| LUBAWA | LBW | Lubawa SA | Raport za III kwartał | mWIG40"
+        },
+        {
+          "type": "paragraph",
+          "text": "| CRQUANTUM | CRQ | Creotech Quantum SA | Raport za III kwartał | sWIG80"
+        },
+        {
+          "type": "paragraph",
+          "text": "| ECHO | ECH | Echo Investment SA | Raport za III kwartał | sWIG80"
+        },
+        {
+          "type": "paragraph",
+          "text": "| MERCATOR | MRC | Mercator Medical SA | Raport za III kwartał | sWIG80"
+        },
+        {
+          "type": "paragraph",
+          "text": "| NIEWIADOW | GNS | Grupa Niewiadów - PGM SA | Raport za III kwartał | sWIG80"
+        },
+        {
+          "type": "paragraph",
+          "text": "| SCANWAY | SCW | Scanway SA | Raport za III kwartał | sWIG80"
+        },
+        {
+          "type": "paragraph",
+          "text": "| SCPFL | SCP | Scope Fluidics SA | Raport za III kwartał | sWIG80"
+        },
+        {
+          "type": "paragraph",
+          "text": "| SNTVERSE | SVE | Synthaverse SA | Raport za III kwartał | sWIG80"
+        },
+        {
+          "type": "paragraph",
+          "text": "| TARCZYNSKI | TAR | Tarczyński SA | Raport za III kwartał | sWIG80"
+        },
+        {
+          "type": "paragraph",
+          "text": "| ADATEX | ADX | Adatex SA | Raport za III kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| ASMGROUP | ASM | ASM Group SA | Raport za III kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| ATLANTAPL | ATP | Atlanta Poland SA | Raport za I kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| BIOMAXIMA | BMX | BioMaxima SA | Raport za III kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| CLOUD | CLD | Cloud Technologies SA | Raport za III kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| CZTOREBKA | CZT | Czerwona Torebka SA | Raport za III kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| DBENERGY | DBE | DB Energy SA | Raport za I kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| DRAGOENT | DGE | Drago entertainment SA | Raport za III kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| FASTFIN | FFI | Fast Finance SA w restrukturyzacji | Raport roczny |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| GENOMTEC | GMT | Genomtec SA | Raport za III kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| GETIN | GTN | Getin Holding SA | Raport za III kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| GTC | GTC | GTC SA | Raport za III kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| HARPER | HRP | Harper Hygienics SA | Raport za III kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| INTERBUD | ITB | Interbud-Lublin SA | Raport za III kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| KCI | KCI | KCI SA | Raport za III kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| KGL | KGL | KGL SA | Raport za III kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| LESS | LES | Luna Global SA | Raport za III kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| MCR | MCR | MCR SA | Raport za I półrocze |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| MLSYSTEM | MLS | ML System SA | Raport za III kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| MONNARI | MON | Monnari Trade SA | Raport za III kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| MWTRADE | MWT | M.W. Trade SA | Raport za III kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| ONEMORE | OML | One More Level SA | Raport za III kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| OTMUCHOW | OTM | ZPC Otmuchów SA | Raport za III kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| PBSFINANSE | PBF | PBS Finanse SA | Raport za III kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| PEKABEX | PBX | Pekabex SA | Raport za III kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| TBULL | TBL | T-Bull SA | Raport za III kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| TENDERHUT | THG | TenderHut SA | Raport za III kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| URTESTE | URT | Urteste SA | Raport za III kwartał |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Czwartek 3 grudnia"
+        },
+        {
+          "type": "paragraph",
+          "text": "| LPP | LPP | LPP SA | Raport za III kwartał | WIG20"
+        }
+      ],
+      "author": "Piotr Kwestarz",
+      "published_display": "29.11.2026 17:00",
+      "content_sha256": "215db02f8f1b0114b4e5dceaa876279408d9b324630d533bd4299fc75a158a0e",
+      "date": "2026-11-29",
+      "saved_at": "2026-11-29T18:54:57+00:00",
+      "content_checked_at": "2026-11-29T18:54:57+00:00",
+      "published_time": "17:00",
+      "published_at": "2026-11-29T17:00+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "W nadchodzącym tygodniu na Giełdzie Papierów Wartościowych w Warszawie opublikowanych zostanie łącznie 38 raportów okresowych.",
+          "W poniedziałek raport opublikuje Lubawa #LBW z mWIG40, spółka działająca w segmencie wyrobów tekstylnych i sprzętu dla służb mundurowych oraz Echo Investment #ECH, który pokaże sytuację w sektorze deweloperów nieruchomości komercyjnych i mieszkaniowych.",
+          "Obok nich raport pokaże Mercator Medical #MRC , producent rękawic i wyrobów medycznych jednorazowego użytku."
+        ],
+        "interest_score": 51,
+        "impact_score": 42,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "Wyniki zaprezentuje LPP #LPP , polski producent i dystrybutor odzieży, właściciel marek takich jak Reserved czy Cropp, którego wyniki zwykle przyciągają szeroką uwagę inwestorów z uwagi na skalę działalności i ekspozycję na rynki zagraniczne."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "Dom Development",
+            "sections": [
+              "nieruchomosci",
+              "makro"
+            ],
+            "terms": [
+              "mieszkani*",
+              "deweloper*",
+              "kredyt*",
+              "stop* procentow*",
+              "nieruchomoś*"
+            ],
+            "reason": "Deweloper mieszkaniowy; temat może dotyczyć popytu, finansowania zakupu i podaży mieszkań.",
+            "source": "https://www.domd.pl/pl-pl/krakow/o-nas",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "mieszkani*",
+              "deweloper*",
+              "nieruchomoś*"
+            ],
+            "checked_at": "2026-10-07"
+          },
+          {
+            "name": "Develia",
+            "sections": [
+              "nieruchomosci"
+            ],
+            "terms": [
+              "mieszkani*",
+              "deweloper*",
+              "najem",
+              "najmu",
+              "nieruchomoś*"
+            ],
+            "reason": "Deweloper mieszkaniowy; możliwy związek z warunkami sprzedaży i rynku mieszkań.",
+            "source": "https://develia.pl/pl/o-nas/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "mieszkani*",
+              "deweloper*",
+              "nieruchomoś*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "215db02f8f1b0114b4e5dceaa876279408d9b324630d533bd4299fc75a158a0e"
+      }
+    },
+    {
+      "id": "382cfbe22062f849",
+      "title": "Podsumowanie tygodnia - średnia SMA100 broni spadków na WIG",
+      "url": "https://strefainwestorow.pl/blog/podsumowanie-sesji/podsumowanie-tygodnia-srednia-sma100-broni-spadkow-na-wig",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: WIG"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-11-29T18:54:57+00:00",
+      "body": [
+        {
+          "type": "heading",
+          "text": "Pełna treść dostępna jest tylko dla płatnych abonentów StrefaInwestorow.pl."
+        },
+        {
+          "type": "heading",
+          "text": "Zarejestruj się Zaloguj się"
+        },
+        {
+          "type": "heading",
+          "text": "Trwa nabór do Strefy Inwestorów"
+        },
+        {
+          "type": "heading",
+          "text": "Rejestracja w serwisie Strefa Inwestorów odbywa się w ramach naborów. Ostatni przed wakacjami nabór do społeczności inwestorów trwać będzie tylko do niedzieli, 22 czerwca 2025 roku. Sprawdź szczegóły i dołącz już teraz."
+        },
+        {
+          "type": "heading",
+          "text": "Oto, co zyskujesz dołączając teraz do Strefy Inwestorów:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Komentarze giełdowe - omówienie sesji giełdowej - indeksy i wybrane spółki"
+        },
+        {
+          "type": "paragraph",
+          "text": "Podsumowanie tygodnia - komentarz weekendowy - zobacz przykładowy wpis"
+        },
+        {
+          "type": "paragraph",
+          "text": "Edukacyjny portfel inwestycyjny Strefy Inwestorów – praktyczne przykłady inwestowania w akcje, głównie z GPW w oparciu o analizę wykresów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Edukacyjny portfel \"Petard\" – praktyczne przykłady inwestowania w akcje spółek z GPW w oparciu o analizę fundamentalną."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Ewy Walkowiak \"W poszukiwaniu sygnałów\" - techniki DiNapoli'ego na GPW."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Tomasza Krynickiego \"Impuls i korekta\" - w poszukiwaniu okazji inwestycyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Rafała Irzyńskiego \"Fundamenty i Spekulacja\" - w poszukiwaniu okazji inwestycyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Podcast \"21% Rocznie EXTRA | Jak inwestować\" - cotygodniowe omówienie sytuacji wybranych spółek z polskiej giełdy w przystępnej formie audio."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pakiet Środy z Siłą Relatywną (SzSR) , a w nim:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wykład wideo \"Jak inwestować siłą relatywną?\""
+        },
+        {
+          "type": "paragraph",
+          "text": "21 stronicowy Raport PDF na temat strategii inwestowania siłą relatywną oraz jej skuteczności, zatytułowany \"Siła Relatywna – Prawda czy Złudzenie\" ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Co tydzień w środę komentarz w blogu opisujący sytuację rynkową okiem Siły Relatywnej, pozwalający prowadzić portfel z użyciem tej strategii inwestowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Artykuły edukacyjne - praktyczna wiedza w przystępnej formie, gotowa do zastosowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dostęp do bieżących dyskusji w gronie innych inwestorów giełdowych."
+        },
+        {
+          "type": "heading",
+          "text": "Bonusy:"
+        },
+        {
+          "type": "paragraph",
+          "text": "BONUS SPECJALNY ①: Miesięczny abonament w Sindicator.net - całkowicie bezpłatny dostęp do skanera rynku giełdowego na 1 miesiąc."
+        }
+      ],
+      "author": "Paweł Biedrzycki",
+      "published_display": "29.11.2026 16:21",
+      "content_sha256": "179c98fe28a36ec176e55e02b484ae6f88097c981a920bfe7285150c945a4bf1",
+      "date": "2026-11-29",
+      "saved_at": "2026-11-29T18:54:57+00:00",
+      "content_checked_at": "2026-11-29T18:54:57+00:00",
+      "published_time": "16:21",
+      "published_at": "2026-11-29T16:21+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Edukacyjny portfel inwestycyjny Strefy Inwestorów – praktyczne przykłady inwestowania w akcje, głównie z GPW w oparciu o analizę wykresów.",
+          "Edukacyjny portfel \"Petard\" – praktyczne przykłady inwestowania w akcje spółek z GPW w oparciu o analizę fundamentalną.",
+          "21 stronicowy Raport PDF na temat strategii inwestowania siłą relatywną oraz jej skuteczności, zatytułowany \"Siła Relatywna – Prawda czy Złudzenie\" ."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "179c98fe28a36ec176e55e02b484ae6f88097c981a920bfe7285150c945a4bf1"
+      }
+    },
+    {
+      "id": "3bdb7fac3125c078",
+      "title": "Impuls i korekta - 29 listopada 2026",
+      "url": "https://strefainwestorow.pl/impuls-i-korekta/impuls-i-korekta-29-listopada-2026",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-11-29T18:54:57+00:00",
+      "body": [
+        {
+          "type": "heading",
+          "text": "Pełna treść dostępna jest tylko dla płatnych abonentów StrefaInwestorow.pl."
+        },
+        {
+          "type": "heading",
+          "text": "Zarejestruj się Zaloguj się"
+        },
+        {
+          "type": "heading",
+          "text": "Trwa nabór do Strefy Inwestorów"
+        },
+        {
+          "type": "heading",
+          "text": "Rejestracja w serwisie Strefa Inwestorów odbywa się w ramach naborów. Ostatni przed wakacjami nabór do społeczności inwestorów trwać będzie tylko do niedzieli, 22 czerwca 2025 roku. Sprawdź szczegóły i dołącz już teraz."
+        },
+        {
+          "type": "heading",
+          "text": "Oto, co zyskujesz dołączając teraz do Strefy Inwestorów:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Komentarze giełdowe - omówienie sesji giełdowej - indeksy i wybrane spółki"
+        },
+        {
+          "type": "paragraph",
+          "text": "Podsumowanie tygodnia - komentarz weekendowy - zobacz przykładowy wpis"
+        },
+        {
+          "type": "paragraph",
+          "text": "Edukacyjny portfel inwestycyjny Strefy Inwestorów – praktyczne przykłady inwestowania w akcje, głównie z GPW w oparciu o analizę wykresów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Edukacyjny portfel \"Petard\" – praktyczne przykłady inwestowania w akcje spółek z GPW w oparciu o analizę fundamentalną."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Ewy Walkowiak \"W poszukiwaniu sygnałów\" - techniki DiNapoli'ego na GPW."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Tomasza Krynickiego \"Impuls i korekta\" - w poszukiwaniu okazji inwestycyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Rafała Irzyńskiego \"Fundamenty i Spekulacja\" - w poszukiwaniu okazji inwestycyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Podcast \"21% Rocznie EXTRA | Jak inwestować\" - cotygodniowe omówienie sytuacji wybranych spółek z polskiej giełdy w przystępnej formie audio."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pakiet Środy z Siłą Relatywną (SzSR) , a w nim:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wykład wideo \"Jak inwestować siłą relatywną?\""
+        },
+        {
+          "type": "paragraph",
+          "text": "21 stronicowy Raport PDF na temat strategii inwestowania siłą relatywną oraz jej skuteczności, zatytułowany \"Siła Relatywna – Prawda czy Złudzenie\" ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Co tydzień w środę komentarz w blogu opisujący sytuację rynkową okiem Siły Relatywnej, pozwalający prowadzić portfel z użyciem tej strategii inwestowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Artykuły edukacyjne - praktyczna wiedza w przystępnej formie, gotowa do zastosowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dostęp do bieżących dyskusji w gronie innych inwestorów giełdowych."
+        },
+        {
+          "type": "heading",
+          "text": "Bonusy:"
+        },
+        {
+          "type": "paragraph",
+          "text": "BONUS SPECJALNY ①: Miesięczny abonament w Sindicator.net - całkowicie bezpłatny dostęp do skanera rynku giełdowego na 1 miesiąc."
+        }
+      ],
+      "author": "Tomasz Krynicki",
+      "published_display": "29.11.2026 15:33",
+      "content_sha256": "179c98fe28a36ec176e55e02b484ae6f88097c981a920bfe7285150c945a4bf1",
+      "date": "2026-11-29",
+      "saved_at": "2026-11-29T18:54:57+00:00",
+      "content_checked_at": "2026-11-29T18:54:57+00:00",
+      "published_time": "15:33",
+      "published_at": "2026-11-29T15:33+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Edukacyjny portfel inwestycyjny Strefy Inwestorów – praktyczne przykłady inwestowania w akcje, głównie z GPW w oparciu o analizę wykresów.",
+          "Wpisy w blogu inwestorskim Tomasza Krynickiego \"Impuls i korekta\" - w poszukiwaniu okazji inwestycyjnych.",
+          "21 stronicowy Raport PDF na temat strategii inwestowania siłą relatywną oraz jej skuteczności, zatytułowany \"Siła Relatywna – Prawda czy Złudzenie\" ."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "179c98fe28a36ec176e55e02b484ae6f88097c981a920bfe7285150c945a4bf1"
+      }
+    },
+    {
+      "id": "a8692fbc9af53b77",
+      "title": "W poszukiwaniu sygnałów - 29 listopad 2026 -Odbicie od wsparć dziennych na indeksach GPW",
+      "url": "https://strefainwestorow.pl/blog/w-poszukiwaniu-sygnalow/w-poszukiwaniu-sygnalow-29-listopad-2026-odbicie-od-wsparc-dziennych",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-11-29T18:54:57+00:00",
+      "body": [
+        {
+          "type": "heading",
+          "text": "Pełna treść dostępna jest tylko dla płatnych abonentów StrefaInwestorow.pl."
+        },
+        {
+          "type": "heading",
+          "text": "Zarejestruj się Zaloguj się"
+        },
+        {
+          "type": "heading",
+          "text": "Trwa nabór do Strefy Inwestorów"
+        },
+        {
+          "type": "heading",
+          "text": "Rejestracja w serwisie Strefa Inwestorów odbywa się w ramach naborów. Ostatni przed wakacjami nabór do społeczności inwestorów trwać będzie tylko do niedzieli, 22 czerwca 2025 roku. Sprawdź szczegóły i dołącz już teraz."
+        },
+        {
+          "type": "heading",
+          "text": "Oto, co zyskujesz dołączając teraz do Strefy Inwestorów:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Komentarze giełdowe - omówienie sesji giełdowej - indeksy i wybrane spółki"
+        },
+        {
+          "type": "paragraph",
+          "text": "Podsumowanie tygodnia - komentarz weekendowy - zobacz przykładowy wpis"
+        },
+        {
+          "type": "paragraph",
+          "text": "Edukacyjny portfel inwestycyjny Strefy Inwestorów – praktyczne przykłady inwestowania w akcje, głównie z GPW w oparciu o analizę wykresów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Edukacyjny portfel \"Petard\" – praktyczne przykłady inwestowania w akcje spółek z GPW w oparciu o analizę fundamentalną."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Ewy Walkowiak \"W poszukiwaniu sygnałów\" - techniki DiNapoli'ego na GPW."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Tomasza Krynickiego \"Impuls i korekta\" - w poszukiwaniu okazji inwestycyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Rafała Irzyńskiego \"Fundamenty i Spekulacja\" - w poszukiwaniu okazji inwestycyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Podcast \"21% Rocznie EXTRA | Jak inwestować\" - cotygodniowe omówienie sytuacji wybranych spółek z polskiej giełdy w przystępnej formie audio."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pakiet Środy z Siłą Relatywną (SzSR) , a w nim:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wykład wideo \"Jak inwestować siłą relatywną?\""
+        },
+        {
+          "type": "paragraph",
+          "text": "21 stronicowy Raport PDF na temat strategii inwestowania siłą relatywną oraz jej skuteczności, zatytułowany \"Siła Relatywna – Prawda czy Złudzenie\" ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Co tydzień w środę komentarz w blogu opisujący sytuację rynkową okiem Siły Relatywnej, pozwalający prowadzić portfel z użyciem tej strategii inwestowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Artykuły edukacyjne - praktyczna wiedza w przystępnej formie, gotowa do zastosowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dostęp do bieżących dyskusji w gronie innych inwestorów giełdowych."
+        },
+        {
+          "type": "heading",
+          "text": "Bonusy:"
+        },
+        {
+          "type": "paragraph",
+          "text": "BONUS SPECJALNY ①: Miesięczny abonament w Sindicator.net - całkowicie bezpłatny dostęp do skanera rynku giełdowego na 1 miesiąc."
+        }
+      ],
+      "author": "Ewa Walkowiak",
+      "published_display": "29.11.2026 12:57",
+      "content_sha256": "179c98fe28a36ec176e55e02b484ae6f88097c981a920bfe7285150c945a4bf1",
+      "date": "2026-11-29",
+      "saved_at": "2026-11-29T18:54:57+00:00",
+      "content_checked_at": "2026-11-29T18:54:57+00:00",
+      "published_time": "12:57",
+      "published_at": "2026-11-29T12:57+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Edukacyjny portfel inwestycyjny Strefy Inwestorów – praktyczne przykłady inwestowania w akcje, głównie z GPW w oparciu o analizę wykresów.",
+          "Wpisy w blogu inwestorskim Ewy Walkowiak \"W poszukiwaniu sygnałów\" - techniki DiNapoli'ego na GPW.",
+          "21 stronicowy Raport PDF na temat strategii inwestowania siłą relatywną oraz jej skuteczności, zatytułowany \"Siła Relatywna – Prawda czy Złudzenie\" ."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "179c98fe28a36ec176e55e02b484ae6f88097c981a920bfe7285150c945a4bf1"
+      }
+    },
     {
       "id": "f9a418b877d8786f",
       "title": "VIGO Photonics podsumowuje III kwartał 2026: kontynuacja dynamicznego wzrostu przychodów, wyników oraz portfela zamówień",
@@ -994,7 +1937,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-11-29T10:25:38+00:00",
+      "discovered_at": "2026-11-29T18:54:57+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -1449,7 +2392,7 @@
       "published_display": "27.11.2026 21:02",
       "content_sha256": "c3c32c326eb50fe8fbe7e9b160510b4c317fd110014cf270c3b8243668cfecda",
       "saved_at": "2026-11-27T22:45:04+00:00",
-      "content_checked_at": "2026-11-29T10:25:38+00:00",
+      "content_checked_at": "2026-11-29T18:54:57+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -3624,7 +4567,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-11-29T10:25:38+00:00",
+      "discovered_at": "2026-11-29T18:54:57+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -4043,7 +4986,7 @@
       "published_display": "27.11.2026 17:02",
       "content_sha256": "db8ec942f78faeba5ddb3bfed6f5fe084bf0df06b04484d5c533504e83c431b4",
       "saved_at": "2026-11-27T22:45:04+00:00",
-      "content_checked_at": "2026-11-29T10:25:38+00:00",
+      "content_checked_at": "2026-11-29T18:54:57+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -638959,7 +639902,7 @@
           "Temat: walut"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638977,7 +639920,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -638996,7 +639939,7 @@
           "Temat: surowc"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639014,7 +639957,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639032,7 +639975,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639050,7 +639993,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639068,7 +640011,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639086,7 +640029,7 @@
           "Temat: energety"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639104,7 +640047,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639122,7 +640065,7 @@
           "Temat: przemysł"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639140,7 +640083,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639158,7 +640101,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639176,7 +640119,7 @@
           "Temat: infrastruktur"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639194,7 +640137,7 @@
           "Temat: OZE"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639212,7 +640155,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639232,7 +640175,7 @@
           "Firma: OT Logistics"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639252,7 +640195,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639270,7 +640213,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639288,7 +640231,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639306,7 +640249,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639324,7 +640267,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639342,7 +640285,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639362,7 +640305,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639380,7 +640323,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639398,7 +640341,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639416,7 +640359,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639434,7 +640377,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639454,7 +640397,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639582,7 +640525,7 @@
           "Temat: gaming"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639602,7 +640545,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639620,7 +640563,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639638,7 +640581,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639656,7 +640599,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639674,7 +640617,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639694,7 +640637,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639712,7 +640655,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639730,7 +640673,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639748,7 +640691,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639769,7 +640712,7 @@
           "Temat: paliw"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639787,7 +640730,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639805,7 +640748,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639826,7 +640769,7 @@
           "Temat: bank"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639844,7 +640787,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 158,
+      "attempts": 159,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639862,7 +640805,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639880,7 +640823,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639898,7 +640841,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639916,7 +640859,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639934,7 +640877,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639952,7 +640895,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639972,7 +640915,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -639990,7 +640933,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640010,7 +640953,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640028,7 +640971,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640046,7 +640989,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640064,7 +641007,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640084,7 +641027,7 @@
           "Firma: Trans Polonia"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640102,7 +641045,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640120,7 +641063,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640138,7 +641081,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640158,7 +641101,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640176,7 +641119,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640194,7 +641137,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640212,7 +641155,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640230,7 +641173,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640250,7 +641193,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640268,7 +641211,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640286,7 +641229,7 @@
           "Temat: gra"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640304,7 +641247,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640322,7 +641265,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -640340,7 +641283,7 @@
           "Temat: obligacj"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -640358,7 +641301,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -640376,7 +641319,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -640394,11 +641337,39 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     }
   ],
   "warnings": [
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-23/wyniki-finansowe-gaming-factory-2025-rok-plany-rozwoju",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-23/wyniki-finansowe-unimot-2025-rok",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-16/mex-polska-wyniki-finansowe-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-08/grupa-pracuj-wyniki-finansowe-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-27/wyniki-finansowe-grupy-neuca-2025-rok",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-31/wyniki-finansowe-pcc-rokita-za-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-27/wyniki-finansowe-grupy-kghm-iv-kwartal-2025-rok",
+      "error": "ValueError"
+    },
     {
       "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-26/wyniki-finansowe-pcc-exol-2025",
       "error": "ValueError"
@@ -640661,30 +641632,6 @@
     },
     {
       "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-27/wyniki-finansowe-unimot-za-i-kwartal-2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-26/wyniki-finansowe-pcc-exol-za-i-kwartal-2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-22/wyniki-finansowe-grupy-neuca-za-1q2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-20/wyniki-finansowe-benefit-systems-i-kwartal-2026-rok-czat",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-15/wyniki-finansowe-kghm-1q2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-15/wyniki-finansowe-lug-za-i-kwartal-2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-07/wyniki-finansowe-grupy-ambra-za-iii-kwartal-20252026-r-czat",
       "error": "ValueError"
     }
   ],
