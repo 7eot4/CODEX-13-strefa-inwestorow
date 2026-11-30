@@ -1,8 +1,414 @@
 {
   "schema_version": 4,
-  "last_checked": "2026-11-29T18:54:57+00:00",
+  "last_checked": "2026-11-30T01:23:42+00:00",
   "mode": "full_text",
   "articles": [
+    {
+      "id": "27e332cd39d3f205",
+      "title": "21% Rocznie 445 EXTRA | Podcast | Jak inwestować - XTB, Modivo, CD PROJEKT, ASBiS, Asseco, Rainbow, Selvita",
+      "url": "https://strefainwestorow.pl/podcast/21-rocznie-extra/28-jak-inwestowac-445",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "finanse",
+        "technologie",
+        "konsumpcja"
+      ],
+      "companies": [
+        "Asseco",
+        "CD PROJEKT",
+        "Modivo",
+        "XTB"
+      ],
+      "match_reasons": {
+        "finanse": [
+          "Firma: XTB"
+        ],
+        "technologie": [
+          "Firma: CD PROJEKT",
+          "Firma: Asseco"
+        ],
+        "konsumpcja": [
+          "Firma: Modivo"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-11-30T01:23:42+00:00",
+      "body": [
+        {
+          "type": "heading",
+          "text": "Pełna treść dostępna jest tylko dla płatnych abonentów StrefaInwestorow.pl."
+        },
+        {
+          "type": "heading",
+          "text": "Zarejestruj się Zaloguj się"
+        },
+        {
+          "type": "heading",
+          "text": "Trwa nabór do Strefy Inwestorów"
+        },
+        {
+          "type": "heading",
+          "text": "Rejestracja w serwisie Strefa Inwestorów odbywa się w ramach naborów. Ostatni przed wakacjami nabór do społeczności inwestorów trwać będzie tylko do niedzieli, 22 czerwca 2025 roku. Sprawdź szczegóły i dołącz już teraz."
+        },
+        {
+          "type": "heading",
+          "text": "Oto, co zyskujesz dołączając teraz do Strefy Inwestorów:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Komentarze giełdowe - omówienie sesji giełdowej - indeksy i wybrane spółki"
+        },
+        {
+          "type": "paragraph",
+          "text": "Podsumowanie tygodnia - komentarz weekendowy - zobacz przykładowy wpis"
+        },
+        {
+          "type": "paragraph",
+          "text": "Edukacyjny portfel inwestycyjny Strefy Inwestorów – praktyczne przykłady inwestowania w akcje, głównie z GPW w oparciu o analizę wykresów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Edukacyjny portfel \"Petard\" – praktyczne przykłady inwestowania w akcje spółek z GPW w oparciu o analizę fundamentalną."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Ewy Walkowiak \"W poszukiwaniu sygnałów\" - techniki DiNapoli'ego na GPW."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Tomasza Krynickiego \"Impuls i korekta\" - w poszukiwaniu okazji inwestycyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Rafała Irzyńskiego \"Fundamenty i Spekulacja\" - w poszukiwaniu okazji inwestycyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Podcast \"21% Rocznie EXTRA | Jak inwestować\" - cotygodniowe omówienie sytuacji wybranych spółek z polskiej giełdy w przystępnej formie audio."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pakiet Środy z Siłą Relatywną (SzSR) , a w nim:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wykład wideo \"Jak inwestować siłą relatywną?\""
+        },
+        {
+          "type": "paragraph",
+          "text": "21 stronicowy Raport PDF na temat strategii inwestowania siłą relatywną oraz jej skuteczności, zatytułowany \"Siła Relatywna – Prawda czy Złudzenie\" ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Co tydzień w środę komentarz w blogu opisujący sytuację rynkową okiem Siły Relatywnej, pozwalający prowadzić portfel z użyciem tej strategii inwestowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Artykuły edukacyjne - praktyczna wiedza w przystępnej formie, gotowa do zastosowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dostęp do bieżących dyskusji w gronie innych inwestorów giełdowych."
+        },
+        {
+          "type": "heading",
+          "text": "Bonusy:"
+        },
+        {
+          "type": "paragraph",
+          "text": "BONUS SPECJALNY ①: Miesięczny abonament w Sindicator.net - całkowicie bezpłatny dostęp do skanera rynku giełdowego na 1 miesiąc."
+        }
+      ],
+      "author": "Paweł Biedrzycki",
+      "published_display": "29.11.2026 20:51",
+      "content_sha256": "179c98fe28a36ec176e55e02b484ae6f88097c981a920bfe7285150c945a4bf1",
+      "date": "2026-11-29",
+      "saved_at": "2026-11-30T01:23:42+00:00",
+      "content_checked_at": "2026-11-30T01:23:42+00:00",
+      "published_time": "20:51",
+      "published_at": "2026-11-29T20:51+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Edukacyjny portfel inwestycyjny Strefy Inwestorów – praktyczne przykłady inwestowania w akcje, głównie z GPW w oparciu o analizę wykresów.",
+          "Edukacyjny portfel \"Petard\" – praktyczne przykłady inwestowania w akcje spółek z GPW w oparciu o analizę fundamentalną.",
+          "21 stronicowy Raport PDF na temat strategii inwestowania siłą relatywną oraz jej skuteczności, zatytułowany \"Siła Relatywna – Prawda czy Złudzenie\" ."
+        ],
+        "interest_score": 33,
+        "impact_score": 20,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [
+          {
+            "name": "CD PROJEKT",
+            "sections": [
+              "technologie"
+            ],
+            "terms": [
+              "gaming*",
+              "gry",
+              "gier",
+              "premier*",
+              "Wiedźmin",
+              "Cyberpunk",
+              "Steam"
+            ],
+            "reason": "Produkcja i sprzedaż gier — związek z premierami, sprzedażą i warunkami rynku gamingowego.",
+            "source": "https://www.cdprojekt.com/pl/grupa-kapitalowa/",
+            "relation": "Wymieniona w tekście",
+            "matched_topics": [],
+            "checked_at": "2026-10-07"
+          },
+          {
+            "name": "Asseco",
+            "sections": [
+              "technologie"
+            ],
+            "terms": [
+              "oprogramowan*",
+              "informaty*",
+              "cyfryzac*",
+              "AI",
+              "sztuczn* inteligenc*"
+            ],
+            "reason": "Producent oprogramowania; temat może dotyczyć popytu na rozwiązania informatyczne.",
+            "source": "https://inwestor.asseco.com/o-asseco/aktualnosci/asseco-najwiekszym-producentem-oprogramowania-w-europie-srodkowo-wschodniej-5425/",
+            "relation": "Wymieniona w tekście",
+            "matched_topics": [],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "179c98fe28a36ec176e55e02b484ae6f88097c981a920bfe7285150c945a4bf1"
+      }
+    },
+    {
+      "id": "0ff56de1d2893cf2",
+      "title": "Skrót wiadomości: sobota-niedziela, 28-29 listopada",
+      "date": "2026-11-29",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261129/skrot-wiadomosci-sobota-niedziela-28-29-listopada",
+      "source": "Strefa Inwestorów",
+      "category": "Skróty wiadomości",
+      "kind": "roundup",
+      "attempts": 0,
+      "discovered_at": "2026-11-30T01:23:42+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Przegląd najważniejszych wiadomości gospodarczych, krajowych i ze świata z soboty i niedzieli, 28-29 listopada."
+        },
+        {
+          "type": "heading",
+          "text": "WIADOMOŚCI GOSPODARCZE KRAJ I ŚWIAT ----------------------------------"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ukraina przeprowadziła w nocy z piątku na sobotę ataki dronowe na obiekty sektora naftowego w europejskiej części Rosji: rafinerię w Nowoszachtyńsku w obwodzie rostowskim i przepompownię ropy naftowej w obwodzie samarskim – poinformował portal Ukrainska Prawda."
+        },
+        {
+          "type": "paragraph",
+          "text": "Do końca roku planowana jest finalizacja pierwszej umowa dot. wieloletniego finansowania infrastrukturalnej inwestycji samorządowej w programie Horyzont 50 - zapowiedział prezes BGK Mirosław Czekaj. Bank ma wesprzeć projekt dotyczący ochrony zdrowia o wartości przekraczającej 120 mln zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "Do Polski dotarła z USA pierwsza dostawa LNG dla Orlenu, realizowana w ramach długoterminowego kontraktu z Venture Global Plaquemines LNG. Ładunek odpowiadający prawie 95 mln m sześc. gazu ziemnego po regazyfikacji dostarczył gazowiec „Święta Barbara” z floty koncernu - podał w sobotę Orlen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Komisja Europejska chce odroczyć do 1 stycznia 2030 r. nowe zasady obliczania emisji CO2 przez niektóre samochody hybrydowe ładowane z gniazdka (typu plug-in). Chodzi o pojazdy, które mogą przejechać co najmniej 80 km wyłącznie na napędzie elektrycznym."
+        },
+        {
+          "type": "paragraph",
+          "text": "Szwedzki producent zbrojeniowy Saab oświadczył w sobotę, że zawarł z ukraińską armią umowę na zakup radarów Giraffe 1X. Firma podała, że wartość transakcji wynosi 492 mln dolarów. Pierwsze radary do Ukrainy mają trafić w 2027 roku."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sprzymierzeni z Iranem jemeńscy rebelianci Huti zagrozili w niedzielę, że zaatakują porty Arabii Saudyjskiej nad Morzem Czerwonym, w tym Dżuddę, w odwecie za saudyjski atak na duży terminal paliwowy na kontrolowanym przez nich terytorium w zachodniej części Jemenu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Drony należące do ukraińskiej armii zaatakowały zakłady chemiczne produkujące paliwo do rosyjskich pocisków rakietowych w Togliatti w południowej części Rosji – podał w niedzielę ukraiński portal specjalizujący się w tematyce wojskowej Militarnyj. Na terenie fabryki doszło do eksplozji i wybuchł pożar."
+        },
+        {
+          "type": "paragraph",
+          "text": "Siły rosyjskie przeprowadziły w niedzielę atak na fabrykę tytoniową należącą do koncernu British American Tobacco (BAT) w mieście Pryłuki w obwodzie czernihowskim na północy Ukrainy. Zakład ten został zaatakowany już po raz drugi tej jesieni."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na stacjach benzynowych w Petersburgu w Rosji brakuje paliwa - poinformował w niedzielę portal The Moscow Times. To jeden ze skutków ukraińskich ataków na rosyjskie rafinerie. Kreml awaryjnie kupuje paliwo w Maroku, Turcji i Egipcie."
+        },
+        {
+          "type": "heading",
+          "text": "WYDARZENIA Z KRAJU-----------------"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sąd Apelacyjny w Warszawie oddalił zażalenie prezydenta Warszawy Rafała Trzaskowskiego na decyzję sądu okręgowego uchylającą odmowę przedłużenia zgromadzenia przed Trybunałem Konstytucyjnym - poinformowała w sobotę rzecznik prasowa ds. cywilnych Sądu Apelacyjnego w Warszawie sędzia Alicja Fronczyk."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kierująca Trybunałem Konstytucyjnym Anna Korwin-Piotrowska poinformowała, że sędziowie Trybunału będą podejmować dalsze działania zmierzające do tego, by wszyscy mogli „bezproblemowo” wchodzić do TK. Przede wszystkim chodzi o obywateli, aby mogli złożyć skargi konstytucyjne - dodała."
+        },
+        {
+          "type": "paragraph",
+          "text": "Polska Agencja Kosmiczna (POLSA) poinformowała w niedzielę, że monitoruje ważący 5 ton człon chińskiej rakiety ZQ-2E, który w najbliższych dniach ma ponownie wejść w atmosferę Ziemi. Jak przekazała, nie można wykluczyć przesunięcia trajektorii i przelotów obiektu nad terytorium Polski."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ograniczenia prawne i proceduralne, zarówno polskie, jak i sojusznicze, dotyczące możliwych reakcji na naruszenia naszej przestrzeni powietrznej, powinny zostać zniesione - ocenił w rozmowie z Wirtualną Polską szef BBN Bartosz Grodecki."
+        },
+        {
+          "type": "heading",
+          "text": "WYDARZENIA Z ZAGRANICY----------------------"
+        },
+        {
+          "type": "paragraph",
+          "text": "Około sześciu dronów zaatakowało brytyjską bazę lotniczą RAF Lakenheath 13 listopada i zostało odpartych przez rozmieszczone tam amerykańskie systemy obrony - podał w sobotę dziennik „Financial Times”, powołując się na osoby zaznajomione ze sprawą. Bezzałogowców nie odnaleziono."
+        },
+        {
+          "type": "paragraph",
+          "text": "Uzbrojeni napastnicy wdarli się na pokład i przejęli kontrolę nad statkiem u południowych wybrzeży Jemenu – poinformowała w sobotę brytyjska agencja ds. bezpieczeństwa morskiego UKMTO."
+        },
+        {
+          "type": "paragraph",
+          "text": "Urzędujący burmistrz Tajpej Chiang Wan-an z opozycyjnego Kuomintangu (KMT) ogłosił swoje zwycięstwo w wyborach lokalnych, pokonując Pumę Shena z rządzącej Demokratycznej Partii Postępowej (DPP) – podała w sobotę wieczorem agencja CNA. Wygrana w stolicy to istotny impuls dla KMT przed wyborami prezydenckimi w 2028 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ukraina przygotowuje kolejne uderzenia, których celem ma być całkowite zniszczenie Mostu Kerczeńskiego, łączącego okupowany Krym z Rosją – podał w sobotę brytyjski dziennik „Daily Telegraph”, powołując się na ukraińskie źródła wojskowe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Międzynarodowy Trybunał Prawa Morza odrzucił w sobotę wniosek Argentyny o zastosowanie środków tymczasowych w celu wstrzymania zatwierdzonych przez Wielką Brytanię odwiertów naftowych w pobliżu spornego archipelagu Falklandów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Oddanie Donbasu Rosji byłoby punktem krytycznym dla Ukrainy i oznaczałoby porzucenie jej mieszkańców – ocenił dowódca ukraińskiego 3. Korpusu Armijnego Andrij Biłecki w rozmowie z „Washington Post”. Generał wskazał, że jedynym sposobem wywarcia presji na Moskwę są sukcesy na polu walki."
+        },
+        {
+          "type": "paragraph",
+          "text": "Premier Izraela Benjamin Netanjahu po raz pierwszy zaproponował w sobotę utworzenie rządu jedności, w którym stanowisko premiera w ramach rotacji objąłby początkowo lider opozycji i były szef sztabu armii Gadi Ajzenkot, a następnie on sam. Część ugrupowań opozycyjnych już odrzuciła tę propozycję."
+        },
+        {
+          "type": "paragraph",
+          "text": "Platformy streamingowe będą musiały przeznaczać część pieniędzy zarobionych w Norwegii na krajowe filmy i seriale. Przepisy wejdą w życie 1 stycznia 2027 r. Szczegółowe rozwiązania przedstawił w sobotę Mediatilsynet – norweski odpowiednik KRRiT."
+        },
+        {
+          "type": "paragraph",
+          "text": "W wyniku rosyjskich ataków w Kijowie uszkodzone zostały infrastruktura krytyczna i budynek administracyjny, zginęła kobieta; w Białej Cerkwi uszkodzono obiekt energetyczny, a trzy osoby zostały ranne – podały w sobotę na Telegramie władze stolicy Ukrainy i obwodu kijowskiego."
+        },
+        {
+          "type": "paragraph",
+          "text": "Osiem państw, w tym m.in. Polska i Francja, zaapelowało w sobotę we wspólnym oświadczeniu, aby wybory parlamentarne i prezydenckie w Palestynie odbyły się w pierwszym trymestrze 2027 r. - podała agencja AFP. Wybory miały się odbyć w tę sobotę, ale zostały przełożone na wrzesień 2027 roku."
+        },
+        {
+          "type": "paragraph",
+          "text": "NATO powinno reagować na powtarzające się i celowe naruszenia swojej przestrzeni powietrznej przez Rosję, w tym zestrzeliwać naruszające ją samoloty, a także stosować asymetryczne środki gospodarcze lub cybernetyczne – powiedział w niedzielę prezydent Czech Petr Pavel."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kijów jest gotowy na zawieszenie broni z Rosją wzdłuż obecnej linii frontu i przejście do dyplomacji, lecz nigdy nie uzna rosyjskiej aneksji okupowanych terytoriów - powiedział w niedzielę prezydent Ukrainy Wołodymyr Zełenski w wywiadzie dla arabskiej telewizji Al-Dżazira."
+        },
+        {
+          "type": "paragraph",
+          "text": "Frekwencja w niedzielnych wyborach parlamentarnych w Hiszpanii na godz. 18 przekroczyła 68 proc. – wynika z danych hiszpańskiego MSW. To około 14,5 pkt. proc. więcej niż w poprzednich wyborach w 2023 r. o tej samej porze i rekordowa frekwencja na dwie godziny przed zakończeniem głosowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "pat/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "29.11.2026 20:02",
+      "content_sha256": "256f24b7603280b345c298341238bdd81bb86a0f0788e8d0b1eb842289819478",
+      "saved_at": "2026-11-30T01:23:42+00:00",
+      "content_checked_at": "2026-11-30T01:23:42+00:00",
+      "sections": [
+        "skroty",
+        "makro",
+        "finanse",
+        "energia",
+        "przemysl"
+      ],
+      "companies": [
+        "Orlen"
+      ],
+      "match_reasons": {
+        "skroty": [
+          "Skrót wiadomości"
+        ],
+        "makro": [
+          "Temat: dolar"
+        ],
+        "finanse": [
+          "Temat: bank"
+        ],
+        "energia": [
+          "Firma: Orlen",
+          "Temat: energety",
+          "Temat: ropy",
+          "Temat: paliw",
+          "Temat: gazu",
+          "Temat: gazow"
+        ],
+        "przemysl": [
+          "Temat: infrastruktur",
+          "Temat: zbrojeni",
+          "Temat: chemiczn",
+          "Temat: kolej"
+        ]
+      },
+      "published_time": "20:02",
+      "published_at": "2026-11-29T20:02+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Do końca roku planowana jest finalizacja pierwszej umowa dot. wieloletniego finansowania infrastrukturalnej inwestycji samorządowej w programie Horyzont 50 - zapowiedział prezes BGK Mirosław Czekaj.",
+          "Bank ma wesprzeć projekt dotyczący ochrony zdrowia o wartości przekraczającej 120 mln zł.",
+          "Około sześciu dronów zaatakowało brytyjską bazę lotniczą RAF Lakenheath 13 listopada i zostało odpartych przez rozmieszczone tam amerykańskie systemy obrony - podał w sobotę dziennik „Financial Times”, powołując się na osoby zaznajomione ze sprawą."
+        ],
+        "interest_score": 33,
+        "impact_score": 20,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [
+          {
+            "name": "Orlen",
+            "sections": [
+              "energia"
+            ],
+            "terms": [
+              "ropa",
+              "ropy",
+              "paliw*",
+              "gaz",
+              "gazu",
+              "energi*",
+              "offshore",
+              "wiatrow*"
+            ],
+            "reason": "Paliwa, gaz i energetyka, w tym morska energetyka wiatrowa.",
+            "source": "https://raportroczny.orlen.pl/sprawozdanie-z-dzialalnosci/nasza-dzialalnosc-w-2025-r/energy/",
+            "relation": "Wymieniona w tekście",
+            "matched_topics": [
+              "ropy"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "256f24b7603280b345c298341238bdd81bb86a0f0788e8d0b1eb842289819478"
+      }
+    },
     {
       "id": "684b27b11face78f",
       "title": "Bańka AI pęka? IPO WB Group. Jak inwestować na emeryturę? - Paweł Borys | Procent Składany",
@@ -1937,7 +2343,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-11-29T18:54:57+00:00",
+      "discovered_at": "2026-11-30T01:23:42+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -2392,7 +2798,7 @@
       "published_display": "27.11.2026 21:02",
       "content_sha256": "c3c32c326eb50fe8fbe7e9b160510b4c317fd110014cf270c3b8243668cfecda",
       "saved_at": "2026-11-27T22:45:04+00:00",
-      "content_checked_at": "2026-11-29T18:54:57+00:00",
+      "content_checked_at": "2026-11-30T01:23:42+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -4567,7 +4973,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-11-29T18:54:57+00:00",
+      "discovered_at": "2026-11-30T01:23:42+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -4986,7 +5392,7 @@
       "published_display": "27.11.2026 17:02",
       "content_sha256": "db8ec942f78faeba5ddb3bfed6f5fe084bf0df06b04484d5c533504e83c431b4",
       "saved_at": "2026-11-27T22:45:04+00:00",
-      "content_checked_at": "2026-11-29T18:54:57+00:00",
+      "content_checked_at": "2026-11-30T01:23:42+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -639902,7 +640308,7 @@
           "Temat: walut"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639920,7 +640326,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639939,7 +640345,7 @@
           "Temat: surowc"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639957,7 +640363,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639975,7 +640381,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -639993,7 +640399,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640011,7 +640417,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640029,7 +640435,7 @@
           "Temat: energety"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640047,7 +640453,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640065,7 +640471,7 @@
           "Temat: przemysł"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640083,7 +640489,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640101,7 +640507,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640119,7 +640525,7 @@
           "Temat: infrastruktur"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640137,7 +640543,7 @@
           "Temat: OZE"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640155,7 +640561,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640175,7 +640581,7 @@
           "Firma: OT Logistics"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640195,7 +640601,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640213,7 +640619,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640231,7 +640637,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640249,7 +640655,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640267,7 +640673,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640285,7 +640691,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640305,7 +640711,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640323,7 +640729,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640341,7 +640747,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640415,7 +640821,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640433,7 +640839,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640451,7 +640857,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640471,7 +640877,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640489,7 +640895,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640507,7 +640913,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640525,7 +640931,7 @@
           "Temat: gaming"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640545,7 +640951,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640563,7 +640969,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640581,7 +640987,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640599,7 +641005,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640617,7 +641023,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640637,7 +641043,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640655,7 +641061,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640673,7 +641079,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640691,7 +641097,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640712,7 +641118,7 @@
           "Temat: paliw"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640730,7 +641136,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640748,7 +641154,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640769,7 +641175,7 @@
           "Temat: bank"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640787,7 +641193,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 159,
+      "attempts": 160,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -640805,7 +641211,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640823,7 +641229,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640841,7 +641247,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640859,7 +641265,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640877,7 +641283,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640895,7 +641301,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640915,7 +641321,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640933,7 +641339,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640953,7 +641359,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640971,7 +641377,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -640989,7 +641395,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -641007,7 +641413,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -641027,7 +641433,7 @@
           "Firma: Trans Polonia"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -641045,7 +641451,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -641063,7 +641469,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -641081,7 +641487,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -641101,7 +641507,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -641119,7 +641525,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -641137,7 +641543,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -641155,7 +641561,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -641173,7 +641579,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -641193,7 +641599,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -641211,7 +641617,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -641229,7 +641635,7 @@
           "Temat: gra"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -641247,7 +641653,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -641265,7 +641671,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -641283,7 +641689,7 @@
           "Temat: obligacj"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -641301,7 +641707,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -641319,7 +641725,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -641337,11 +641743,35 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 160,
+      "attempts": 161,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     }
   ],
   "warnings": [
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-26/wyniki-finansowe-pcc-exol-za-i-kwartal-2026",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-22/wyniki-finansowe-grupy-neuca-za-1q2026",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-20/wyniki-finansowe-benefit-systems-i-kwartal-2026-rok-czat",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-15/wyniki-finansowe-kghm-1q2026",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-15/wyniki-finansowe-lug-za-i-kwartal-2026",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-07/wyniki-finansowe-grupy-ambra-za-iii-kwartal-20252026-r-czat",
+      "error": "ValueError"
+    },
     {
       "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-23/wyniki-finansowe-gaming-factory-2025-rok-plany-rozwoju",
       "error": "ValueError"
@@ -641620,18 +642050,6 @@
     },
     {
       "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-07-01/wyniki-finansowe-rex-concepts-1q26",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-06-12/synektik-wyniki-finansowe-2025-2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-29/wyniki-finansowe-pcc-rokita-i-kwartal-2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-27/wyniki-finansowe-unimot-za-i-kwartal-2026",
       "error": "ValueError"
     }
   ],
