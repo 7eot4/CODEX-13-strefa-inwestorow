@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "last_checked": "2026-12-05T00:15:07+00:00",
+  "last_checked": "2026-12-05T07:48:08+00:00",
   "mode": "full_text",
   "articles": [
     {
@@ -177,7 +177,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-12-05T00:15:07+00:00",
+      "discovered_at": "2026-12-05T07:48:08+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -580,7 +580,7 @@
       "published_display": "04.12.2026 21:04",
       "content_sha256": "61f6beb98454fe20026b0516754594be564b875d3dacb93f5b8a66854ae3b298",
       "saved_at": "2026-12-05T00:15:07+00:00",
-      "content_checked_at": "2026-12-05T00:15:07+00:00",
+      "content_checked_at": "2026-12-05T07:48:08+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -1730,7 +1730,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-12-05T00:15:07+00:00",
+      "discovered_at": "2026-12-05T07:48:08+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -2085,7 +2085,7 @@
       "published_display": "04.12.2026 17:03",
       "content_sha256": "58efef32b3da38d8b9bb9b25cc3ba468c80fbdcac6caf204d7acc85032e232b6",
       "saved_at": "2026-12-04T17:29:51+00:00",
-      "content_checked_at": "2026-12-05T00:15:07+00:00",
+      "content_checked_at": "2026-12-05T07:48:08+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -705542,7 +705542,7 @@
           "Temat: walut"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705560,7 +705560,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705579,7 +705579,7 @@
           "Temat: surowc"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705597,7 +705597,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705615,7 +705615,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705633,7 +705633,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705651,7 +705651,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705669,7 +705669,7 @@
           "Temat: energety"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705687,7 +705687,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705705,7 +705705,7 @@
           "Temat: przemysł"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705723,7 +705723,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705741,7 +705741,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705759,7 +705759,7 @@
           "Temat: infrastruktur"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705777,7 +705777,7 @@
           "Temat: OZE"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705795,7 +705795,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705815,7 +705815,7 @@
           "Firma: OT Logistics"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705835,7 +705835,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705853,7 +705853,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705871,7 +705871,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705889,7 +705889,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705907,7 +705907,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705925,7 +705925,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705945,7 +705945,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705963,7 +705963,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705981,7 +705981,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705999,7 +705999,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706017,7 +706017,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706037,7 +706037,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706055,7 +706055,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706073,7 +706073,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706091,7 +706091,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706111,7 +706111,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706129,7 +706129,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706147,7 +706147,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706165,7 +706165,7 @@
           "Temat: gaming"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706185,7 +706185,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706203,7 +706203,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706221,7 +706221,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706239,7 +706239,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706257,7 +706257,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706277,7 +706277,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706295,7 +706295,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706313,7 +706313,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706331,7 +706331,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706352,7 +706352,7 @@
           "Temat: paliw"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706370,7 +706370,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706388,7 +706388,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706409,7 +706409,7 @@
           "Temat: bank"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706427,7 +706427,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706445,7 +706445,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 164,
+      "attempts": 165,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -706463,7 +706463,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 164,
+      "attempts": 165,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -706481,7 +706481,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 164,
+      "attempts": 165,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -706499,7 +706499,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 164,
+      "attempts": 165,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -706517,7 +706517,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 164,
+      "attempts": 165,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -706535,7 +706535,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 164,
+      "attempts": 165,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -706555,7 +706555,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 164,
+      "attempts": 165,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -706573,7 +706573,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 164,
+      "attempts": 165,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -706593,7 +706593,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 164,
+      "attempts": 165,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -706611,7 +706611,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 164,
+      "attempts": 165,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -706647,7 +706647,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -706667,7 +706667,7 @@
           "Firma: Trans Polonia"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -706685,7 +706685,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -706703,7 +706703,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -706721,7 +706721,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -706741,7 +706741,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -706759,7 +706759,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -706777,7 +706777,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -706795,7 +706795,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -706813,7 +706813,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -706833,7 +706833,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -706851,7 +706851,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -706869,7 +706869,7 @@
           "Temat: gra"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -706887,7 +706887,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -706905,7 +706905,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 164,
+      "attempts": 165,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -706923,7 +706923,7 @@
           "Temat: obligacj"
         ]
       },
-      "attempts": 164,
+      "attempts": 165,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -706941,7 +706941,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 164,
+      "attempts": 165,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -706959,7 +706959,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 164,
+      "attempts": 165,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -706977,11 +706977,31 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 164,
+      "attempts": 165,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     }
   ],
   "warnings": [
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-10-20/strategia-i-plany-rozwoju-baked-games",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-10-03/trans-polonia-wyniki-za-i-polrocze-i-perspektywy-rozwoju",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-09-17/wideokonferencja-ambra-wyniki-finansowe",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-09-12/enea-wyniki-finansowe-1h2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-09-11/wyniki-finansowe-benefit-systems-za-2-kwartal-2025",
+      "error": "ValueError"
+    },
     {
       "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-09-10/wyniki-unimot-za-1-polrocze-2025",
       "error": "ValueError"
@@ -707272,10 +707292,6 @@
     },
     {
       "url": "https://strefainwestorow.pl/czaty-inwestorskie/20251114/wyniki-finansowe-lug-3q2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-06/wyniki-finansowe-grupy-ambra",
       "error": "ValueError"
     }
   ],
