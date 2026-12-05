@@ -1,8 +1,832 @@
 {
   "schema_version": 4,
-  "last_checked": "2026-12-04T17:29:51+00:00",
+  "last_checked": "2026-12-05T00:15:07+00:00",
   "mode": "full_text",
   "articles": [
+    {
+      "id": "d1700f15aec1cc3f",
+      "title": "Dzień na rynkach: giełdy w USA wyraźnie w dół, Nvidia liderem spadków",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261204/dzien-na-rynkach-gieldy-w-usa-wyraznie-w-dol-nvidia-liderem-spadkow",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: Nasdaq"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-05T00:15:07+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Piątkowa sesja na Wall Street zakończyła się wyraźnymi spadkami głównych indeksów. Nasdaq zniżkował ponad 2 proc., a liderem przeceny był producent chipów Nvidia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dow Jones Industrial na zamknięciu spadł o 0,77 proc. i wyniósł 50.760,79 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "S&P 500 na koniec dnia stracił 1,47 proc. i wyniósł 7.297,07 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nasdaq Composite zniżkował o 2,37 proc. do 24.186,78 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Indeks spółek o średniej kapitalizacji Russell 2000 spada o 0,13 proc. i wynosi 2.775,05 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Indeks zmienności VIX rośnie o 17,28 proc., do 21,65 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Akcje spółek technologicznych spadły po tym, jak \"Wall Street Journal\" poinformował, że OpenAI zakończył listopad z rocznymi przychodami na poziomie 50 mld dolarów, co stanowi wynik o blisko 20 proc. niższy od wewnętrznych prognoz spółki na dany kwartał."
+        },
+        {
+          "type": "paragraph",
+          "text": "Informacja ta pojawia się w momencie, gdy rynki próbują odzyskać równowagę po wyprzedaży, napędzanej obawami o zwroty z inwestycji w sztuczną inteligencję, finansowanych głównie długiem."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Najnowszy raport dotyczący przychodów OpenAI zdaje się na nowo otwierać ranę, po której rynek ledwie zdążył dojść do siebie. Dokument ten dostarczył inwestorom kolejnego konkretnego dowodu, by zacząć kwestionować trwałość boomu na sztuczną inteligencję\" – powiedziała Hebe Chen, starsza analityczka rynku w Vantage Global Prime."
+        },
+        {
+          "type": "paragraph",
+          "text": "„W średnim terminie postrzegamy to raczej jako przejściowe zakłócenie i rotację kapitału, a nie jako sygnał negatywny dla całego sektora sztucznej inteligencji” – ocenił Mohit Kumar, główny ekonomista ds. Europy w firmie Jefferies."
+        },
+        {
+          "type": "paragraph",
+          "text": "Akcje producentów układów scalonych, takich jak AMD, Broadcom i Intel, spadły po kilka procent. Zniżkowały również notowania firm z sektora „neochmury”, CoreWeave, Nebius oraz IREN."
+        },
+        {
+          "type": "paragraph",
+          "text": "Akcje giganta branży półprzewodników, Nvidii, spadły o 8 proc. Szef Nvidii Jensen Huang zmierzył się z falą krytyki, ostrych pytań i niedowierzania ze strony polityków obydwu partii podczas trzygodzinnego wysłuchania w czwartek przed komisją bankową Senatu USA."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wiceszefowa komisji Demokratka Elizabeth Warren zarzuciła Huangowi kłamstwo i wytknęła mu, że w wywiadzie dla Bloomberga dwa miesiące temu zarzekał się, iż „wie dokładnie” dokąd trafiły wszystkie chipy firmy. Warren oskarżyła też Huanga o eksport układów, mimo że wiedział on, iż zostaną użyte przez firmy związane z chińskim wojskiem. Oceniła też, że szef Nvidii powinien usłyszeć zarzuty karne."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nvidia prawdopodobnie opóźni złożenie raportu kwartalnego 10-Q, jak podają źródła. Nvidia zazwyczaj składała raport kwartalny 10-Q w Komisji Papierów Wartościowych i Giełd w dniu publikacji wyników kwartalnych. Tym razem jednak odstąpiła od swojego zwyczajowego schematu, co natychmiast wzbudziło obawy inwestorów. Dokument ma moc prawną, dlatego opóźnienia mogą budzić podejrzenia."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Im lepiej rozumiemy sagę Nvidii, tym bardziej wydaje się, że potrzeba będzie znacznie więcej czasu, aby akcje przetrwały ten cykl informacyjny” – powiedział Keith Buchanan, starszy menedżer portfela w Globalt Investments."
+        },
+        {
+          "type": "paragraph",
+          "text": "Teraz widzimy, jak skomplikowany może stać się rynek, jeśli pojawią się tematy stanowiące wyzwanie dla dominujących transakcji” - dodał."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inni producenci chipów Broadcom i AMD spadły po 8 proc., podczas gdy Micron Technology zanotował spadek o 6 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kursy akcji SpaceX i Tesli spadły, gdyż przewodnicząca rady nadzorczej producenta samochodów elektrycznych Robyn Denholm poinformowała, że obie firmy nie osiągnęły jeszcze porozumienia w sprawie ewentualnej fuzji."
+        },
+        {
+          "type": "paragraph",
+          "text": "Akcje Anthropic, twórcy chatbota Claude, spadły prawie 1 proc. Jeśli obecne spadki się utrzymają, zostanie przerwana sześciodniowa seria wzrostów. Jeszcze w tym miesiącu firma dołączy do indeksu Nasdaq 100, skupiającego spółki technologiczne."
+        },
+        {
+          "type": "paragraph",
+          "text": "Akcje firmy z branży cyberbezpieczeństwa SentinelOne zyskały 20 proc. po tym, jak spółka opublikowała wyniki za trzeci kwartał – jej przychody okazały się wyższe od oczekiwań, a prognoza przychodów na cały rok została podniesiona."
+        },
+        {
+          "type": "paragraph",
+          "text": "Liczba nowych miejsc pracy w sektorach pozarolniczych (payrolls) w Stanach Zjednoczonych spadła w listopadzie o 6 tys. Oczekiwano zwyżki o 90 tys. Miesiąc wcześniej liczba nowych miejsc pracy wzrosła o 141 tys., po korekcie z 165 tys. Stopa bezrobocia w USA wyniosła 4 proc., oczekiwano 4,1 proc. wobec 4,1 proc. przed miesiącem."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wynagrodzenia godzinowe wzrosły o 0,2 proc. mdm i o 3 proc. rdr wobec oczekiwań na poziomie 0,3 proc. i 3 proc., oraz 0,4 proc. i 3,2 proc. poprzednio, po korekcie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Liczba miejsc pracy w amerykańskim sektorze prywatnym wzrosła o 6 tys., podczas gdy miesiąc wcześniej wzrosła o 141 tys., po rewizji z 159 tys. Oczekiwano wzrostu o 89 tys."
+        },
+        {
+          "type": "paragraph",
+          "text": "Szersza miara stopy bezrobocia (U-6), bardziej odzwierciedlająca sytuację na rynku pracy w USA, wyniosła 7,5 proc. wobec 7,9 proc. miesiąc wcześniej."
+        },
+        {
+          "type": "paragraph",
+          "text": "Departament Pracy podał również, że wskaźnik zatrudnienia określający, jaki odsetek ludności w wieku produkcyjnym pracuje zawodowo, wyniósł 61,8 proc. wobec 61,9 proc. przed miesiącem."
+        },
+        {
+          "type": "paragraph",
+          "text": "Indeks sentymentu wśród konsumentów amerykańskich, opracowywany przez Uniwersytet Michigan, w grudniu wyniósł 55,7 pkt. wobec 51,5 pkt. w poprzednim miesiącu - podano we wstępnym wyliczeniu. Rynek oczekiwał 53,2 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Oczekiwana przez badanych w bieżącym miesiącu inflacja w horyzoncie roku wyniosła 3,5 proc. wobec 3,7 proc. przed miesiącem i oczekiwanych 3,5 proc. Długoterminowe oczekiwania inflacyjne wyniosły 3,2 proc. wobec szacowanych 3,3 proc. i 3,3 proc. poprzednio."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na rynku ropy kontrakty na WTI na styczeń zniżkują o 1,40 proc. do 83,18 USD za baryłkę, a lutowe futures na Brent spadają o 1,42 proc. do 91,62 USD/b."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "pr/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "04.12.2026 22:22",
+      "content_sha256": "7a07dfdb4f2f5cf8223f4703e6685e6af50d2d1dc90285614cd0ad0413db971e",
+      "date": "2026-12-04",
+      "saved_at": "2026-12-05T00:15:07+00:00",
+      "content_checked_at": "2026-12-05T00:15:07+00:00",
+      "published_time": "22:22",
+      "published_at": "2026-12-04T22:22+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Nasdaq zniżkował ponad 2 proc., a liderem przeceny był producent chipów Nvidia.",
+          "Akcje spółek technologicznych spadły po tym, jak \"Wall Street Journal\" poinformował, że OpenAI zakończył listopad z rocznymi przychodami na poziomie 50 mld dolarów, co stanowi wynik o blisko 20 proc. niższy od wewnętrznych prognoz spółki na dany kwartał.",
+          "Akcje firmy z branży cyberbezpieczeństwa SentinelOne zyskały 20 proc. po tym, jak spółka opublikowała wyniki za trzeci kwartał – jej przychody okazały się wyższe od oczekiwań, a prognoza przychodów na cały rok została podniesiona."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "7a07dfdb4f2f5cf8223f4703e6685e6af50d2d1dc90285614cd0ad0413db971e"
+      }
+    },
+    {
+      "id": "71259b569826db84",
+      "title": "Skrót wiadomości - piątek, 4 grudnia 21.00",
+      "date": "2026-12-04",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261204/skrot-wiadomosci-piatek-4-grudnia-2100",
+      "source": "Strefa Inwestorów",
+      "category": "Skróty wiadomości",
+      "kind": "roundup",
+      "attempts": 0,
+      "discovered_at": "2026-12-05T00:15:07+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Przegląd najważniejszych wiadomości gospodarczych, krajowych i ze świata."
+        },
+        {
+          "type": "heading",
+          "text": "MAKROEKONOMIA, WSKAŹNIKI"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sprzedaż detaliczna w Polsce w październiku wzrosła o 3,3 proc. rdr - podał Eurostat. W ujęciu miesięcznym sprzedaż wzrosła o 0,3 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Część członków RPP w listopadzie oceniała, że wobec przedłużania się szoku energetycznego, zagrożeń drugiej rundy oraz ryzyka wzrostu CPI powyżej celu w perspektywie roku, wskazane jest dostosowanie poziomu stóp procentowych NBP - podano w opisie dyskusji z listopadowego posiedzenia RPP."
+        },
+        {
+          "type": "paragraph",
+          "text": "Organizacja Współpracy Gospodarczej i Rozwoju (OECD) prognozuje spowolnienie tempa wzrostu gospodarki Polski do 2,8 proc. w 2027 r. i 2,6 proc. w 2028 r. z 3,5 proc. w 2026 r. OECD prognozuje inflację w Polsce w 2027 r. na poziomie 3,4 proc. rocznie w latach 2027-28 i dwie podwyżki stóp NBP na początku 2027 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Produkcja usług we wrześniu w Polsce wzrosła o 6,2 proc. rdr po wzroście o 5,6 proc. miesiąc wcześniej - podał Eurostat."
+        },
+        {
+          "type": "paragraph",
+          "text": "Indeks cen żywności FAO obniżył się w listopadzie do 132,0 pkt. ze skorygowanych 133,7 pkt. w październiku, co oznacza spadek o 1,3 proc. miesiąc do miesiąca. W ujęciu rocznym wskaźnik był jednak wyższy o 5,4 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wysokie koszty nawozów i paliw ograniczają zachęty do zwiększania areału upraw pszenicy na świecie mimo wyższych niż przed rokiem cen eksportowych zboża - oceniła FAO w grudniowym raporcie dotyczącym rynku zbóż."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sprzedaż detaliczna w strefie euro w październiku wzrosła o 0,4 proc. w ujęciu miesiąc do miesiąca, a miesiąc wcześniej spadła o 0,7 proc. - poinformował w komunikacie Eurostat, biuro statystyczne Unii Europejskiej. Analitycy spodziewali się +0,3 proc. mdm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ministerstwo Finansów, po analizie stanowisk NBP i EBC, nie widzi jednoznacznych argumentów, żeby wprowadzić możliwość stosowania stopy referencyjnej NBP w kredytach hipotecznych - poinformował PAP Biznes wiceminister finansów Jurand Drop."
+        },
+        {
+          "type": "paragraph",
+          "text": "Produkcja przemysłowa we Francji wzrosła w październiku o 1,7 proc. mdm, podczas gdy miesiąc wcześniej było -0,6 proc., po korekcie z -0,5 proc. - poinformował w komunikacie urząd statystyczny Insee. Analitycy prognozowali wzrost produkcji mdm o 0,4 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Liczba nowych miejsc pracy w sektorach pozarolniczych (payrolls) w Stanach Zjednoczonych spadła w listopadzie o 6 tys. Oczekiwano zwyżki o 90 tys. Miesiąc wcześniej liczba nowych miejsc pracy wzrosła o 141 tys., po korekcie z 165 tys. - podał amerykański Departament Pracy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Indeks sentymentu wśród konsumentów amerykańskich, opracowywany przez Uniwersytet Michigan, w grudniu wyniósł 55,7 pkt. wobec 51,5 pkt. w poprzednim miesiącu - podano we wstępnym wyliczeniu. Rynek oczekiwał 53,2 pkt."
+        },
+        {
+          "type": "heading",
+          "text": "BUDŻET, DŁUG"
+        },
+        {
+          "type": "paragraph",
+          "text": "Polska powinna w 2027 r. rozpocząć wiarygodną konsolidację fiskalną, aby finansować wydatki związane z obronnością, starzeniem się społeczeństwa i zmianami klimatycznymi - ocenia Organizacja Współpracy Gospodarczej i Rozwoju (OECD) w najnowszych prognozach. Deficyt sektora gg Polski utrzyma się wg OECD na poziomie ok. 7 proc. PKB w latach 2027-28."
+        },
+        {
+          "type": "paragraph",
+          "text": "W piątek Sejm uchwalił ustawę budżetową na 2027 r. Zakłada ona, że dochody państwa wyniosą 696,4 mld zł, wydatki sięgną 977,6 mld zł, a deficyt budżetu państwa nie przekroczy 281,2 mld zł. Sejm w trakcie głosowań odrzucił poprawkę, która redukowała budżet kancelarii prezydenta."
+        },
+        {
+          "type": "paragraph",
+          "text": "BGK zaakceptował warunki sprzedaży obligacji FPC0931 o wartości 1 mld zł - podał BGK w komunikacie."
+        },
+        {
+          "type": "heading",
+          "text": "SPÓŁKI"
+        },
+        {
+          "type": "paragraph",
+          "text": "Equnico chce mocniej wejść na polski rynek infrastruktury elektroenergetycznej i docelowo osiągnąć pozycję generalnego wykonawcy. Pomóc w tym mogą akwizycje. Jeśli strategia będzie realizowana zgodnie z planem, spółka może w 2029 r. osiągnąć 1 mld zł przychodów rocznie - poinformował PAP Biznes prezes Krzysztof Długosz."
+        },
+        {
+          "type": "paragraph",
+          "text": "Grupa Energa wybuduje hybrydowe instalacje OZE z magazynami energii. Generalnym wykonawcą projektów została firma Electrum - podała Energa w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Po sprzedaży bankowości detalicznej Citi Handlowy chce odbudować bilans, zakłada wysoko jednocyfrową dynamikę rocznego wzrostu aktywów i wzrost portfela kredytowego powyżej średniej w sektorze. Bank chce maksymalizować wypłaty dywidend z bieżących zysków - poinformowali w piątek przedstawiciele banku."
+        },
+        {
+          "type": "paragraph",
+          "text": "Robert Sokołowski złożył rezygnację, ze skutkiem z chwilą doręczenia, z funkcji członka zarządu Benefit Systems, w tym z funkcji prezesa - podała spółka w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Grupa Monnari za najważniejsze cele na 2027 rok uważa m.in. poprawę rentowności oraz podjęcie decyzji dotyczących modelu, w którym nowe marki będą funkcjonowały - poinformował podczas konferencji Miłosz Kolbuszewski, wiceprezes Monnari Trade. Spółka nie planuje kolejnych przejęć w 2026 roku."
+        },
+        {
+          "type": "paragraph",
+          "text": "Polimex Mostostal zawarł z EthosEnergy Poland dwie umowy na dostawę transformatorów blokowych dla projektów gazowych OCGT Gryfino oraz OCGT Rybnik o łącznej maksymalnej wartości 81,6 mln zł netto - podała spółka w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zarządca masy sanacyjnej PKP Cargo rozpoczyna wdrażanie programu zmian wspierającego realizację procesu sanacyjnego - podała spółka w komunikacie prasowym."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sanok Rubber Company zwiększył liczbę akcji w ramach ogłoszonego 25 listopada zaproszenia do składania ofert sprzedaży akcji spółki do 1.826.239 sztuk - poinformowała spółka w komunikacie. Wcześniej zaproszenie obejmowało maksymalnie 1.141.400 akcji."
+        },
+        {
+          "type": "paragraph",
+          "text": "Iceye wyniósł i umieścił na orbicie trzy nowe satelity radarowe - podała spółka w komunikacie prasowym."
+        },
+        {
+          "type": "paragraph",
+          "text": "Atende zawarło umowy z klientem z sektora publicznego o łącznej wartości 154,9 mln zł netto - podała spółka w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "NanoGroup podpisał z Deborah Marsella, inwestorką z USA, list intencyjny dotyczący potencjalnej inwestycji o wartości do 8 mln USD - podała spółka w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Narodowe Centrum Badań i Rozwoju wybrało do dofinansowania projekt ONCODEX-VET NanoSanguis, spółki zależnej NanoGroup, zgłoszony do realizacji w konsorcjum z Uniwersytetem Medycznym w Lublinie - podało NanoGroup w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Akcjonariusz większościowy spółki Wittchen, Fundacja Rodziny Wittchen Fundacja Rodzinna, nie złoży ofert sprzedaży akcji spółki w odpowiedzi na zaproszenie - podała spółka w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "NWZ Eurotelu zdecyduje w sprawie upoważnienia zarządu do nabycia do 1,2 mln akcji własnych w celu ich umorzenia - wynika z projektów uchwał na NWZ zwołane na 31 grudnia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zortrax zawarł z agentem i brokerem finansowym, firmą Sigma Global Management, umowę, której przedmiotem jest pozyskanie finansowania strategicznego - podała spółka w komunikacie."
+        },
+        {
+          "type": "heading",
+          "text": "WALUTY"
+        },
+        {
+          "type": "paragraph",
+          "text": "W piątek EUR/PLN zawrócił z dwutygodniowego minimum i wzrósł do ok. 4,45. Rentowności krajowych obligacji pozostają stabilne. Zdaniem ekonomistów, przy braku dużych zmian w notowaniach dolara, w przyszłym tygodniu powinna nastąpić konsolidacja EUR/PLN wokół obecnego poziomu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Europejski Bank Centralny (EBC) ustalił kurs euro na 1,0801 USD i 173,95 JPY - podał bank na swojej stronie internetowej."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rynek kryptowalut stracił w ciągu doby ponad 200 mld dolarów po ostrzeżeniach agencji rządowych USA i firm AI w sprawie zagrożeń dla systemów szyfrowania - podał w czwartek Reuters. Rządy, instytucje i giganci technologiczni apelują o wzmocnienie szyfrowania w obliczu zagrożeń kwantowych dla poufnych danych."
+        },
+        {
+          "type": "heading",
+          "text": "ENERGETYKA, PALIWA"
+        },
+        {
+          "type": "paragraph",
+          "text": "Od soboty, 5 grudnia, do poniedziałku, 7 grudnia, włącznie, maksymalna cena dla benzyny Pb95 wynosić będzie 5,98 zł/l, dla benzyny Pb98 6,58 zł/l, a dla oleju napędowego 7,22 zł/l - poinformował minister energii w obwieszczeniu ws. maksymalnych cen paliw."
+        },
+        {
+          "type": "paragraph",
+          "text": "W kolejnych dniach ceny paliw na stacjach nie powinny rosnąć; ceny benzyny Pb95 będą prawdopodobnie najbardziej stabilne, natomiast ceny Pb98, oleju napędowego i LPG powinny spaść - prognozują analitycy BM Reflex."
+        },
+        {
+          "type": "paragraph",
+          "text": "W przyszłym tygodniu cena benzyny Pb95 może znaleźć się w przedziale od 5,92 do 6,05 zł/l - prognozują analitycy e-petrol."
+        },
+        {
+          "type": "paragraph",
+          "text": "Łączna moc zainstalowana w farmach OZE w Polsce wzrośnie z 22,5 GW na koniec 2025 r. do 47,7 GW w 2031 r., co oznacza to wzrost o 112 proc. w ciągu sześciu lat - prognozują analitycy PMR Market Experts."
+        },
+        {
+          "type": "paragraph",
+          "text": "Węgry przygotowują się do zakończenia importu rosyjskiego gazu ziemnego do listopada 2027 roku – poinformował węgierski minister gospodarki i energii Istvan Kapitany."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rząd Rosji zwiększa wsparcie budżetowe dla sektora naftowego, który wskutek ukraińskich ataków na rafinerie stracił część mocy przerobowych i musiał zwiększyć import paliw. Od początku roku koncerny otrzymały z budżetu 3,4 bln rubli (ok. 168 mld zł) – podał portal „Moscow Times”."
+        },
+        {
+          "type": "heading",
+          "text": "NIERUCHOMOŚCI"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wartość transakcji inwestycyjnych na polskim rynku nieruchomości komercyjnych wzrosła po trzech kwartałach 2026 r. o 84 proc. rdr do 4,78 mld euro, przekraczając wynik całego 2025 r. - wynika z raportu Cushman & Wakefield „Trends Radar 2027\". W tym samym czasie w Europie inwestycje spadły o ok. 9 proc."
+        },
+        {
+          "type": "heading",
+          "text": "OPINIE, PROGNOZY"
+        },
+        {
+          "type": "paragraph",
+          "text": "W ostatnich miesiącach złoty osiągał gorsze wyniki niż waluty innych krajów Europy Środkowo-Wschodniej, a w sytuacji, gdy prezes NBP nie sygnalizuje możliwości zaostrzenia polityki pieniężnej w I kwartale 2027 r. pomimo ryzyk inflacyjnych, złoty pozostanie osłabiony - oceniają analitycy Commerzbanku."
+        },
+        {
+          "type": "paragraph",
+          "text": "Przed przyszłorocznymi wyborami parlamentarnymi polski rząd będzie prawdopodobnie prowadził akomodacyjną politykę fiskalną i powstrzyma się od jakiegokolwiek zacieśniania - oceniają w raporcie ekonomiści Citi."
+        },
+        {
+          "type": "heading",
+          "text": "POZOSTAŁE WIADOMOŚCI GOSPODARCZE"
+        },
+        {
+          "type": "paragraph",
+          "text": "Polska Grupa Zbrojeniowa podpisała z MESKO umowę inwestycyjną, na podstawie której spółka otrzyma 368,75 mln zł dofinansowania na zwiększenie mocy produkcyjnych zestawów rakietowych Piorun oraz nowej generacji Piorun 2; inwestycja ma pozwolić zwiększyć produkcję do 2.500 zestawów rocznie - podała PGZ w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "W piątek w Warszawie podpisano umowy wykonawcze na zakup zestawów rakietowych Piorun dla państw partnerskich - Litwy i Holandii w ramach wspólnych zamówień SAFE, a także umowę na dokapitalizowanie spółki Mesko, odpowiedzialnej za ich produkcję."
+        },
+        {
+          "type": "paragraph",
+          "text": "Europejskie banki rozwoju, w tym polski Bank Gospodarstwa Krajowego (BGK), oraz Grupa Europejskiego Banku Inwestycyjnego (EBI) podpisały list intencyjny dotyczący planowanego zaangażowania w dwa paneuropejskie fundusze inwestujące w sektor obronności; zaangażowanie ma wynieść co najmniej 500 mln euro - podał BGK w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Odciążanie sądów w największych miastach i przyspieszenie rozpatrywania spraw przeciwko bankom - to główne cele rządowego projektu zmiany Kodeksu postępowania cywilnego, który w piątek został skierowany przez Sejm do dalszych prac w komisji."
+        },
+        {
+          "type": "paragraph",
+          "text": "Import używanych aut do Polski w listopadzie wzrósł o 2,2 proc. rdr do 67.687 sztuk - podał Instytut Samar."
+        },
+        {
+          "type": "paragraph",
+          "text": "Liczba nowych rejestracji samochodów ciężarowych w listopadzie wzrosła o 41,2 proc. rdr do 3.324 sztuk - podał Polski Związek Przemysłu Motorowego."
+        },
+        {
+          "type": "paragraph",
+          "text": "Polski Światłowód Otwarty zwiększył w listopadzie zasięg sieci światłowodowej o blisko 56 tys. gospodarstw domowych - podał hurtowy operator w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Koncern Skydance przygotowuje dużą falę zwolnień po przejęciu Warner Bros. Discovery - poinformował w czwartek dziennik „Los Angeles Times\". Jedno ze źródeł utrzymuje, że w USA i Kanadzie może zostać zlikwidowanych 8 tys. stanowisk. Firma zaprzeczyła tym doniesieniom."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tesla i SpaceX chcą ustalić warunki umowy dotyczącej megafuzji obu firm Elona Muska jeszcze przed świętami Bożego Narodzenia - poinformowały w czwartek CNBC osoby bliskie sprawie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezeska Europejskiego Banku Centralnego (EBC) Christine Lagarde została w piątek wybrana na przewodniczącą Światowego Forum Ekonomicznego (WEF), które organizuje coroczny gospodarczy szczyt w szwajcarskim Davos - podała AFP."
+        },
+        {
+          "type": "heading",
+          "text": "WYDARZENIA Z KRAJU"
+        },
+        {
+          "type": "paragraph",
+          "text": "Szef MON Władysław Kosiniak-Kamysz poinformował w piątek, że para myśliwców z Malborka przechwyciła, ok. 40 km na północ od Jarosławca na wodach międzynarodowych, rosyjski samolot rozpoznawczy Ił-20. Nie doszło do naruszenia polskiej przestrzeni powietrznej."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sejm odrzucił w piątek wniosek o wotum nieufności wobec ministra rolnictwa Stefana Krajewskiego. Opozycja obarczała go odpowiedzialnością za złą sytuację w rolnictwie. Koalicja rządowa odpierała zarzuty, wskazując, że mają charakter polityczny."
+        },
+        {
+          "type": "paragraph",
+          "text": "Premier Donald Tusk ocenił, że wotum nieufności wniesione przez PiS jest największym komplementem, jaki członek jego rządu może uzyskać. \"Wyobraźcie sobie, jak dobrym ministrem jest Stefan Krajewski, skoro już drugi raz składacie wobec niego to niemądre wotum i drugi raz przegracie\" - dodał."
+        },
+        {
+          "type": "paragraph",
+          "text": "Minister rolnictwa Stefan Krajewski zapowiedział podczas sejmowej debaty nad wnioskiem o jego odwołanie wprowadzenie obowiązkowych ubezpieczeń upraw i zwierząt, wsparcie sprzedaży bezpośredniej oraz starania o co najmniej 37 mld euro dla rolnictwa po 2027 r. Jednocześnie odrzucił zarzuty opozycji."
+        },
+        {
+          "type": "paragraph",
+          "text": "Premier Donald Tusk powiedział w piątek, że cieszy się z uchwalenia dzień wcześniej przez Sejm nowelizacji, która znosi dwukadencyjność w samorządach. Dodał, że dwukadencyjność odbierała mieszkańcom możliwość w pełni decydowania, kto będzie wójtem, burmistrzem czy prezydentem miasta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zgromadzenie Ogólne sędziów TK przegłosowało w piątek uchwałę dotyczącą alfabetycznego przydzielania sędziom Trybunału spraw oczekujących na rozpoznanie. Na zgromadzeniu oceniono, że dotychczasowa praktyka ich wyznaczania „nie odpowiadała ustawowym regułom\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "Premier Donald Tusk, wraz z ministrami gospodarki i rolnictwa oraz przedstawicielami biznesu, udaje się w przyszłym tygodniu do Chin. Polsce zależy na zmniejszeniu deficytu w handlu z Chinami. Podczas rozmów na wysokim szczeblu ma być poruszony temat wojny na Ukrainie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wspólnie z szefem SGWP gen. Wiesławem Kukułą zwróciliśmy się do NATO o wzmocnienie zdolności operowania na wschodniej flance, on do dowódcy sił sojuszniczych w Europie gen. Alexusa Grynkewicha, ja do sekretarza generalnego NATO Marka Ruttego - powiedział w czwartek wicepremier, szef MON Władysław Kosiniak-Kamysz."
+        },
+        {
+          "type": "paragraph",
+          "text": "Do końca 2026 r. Polska powinna wdrożyć dyrektywę unijną w sprawie jakości powietrza. Choć proces ten się opóźni, przyjęcie nowych przepisów rodzi nadzieję, że jakość powietrza będzie się u nas poprawiać w szybszym tempie - ocenił dla PAP dr inż. Krzysztof Skotak z Instytutu Ochrony Środowiska-PIB."
+        },
+        {
+          "type": "paragraph",
+          "text": "Po wykryciu incydentu cyberbezpieczeństwa w Narodowym Instytucie Zdrowia Publicznego uruchomiono procedury reagowania kryzysowego - poinformował w piątek wicepremier, minister cyfryzacji Krzysztof Gawkowski."
+        },
+        {
+          "type": "paragraph",
+          "text": "Średnia miesięczna emerytura górnicza wynosi 8,2 tys. zł brutto - poinformował w piątek, w Barbórkę, Zakład Ubezpieczeń Społecznych. W tym roku do października ZUS w całym kraju przeznaczył na wypłatę emerytur i rent górniczych już blisko 20 mld zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lider PSL Władysław Kosiniak-Kamysz pytany, dlaczego jego ugrupowanie nie wsparło poprawki Lewicy do ustawy budżetowej na 2027 r., zakładającej zredukowanie budżetu KPRP o 100 mln zł, powiedział, że poprawka ta nie doświadczyłaby prezydenta Karola Nawrockiego i jego ministrów, lecz zwykłych pracowników."
+        },
+        {
+          "type": "paragraph",
+          "text": "Policjanci ranni w zamachu 7 listopada w Krakowie przeszli zasadnicze leczenie szpitalne i obecnie są na etapie rehabilitacji. W piątek komendant miejskiej policji w Krakowie podziękował medykom za pomoc funkcjonariuszom i ponowił prośbę policjantów o uszanowanie ich prywatności."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gwarantowany ryczałt finansowy dla kluczowych terytorialnie szpitali oraz przedłużenie okresu bez kar dla pogotowia ratowniczego za brak lekarzy w karetkach – to zmiany, które wprowadza rozporządzenie Ministerstwa Zdrowia opublikowane w piątek w Dzienniku Ustaw. Wchodzi ono w życie w sobotę."
+        },
+        {
+          "type": "paragraph",
+          "text": "W wieku 85 lat zmarł Kazimierz Kaczor, aktor teatralny i filmowy, szerokiej publiczności znany też m.in. z seriali „Jan Serce\", „Polskie drogi\", „Alternatywy 4\" i „Złotopolscy\". Informację o jego śmierci potwierdził PAP w piątek Związek Artystów Scen Polskich, którego był wieloletnim prezesem."
+        },
+        {
+          "type": "paragraph",
+          "text": "Posłanka Klaudia Jachira opuściła klub parlamentarny KO i dołączyła do Centrum. Jak podkreśliła, jest to roszada techniczna wewnątrz koalicji 15 października. Przyznała, że nie chciała, by Centrum, w związku z wcześniejszym odejściem posła Rafała Komarewicza, z klubu parlamentarnego stało się kołem."
+        },
+        {
+          "type": "paragraph",
+          "text": "W czwartek na drogach w całym kraju doszło do 89 wypadków drogowych, w których zginęły trzy osoby, a 106 zostało rannych - przekazał PAP podinsp. Robert Opas z Biura Ruchu Drogowego KGP. Policja zaapelowała, by podczas trudnych warunków atmosferycznych, w tym marznących opadów, zdjąć nogę z gazu."
+        },
+        {
+          "type": "heading",
+          "text": "WYDARZENIA Z ZAGRANICY"
+        },
+        {
+          "type": "paragraph",
+          "text": "Komisja Europejska poinformowała w piątek o wypłaceniu Ukrainie 1,8 mld euro z unijnej pożyczki. Ma to zaspokoić kluczowe potrzeby Ukrainy w zakresie dronów, amunicji oraz europejskich systemów obrony powietrznej, w tym polskiego przenośnego przeciwlotniczego zestawu rakietowego Piorun."
+        },
+        {
+          "type": "paragraph",
+          "text": "Polska jest ostatnim krajem, który chciałby, aby rosyjska wojna przeciwko Ukrainie się rozszerzyła; jednak to nie zależy od nas, to Władimir Putin musi zakończyć swoją agresję - powiedział w czwartek w telewizji CNN wicepremier i szef MSZ Radosław Sikorski."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ukraińskie i polskie organy ścigania ujawniły sieć agenturalno-dywersyjną rosyjskich służb specjalnych działającą w Ukrainie i Unii Europejskiej; zidentyfikowano 42 jej członków - poinformowała w piątek Służba Bezpieczeństwa Ukrainy (SBU), która uczestniczyła we wspólnej operacji z polskimi służbami."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jared Kushner, wysłannik i zięć prezydenta USA Donalda Trumpa ds. wojny w Ukrainie, ocenił w czwartek po spotkaniu z doradcami ds. bezpieczeństwa narodowego Wielkiej Brytanii, Francji i Niemiec, że czynione są „istotne postępy\" w sprawie bezpieczeństwa Ukrainy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Niemieckie firmy, urzędy i operatorzy infrastruktury krytycznej nie są dostatecznie przygotowani na cyberataki z użyciem sztucznej inteligencji - ostrzegła szefowa Federalnego Urzędu ds. Bezpieczeństwa Teleinformatycznego (BSI) Claudia Plattner."
+        },
+        {
+          "type": "paragraph",
+          "text": "Szwedzkie sieci elektroenergetyczne powiadomiły w czwartek o wstrzymaniu rozpatrywania wniosków o przyłącza energetyczne dużej mocy do lata 2027 r. Sprawa dotyczy głównie centrów danych sztucznej inteligencji (AI), które zagrażają stabilności systemu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Niemiecki tygodnik „Der Spiegel\" pisze w czwartek o wielkim awansie Polski, która z kraju będącego w Europie petentem, stała się świadomym swojej siły regionalnym mocarstwem. Autor ostrzega jednak Polaków przed popadaniem w triumfalizm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Iran nasilił ataki na statki handlowe u wybrzeży Omanu, wykorzystując jako osłonę łodzie przemytników - przekazała w piątek agencja Reutera. Celem Teheranu jest utrudnienie żeglugi szlakiem wyznaczonym przez USA w cieśninie Ormuz."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dwaj obywatele Turcji podejrzani o podpalenie stacji naziemnej Starlink w Polsce zostali wydani stronie polskiej - przekazała w czwartek prokuratura generalna w Stuttgarcie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na wodach objętych konfliktami, od cieśniny Ormuz, przez Morze Czerwone, po Morze Czarne ataki na statki handlowe doprowadziły w 2026 roku do śmierci dziesiątek marynarzy. Tysiące innych utknęło na morzu - wynika z danych zaprezentowanych podczas czwartkowej debaty Rady Bezpieczeństwa ONZ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Szef MSZ Francji Jean-Noel Barrot powiedział w piątek w Paryżu, otwierając konferencję na temat zwalczania rosyjskiej floty cieni, że statki te stanowią bezpośrednie zagrożenie dla bezpieczeństwa Europejczyków. Dodał, że istnieją ścisłe powiązania między flotami cieni Rosji i Iranu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Minister spraw zagranicznych Ukrainy Andrij Sybiha poinformował w piątek w Paryżu, że ukraińskie ataki dalekiego zasięgu na rosyjską infrastrukturę paliwową zmusiły Rosję do ograniczenia prac wiertniczych w sektorze naftowym o 8 proc. w 2026 r. - przekazała agencja Reutera."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wywiad wojskowy Korei Południowej ocenia, że budowa pierwszego północnokoreańskiego okrętu podwodnego o napędzie atomowym weszła w końcową fazę - przekazała w piątek agencja Yonhap, powołując się na informacje od jednego z południowokoreańskich deputowanych."
+        },
+        {
+          "type": "paragraph",
+          "text": "W ramach międzynarodowej operacji, przeprowadzonej wspólnie przez Serbię i Niemcy, w Belgradzie zatrzymano dwóch obywateli Rosji podejrzanych o zarządzanie platformą służącą do prania pieniędzy z pomocą kryptowalut. Zatrzymani mieli wyprać ok. 272 mln euro - przekazała w czwartek serbska policja."
+        },
+        {
+          "type": "paragraph",
+          "text": "Premier Węgier Peter Magyar oświadczył podczas piątkowej konferencji prasowej, że węgierskie służby wywiadowcze za czasów rządów byłego premiera Viktora Orbana często inwigilowały opozycję i media dla celów politycznych, bez żadnego uzasadnienia z punktu widzenia bezpieczeństwa narodowego."
+        },
+        {
+          "type": "paragraph",
+          "text": "Najbliżsi sojusznicy prezydenta USA Donalda Trumpa obawiają się, że afera wokół Nvidii może doprowadzić do impeachmentu, a nawet usunięcia prezydenta z urzędu - podał w piątek portal Axios. Według portalu usunięcie z urzędu grozi też ministrowi handlu Howardowi Lutnickowi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pięć osób zginęło wskutek poważnego incydentu, do którego doszło w czwartek w zakładzie należącym Centrum Jądrowego w Sarowie w rosyjskim obwodzie niżnonowogrodzkim - poinformowała w piątek ta instytucja badawcza, zapewniając, że nie ma zagrożenia dla ludzi i środowiska."
+        },
+        {
+          "type": "paragraph",
+          "text": "Druga sędzia federalna wydała wstępny nakaz wstrzymania budowy łuku triumfalnego w Waszyngtonie. Jak pisze agencja AP, jest to kolejna przeszkoda prawna na drodze do realizacji przedsięwzięcia forsowanego przez prezydenta Donalda Trumpa."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "asa/ ana/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "04.12.2026 21:04",
+      "content_sha256": "61f6beb98454fe20026b0516754594be564b875d3dacb93f5b8a66854ae3b298",
+      "saved_at": "2026-12-05T00:15:07+00:00",
+      "content_checked_at": "2026-12-05T00:15:07+00:00",
+      "sections": [
+        "skroty",
+        "makro",
+        "finanse",
+        "energia",
+        "technologie",
+        "przemysl",
+        "konsumpcja",
+        "nieruchomosci"
+      ],
+      "companies": [
+        "Energa"
+      ],
+      "match_reasons": {
+        "skroty": [
+          "Skrót wiadomości"
+        ],
+        "makro": [
+          "Temat: inflacj",
+          "Temat: PKB",
+          "Temat: NBP",
+          "Temat: RPP",
+          "Temat: EBC"
+        ],
+        "finanse": [
+          "Temat: bank",
+          "Temat: ubezpieczen",
+          "Temat: ubezpiecz",
+          "Temat: broker",
+          "Temat: fundusz"
+        ],
+        "energia": [
+          "Firma: Energa",
+          "Temat: energi",
+          "Temat: energety",
+          "Temat: OZE",
+          "Temat: paliw",
+          "Temat: atom"
+        ],
+        "technologie": [
+          "Temat: AI",
+          "Temat: sztuczn* inteligenc",
+          "Temat: technologi"
+        ],
+        "przemysl": [
+          "Temat: przemysł",
+          "Temat: produkcj",
+          "Temat: infrastruktur",
+          "Temat: obronn",
+          "Temat: zbrojeni"
+        ],
+        "konsumpcja": [
+          "Temat: konsumen",
+          "Temat: detaliczn",
+          "Temat: sprzedaż detaliczna",
+          "Temat: żywnoś"
+        ],
+        "nieruchomosci": [
+          "Temat: nieruchomoś"
+        ]
+      },
+      "published_time": "21:04",
+      "published_at": "2026-12-04T21:04+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Sprzedaż detaliczna w Polsce w październiku wzrosła o 3,3 proc. rdr - podał Eurostat.",
+          "W ujęciu miesięcznym sprzedaż wzrosła o 0,3 proc.",
+          "NWZ Eurotelu zdecyduje w sprawie upoważnienia zarządu do nabycia do 1,2 mln akcji własnych w celu ich umorzenia - wynika z projektów uchwał na NWZ zwołane na 31 grudnia."
+        ],
+        "interest_score": 47,
+        "impact_score": 36,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "Sprzedaż detaliczna w Polsce w październiku wzrosła o 3,3 proc. rdr - podał Eurostat."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "61f6beb98454fe20026b0516754594be564b875d3dacb93f5b8a66854ae3b298"
+      }
+    },
+    {
+      "id": "46db58fadc0592ac",
+      "title": "Polimex Mostostal podpisał dwie umowy z EthosEnergy Poland o wartości do 81,6 mln zł",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261204/polimex-mostostal-podpisal-dwie-umowy-z-ethosenergy-poland-o-wartosci-do-816",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "energia"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "energia": [
+          "Temat: gazow"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-05T00:15:07+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Polimex Mostostal zawarł z EthosEnergy Poland dwie umowy na dostawę transformatorów blokowych dla projektów gazowych OCGT Gryfino oraz OCGT Rybnik o łącznej maksymalnej wartości 81,6 mln zł netto - podała spółka w komunikacie ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jak podano, przedmiotem umowy jest kompleksowa dostawa transformatora blokowego dla szczytowego bloku gazowego pracującego w cyklu prostym o mocy wyjściowej netto do 600 MW w Nowym Czarnowie oraz dostawa analogicznego urządzenia dla inwestycji w Rybniku."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dodano, że zakończenie prac dla Projektu OCGT Rybnik przewidziano na 16 stycznia 2030 r., natomiast dla Projektu OCGT Gryfino – na 27 marca 2030 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wynagrodzenie EthosEnergy Poland dot. projektu OCGT Gryfino wyniesie maksymalnie 41,1 mln zł netto, a umowy dot. Projektu OCGT Rybnik - maksymalnie 40,5 mln zł netto."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "04.12.2026 20:50",
+      "content_sha256": "a4785c9f426caf9fc9046bcd5bd2c0084256f3fcb4f22d94f4b8837815d89c97",
+      "date": "2026-12-04",
+      "saved_at": "2026-12-05T00:15:07+00:00",
+      "content_checked_at": "2026-12-05T00:15:07+00:00",
+      "published_time": "20:50",
+      "published_at": "2026-12-04T20:50+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Polimex Mostostal zawarł z EthosEnergy Poland dwie umowy na dostawę transformatorów blokowych dla projektów gazowych OCGT Gryfino oraz OCGT Rybnik o łącznej maksymalnej wartości 81,6 mln zł netto - podała spółka w komunikacie .",
+          "Jak podano, przedmiotem umowy jest kompleksowa dostawa transformatora blokowego dla szczytowego bloku gazowego pracującego w cyklu prostym o mocy wyjściowej netto do 600 MW w Nowym Czarnowie oraz dostawa analogicznego urządzenia dla inwestycji w Rybniku.",
+          "Wynagrodzenie EthosEnergy Poland dot. projektu OCGT Gryfino wyniesie maksymalnie 41,1 mln zł netto, a umowy dot."
+        ],
+        "interest_score": 47,
+        "impact_score": 26,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "Polimex Mostostal zawarł z EthosEnergy Poland dwie umowy na dostawę transformatorów blokowych dla projektów gazowych OCGT Gryfino oraz OCGT Rybnik o łącznej maksymalnej wartości 81,6 mln zł netto - podała spółka w komunikacie ."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "a4785c9f426caf9fc9046bcd5bd2c0084256f3fcb4f22d94f4b8837815d89c97"
+      }
+    },
+    {
+      "id": "65feaf89d0902779",
+      "title": "Christine Lagarde wybrana na przewodniczącą Światowego Forum Ekonomicznego (WEF)",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261204/christine-lagarde-wybrana-na-przewodniczaca-swiatowego-forum-ekonomicznego-wef",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro",
+        "finanse"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: EBC"
+        ],
+        "finanse": [
+          "Temat: bank"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-05T00:15:07+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Prezeska Europejskiego Banku Centralnego (EBC) Christine Lagarde została w piątek wybrana na przewodniczącą Światowego Forum Ekonomicznego (WEF), które organizuje coroczny gospodarczy szczyt w szwajcarskim Davos - podała AFP."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lagarde ma ustąpić z EBC w lutym, a jej następcą zostanie hiszpański ekonomista Pablo Hernandez de Cos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Reuters przekazał, że WEF oczekuje, iż nowa szefowa obejmie swą funkcję w połowie marca, jeśli uzyska do tego czasu zgodę komisji etycznej EBC. (PAP)"
+        },
+        {
+          "type": "paragraph",
+          "text": "fit/ ap/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "04.12.2026 19:10",
+      "content_sha256": "34795ff34af9c366a87f0108680d2c2bf8d6b24cc5ff26e8f3ebe7cbb1722884",
+      "date": "2026-12-04",
+      "saved_at": "2026-12-05T00:15:07+00:00",
+      "content_checked_at": "2026-12-05T00:15:07+00:00",
+      "published_time": "19:10",
+      "published_at": "2026-12-04T19:10+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Prezeska Europejskiego Banku Centralnego (EBC) Christine Lagarde została w piątek wybrana na przewodniczącą Światowego Forum Ekonomicznego (WEF), które organizuje coroczny gospodarczy szczyt w szwajcarskim Davos - podała AFP.",
+          "Lagarde ma ustąpić z EBC w lutym, a jej następcą zostanie hiszpański ekonomista Pablo Hernandez de Cos."
+        ],
+        "interest_score": 25,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [
+          {
+            "name": "PKO BP",
+            "sections": [
+              "finanse",
+              "makro"
+            ],
+            "terms": [
+              "stop* procentow*",
+              "RPP",
+              "kredyt*",
+              "bank*",
+              "NBP"
+            ],
+            "reason": "Działalność bankowa; temat może dotyczyć kosztu finansowania, popytu na kredyt lub wyniku odsetkowego.",
+            "source": "https://www.pkobp.pl/o-banku",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "bank*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "34795ff34af9c366a87f0108680d2c2bf8d6b24cc5ff26e8f3ebe7cbb1722884"
+      }
+    },
     {
       "id": "6525fa45ec182fee",
       "title": "PKP Cargo: zarządca masy sanacyjnej rozpoczyna realizację programu zmian w 10 obszarach",
@@ -906,7 +1730,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-12-04T17:29:51+00:00",
+      "discovered_at": "2026-12-05T00:15:07+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -1261,7 +2085,7 @@
       "published_display": "04.12.2026 17:03",
       "content_sha256": "58efef32b3da38d8b9bb9b25cc3ba468c80fbdcac6caf204d7acc85032e232b6",
       "saved_at": "2026-12-04T17:29:51+00:00",
-      "content_checked_at": "2026-12-04T17:29:51+00:00",
+      "content_checked_at": "2026-12-05T00:15:07+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -2588,6 +3412,140 @@
         "watch_companies": [],
         "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
         "content_sha256": "10d0a24ba94d9deb83aa4508f9f4fa978b61656626b34fe195556f1939c1d182"
+      }
+    },
+    {
+      "id": "f6a4b226ecbd4594",
+      "title": "Prognozy dla dolara i euro do złotego. Stopy procentowe bez zmian to ryzyko - ostrzegają analitycy",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261204/prognozy-dla-dolara-i-euro-do-zlotego-stopy-procentowe-bez-zmian-ryzyko",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: NBP",
+          "Temat: stopy procentowe",
+          "Temat: walut",
+          "Temat: dolar"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-05T00:15:07+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "W ostatnich miesiącach złoty osiągał gorsze wyniki niż waluty innych krajów Europy Środkowo-Wschodniej, a w sytuacji, gdy prezes NBP nie sygnalizuje możliwości zaostrzenia polityki pieniężnej w I kwartale 2027 r. pomimo ryzyk inflacyjnych, złoty pozostanie osłabiony - oceniają analitycy Commerzbanku."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Prezes Adam Glapiński wykorzystał konferencję prasową, by przedstawić RPP jako organ o jastrzębim nastawieniu – jednak jego praktyczne przesłanie było znacznie mniej przekonujące. Chociaż przyznał, że niektórzy członkowie opowiadają się za zacieśnieniem polityki pieniężnej, wyraził optymizm, że podwyżek stóp procentowych można całkowicie uniknąć, w zależności od rozwoju sytuacji geopolitycznej oraz interwencji rządu w zakresie cen energii. (...) Biorąc pod uwagę przyszłoroczne wybory parlamentarne, spodziewa się on, że rząd faktycznie podejmie interwencję, przedłużając wsparcie. (...) Interpretujemy dzisiejsze raczej niejednoznaczne sygnały jako faktyczne wykluczenie podwyżek stóp procentowych w dającej się przewidzieć przyszłości\" - napisano w piątkowym raporcie Commerzbanku."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zdaniem ekonomistów banku, jednak administracyjna kontrola cen jedynie odwleka w czasie lub maskuje rzeczywistą sytuację, zamiast właściwie przeciwdziałać presji inflacyjnej, a polityka pieniężna nie powinna opierać się na takich tymczasowych interwencjach fiskalnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Co więcej, Glapiński odrzucił niedawną słabość złotego jako czynnik uzasadniający zaostrzenie polityki pieniężnej. W ostatnich miesiącach złoty konsekwentnie osiągał gorsze wyniki niż waluty innych krajów Europy Środkowo-Wschodniej. Ponieważ NBP nie chce sygnalizować możliwości zaostrzenia polityki pieniężnej w I kwartale 2027 r. pomimo istniejących ryzyk inflacyjnych, spodziewamy się, że ta słabsza dynamika utrzyma się\" - dodali."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezes NBP poinformował w czwartek na konferencji, że I kwartał 2027 r. będzie kluczowy dla decyzji RPP, które będą głównie zależeć od krajowych decyzji regulacyjnych i sytuacji międzynarodowej na rynku energii. Dodał, że jest optymistą w kwestii możliwości braku podwyżki stóp, przy ok. 50 proc. prawdopodobieństwie takiego scenariusza."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "tus/ asa/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "04.12.2026 15:33",
+      "content_sha256": "53418fed4ec5c8c1f9e56d2040fa0822ba97d1ec7cede3cb699f6dca09efd3f4",
+      "date": "2026-12-04",
+      "saved_at": "2026-12-05T00:15:07+00:00",
+      "content_checked_at": "2026-12-05T00:15:07+00:00",
+      "published_time": "15:33",
+      "published_at": "2026-12-04T15:33+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "W ostatnich miesiącach złoty osiągał gorsze wyniki niż waluty innych krajów Europy Środkowo-Wschodniej, a w sytuacji, gdy prezes NBP nie sygnalizuje możliwości zaostrzenia polityki pieniężnej w I kwartale 2027 r. pomimo ryzyk inflacyjnych, złoty pozostanie osłabiony - oceniają analitycy Commerzbanku.",
+          "\"Prezes Adam Glapiński wykorzystał konferencję prasową, by przedstawić RPP jako organ o jastrzębim nastawieniu – jednak jego praktyczne przesłanie było znacznie mniej przekonujące.",
+          "Chociaż przyznał, że niektórzy członkowie opowiadają się za zacieśnieniem polityki pieniężnej, wyraził optymizm, że podwyżek stóp procentowych można całkowicie uniknąć, w zależności od rozwoju sytuacji geopolitycznej oraz interwencji rządu w zakresie cen energii. (...) Biorąc pod uwagę przyszłoroczne wybory parlamentarne, spodziewa się on, że rząd faktycznie podejmie interwencję, przedłużając wsparcie. (...) Interpretujemy dzisiejsze raczej niejednoznaczne sygnały jako faktyczne wykluczenie podwyżek stóp procentowych w dającej się przewidzieć przyszłości\" - napisano w piątkowym raporcie Commerzbanku."
+        ],
+        "interest_score": 75,
+        "impact_score": 62,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "W ostatnich miesiącach złoty osiągał gorsze wyniki niż waluty innych krajów Europy Środkowo-Wschodniej, a w sytuacji, gdy prezes NBP nie sygnalizuje możliwości zaostrzenia polityki pieniężnej w I kwartale 2027 r. pomimo ryzyk inflacyjnych, złoty pozostanie osłabiony - oceniają analitycy Commerzbanku."
+          },
+          {
+            "factor": "Prognozy lub oczekiwania",
+            "excerpt": "Prognozy dla dolara i euro do złotego. Stopy procentowe bez zmian to ryzyko - ostrzegają analitycy"
+          },
+          {
+            "factor": "Stopy procentowe lub regulacje",
+            "excerpt": "\"Prezes Adam Glapiński wykorzystał konferencję prasową, by przedstawić RPP jako organ o jastrzębim nastawieniu – jednak jego praktyczne przesłanie było znacznie mniej przekonujące."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "PKO BP",
+            "sections": [
+              "finanse",
+              "makro"
+            ],
+            "terms": [
+              "stop* procentow*",
+              "RPP",
+              "kredyt*",
+              "bank*",
+              "NBP"
+            ],
+            "reason": "Działalność bankowa; temat może dotyczyć kosztu finansowania, popytu na kredyt lub wyniku odsetkowego.",
+            "source": "https://www.pkobp.pl/o-banku",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "stop* procentow*",
+              "RPP",
+              "bank*"
+            ],
+            "checked_at": "2026-10-07"
+          },
+          {
+            "name": "Dom Development",
+            "sections": [
+              "nieruchomosci",
+              "makro"
+            ],
+            "terms": [
+              "mieszkani*",
+              "deweloper*",
+              "kredyt*",
+              "stop* procentow*",
+              "nieruchomoś*"
+            ],
+            "reason": "Deweloper mieszkaniowy; temat może dotyczyć popytu, finansowania zakupu i podaży mieszkań.",
+            "source": "https://www.domd.pl/pl-pl/krakow/o-nas",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "stop* procentow*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "53418fed4ec5c8c1f9e56d2040fa0822ba97d1ec7cede3cb699f6dca09efd3f4"
       }
     },
     {
@@ -704584,7 +705542,7 @@
           "Temat: walut"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -704602,7 +705560,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -704621,7 +705579,7 @@
           "Temat: surowc"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -704639,7 +705597,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -704657,7 +705615,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -704675,7 +705633,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -704693,7 +705651,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -704711,7 +705669,7 @@
           "Temat: energety"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -704729,7 +705687,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -704747,7 +705705,7 @@
           "Temat: przemysł"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -704765,7 +705723,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -704783,7 +705741,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -704801,7 +705759,7 @@
           "Temat: infrastruktur"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -704819,7 +705777,7 @@
           "Temat: OZE"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -704837,7 +705795,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -704857,7 +705815,7 @@
           "Firma: OT Logistics"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -704877,7 +705835,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -704895,7 +705853,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -704913,7 +705871,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -704931,7 +705889,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -704949,7 +705907,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -704967,7 +705925,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -704987,7 +705945,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705005,7 +705963,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705023,7 +705981,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705041,7 +705999,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705059,7 +706017,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705079,7 +706037,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705097,7 +706055,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705115,7 +706073,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705133,7 +706091,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705153,7 +706111,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705171,7 +706129,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705189,7 +706147,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705207,7 +706165,7 @@
           "Temat: gaming"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705227,7 +706185,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705245,7 +706203,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705263,7 +706221,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705281,7 +706239,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705299,7 +706257,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705319,7 +706277,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705337,7 +706295,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705355,7 +706313,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705373,7 +706331,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705394,7 +706352,7 @@
           "Temat: paliw"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705412,7 +706370,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705430,7 +706388,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705451,7 +706409,7 @@
           "Temat: bank"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705469,7 +706427,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -705487,7 +706445,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -705505,7 +706463,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -705523,7 +706481,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -705541,7 +706499,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -705559,7 +706517,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -705577,7 +706535,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -705597,7 +706555,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -705615,7 +706573,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -705635,7 +706593,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -705653,7 +706611,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -705671,7 +706629,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -705783,7 +706741,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -705801,7 +706759,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -705819,7 +706777,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -705837,7 +706795,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -705855,7 +706813,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -705875,7 +706833,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -705893,7 +706851,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -705911,7 +706869,7 @@
           "Temat: gra"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -705929,7 +706887,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 162,
+      "attempts": 163,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -705947,7 +706905,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -705965,7 +706923,7 @@
           "Temat: obligacj"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -705983,7 +706941,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -706001,7 +706959,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -706019,11 +706977,235 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 163,
+      "attempts": 164,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     }
   ],
   "warnings": [
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-09-10/wyniki-unimot-za-1-polrocze-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/20250902/wyniki-finansowe-gpw-za-ii-kwartal-2025-roku",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/20250826/wyniki-finansowe-pcc-exol-za-i-polrocze-2025-roku",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/20250829/wyniki-finansowe-pcc-rokita-1h2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-08-29/wyniki-finansowe-grupy-neuca",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/20250821/wyniki-finansowe-kghm-1h2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/artykuly/kontrakty_terminowe/kontrakty_terminowe_maszynka_do_robienia_pieniedzy",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/artykuly/podstawy_inwestowania/gielda_to_nie_gra_o_sumie_zerowej",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/rekomendacje/lista-rekomendacji",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/strefa-global-market/waluty",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/strefa-global-market/kryptowaluty",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/paliwa-i-surowce",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/strefa-global-market/rynki-zagraniczne",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/strefa-global-market/gielda-usa",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/strefa-global-market/gpw-globalconnect",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/klimat",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/energetyka",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/elektromobilnosc",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/przemysl",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/finanse",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/srodowisko",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/infrastruktura",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/oze",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-25/wyniki-finansowe-rex-concepts-1h26",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-24/wyniki-finansowe-ot-logistics-1h26",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-17/wyniki-finansowe-unimot-1h26",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-16/wyniki-finansowe-ambra-2026",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-08/wyniki-finansowe-gpw-1h26",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-08/wyniki-finansowe-benefit-systems-1h26",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-08-28/wyniki-finansowe-grupy-neuca-za-i-polrocze-2026",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-08-28/wyniki-finansowe-pcc-exol-1h26",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-08-21/wyniki-finansowe-grupy-kghm-za-i-polrocze-2026",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-08-20/wyniki-finansowe-pcc-rokita-1h26",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-07-01/wyniki-finansowe-rex-concepts-1q26",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-06-12/synektik-wyniki-finansowe-2025-2026",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-29/wyniki-finansowe-pcc-rokita-i-kwartal-2026",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-27/wyniki-finansowe-unimot-za-i-kwartal-2026",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-26/wyniki-finansowe-pcc-exol-za-i-kwartal-2026",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-22/wyniki-finansowe-grupy-neuca-za-1q2026",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-20/wyniki-finansowe-benefit-systems-i-kwartal-2026-rok-czat",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-15/wyniki-finansowe-kghm-1q2026",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-15/wyniki-finansowe-lug-za-i-kwartal-2026",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-07/wyniki-finansowe-grupy-ambra-za-iii-kwartal-20252026-r-czat",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-23/wyniki-finansowe-gaming-factory-2025-rok-plany-rozwoju",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-23/wyniki-finansowe-unimot-2025-rok",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-16/mex-polska-wyniki-finansowe-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-08/grupa-pracuj-wyniki-finansowe-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-27/wyniki-finansowe-grupy-neuca-2025-rok",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-31/wyniki-finansowe-pcc-rokita-za-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-27/wyniki-finansowe-grupy-kghm-iv-kwartal-2025-rok",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-26/wyniki-finansowe-pcc-exol-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-26/wyniki-finansowe-benefit-systems-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-18/synektik-podzial-syn2bio",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-06/unimot-wplyw-konfliktu-na-bliskim-wschodzie-rynek-paliw-w-polsce",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-02-23/wideokonferencja-ambra-wyniki-finansowe-1h20252026",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-02-13/wyniki-finansowe-lug-2025",
+      "error": "ValueError"
+    },
     {
       "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-12-16/nowa-strategia-bnp-paribas-bank-polska-na-lata-2026-2030-czat",
       "error": "ValueError"
@@ -706094,26 +707276,6 @@
     },
     {
       "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-06/wyniki-finansowe-grupy-ambra",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-10-20/strategia-i-plany-rozwoju-baked-games",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-10-03/trans-polonia-wyniki-za-i-polrocze-i-perspektywy-rozwoju",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-09-17/wideokonferencja-ambra-wyniki-finansowe",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-09-12/enea-wyniki-finansowe-1h2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-09-11/wyniki-finansowe-benefit-systems-za-2-kwartal-2025",
       "error": "ValueError"
     }
   ],
