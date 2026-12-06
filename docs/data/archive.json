@@ -1,8 +1,952 @@
 {
   "schema_version": 4,
-  "last_checked": "2026-12-06T13:32:10+00:00",
+  "last_checked": "2026-12-06T21:32:13+00:00",
   "mode": "full_text",
   "articles": [
+    {
+      "id": "0fc2fda6e589fc60",
+      "title": "Część amerykańskich giełd przechodzi od niedzieli na handel w systemie 23/5",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261206/czesc-amerykanskich-gield-przechodzi-od-niedzieli-na-handel-w-systemie-235",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: Nasdaq"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-06T21:32:13+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Niedziela jest kamieniem milowym na amerykańskim rynku akcji, ponieważ Nasdaq i NYSE Arca przechodzą tego dnia na handel 23/5 (23 godziny przez pięć dni w tygodniu), co przyspiesza przejście z tradycyjnych dziennych godzin handlowych na globalnie dostępny, niemal ciągły rynek - pisze CNBC."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nasdaq i NYSE Arca (skrót od Archipelago Exchange, na której handluje się akcjami i opcjami) rozpoczną handel 23/5 w tę niedzielę o 21:00 czasu wschodniego. Jak pisze CNBC, ten krok przyspiesza odejście od tradycyjnych godzin handlu dziennego na rzecz globalnie dostępnego, niemal ciągłego rynku."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tradycyjnie giełdy amerykańskie otwarte były od 9:30 do 16:00 czasu wschodniego, z ograniczonymi oknami handlu przedsesyjnego i po zamknięciu sesji. Przejście na handel 23 godziny przez pięć dni w tygodniu znacznie wydłuża te okna, dodając sesję nocną od 21:00 do 4:00 czasu wschodniego."
+        },
+        {
+          "type": "paragraph",
+          "text": "Handel zostanie wstrzymany tylko na jedną godzinę w ciągu dnia, od 20:00 do 21:00 czasu wschodniego, z powodu prac konserwacyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Konsumenci coraz częściej oczekują dostępu na żądanie. Można zamówić coś na Amazonie o północy, natychmiast wysłać pieniądze lub uzyskać dostęp do niemal każdej innej usługi cyfrowej w razie potrzeby, a mimo to rynki finansowe nadal działają w bardziej ograniczonych godzinach. Amerykańskie akcje zaczynają nadrabiać zaległości” - napisał Michael Cyprys, analityk Morgan Stanley."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zmiana ta odzwierciedla presję ze strony całodobowego rynku kryptowalut oraz długoterminowy potencjał tokenizowanych papierów wartościowych."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Kryptowaluty znormalizowały całodobowy dostęp, kontrakty futures są już przedmiotem obrotu niemal przez całą dobę w ciągu tygodnia, a nowsze produkty (np. kontrakty futures na czas nieokreślony, rynki predykcyjne i tokenizowane akcje) są coraz częściej budowane w oparciu o stały dostęp” – napisał Michael Cyprys."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Brokerzy systematycznie rozszerzają również ofertę nocnego obrotu akcjami za pośrednictwem platform pozagiełdowych. W tym kontekście ograniczanie dostępu do giełdy głównie do godzin amerykańskich wydaje się coraz bardziej przestarzałe w przypadku klasy aktywów z globalną bazą inwestorów” - dodał."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jak pisze CNBC, nowy harmonogram powinien dać inwestorom więcej możliwości reagowania na wydarzenia wpływające na rynek, takie jak najnowsze wiadomości, wyniki spółek i wydarzenia geopolityczne, bez czekania na ponowne otwarcie tradycyjnego rynku amerykańskiego. Teoretycznie mogłoby to poszerzyć bazę inwestorów na akcje amerykańskie."
+        },
+        {
+          "type": "paragraph",
+          "text": "W ocenie analityków, dłuższy handel wcale jednak nie gwarantuje głębszych i bardziej efektywnych rynków."
+        },
+        {
+          "type": "paragraph",
+          "text": "Analityk ClearStreet, Owen Lau, powiedział, że płynność nocna prawdopodobnie pozostanie niższa niż w standardowych godzinach handlu, co może skutkować większymi spreadami i dużymi wahaniami cen przy stosunkowo niewielkich wolumenach."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dodał również, że oferta jest skierowana głównie do inwestorów detalicznych, a większa aktywność inwestorów instytucjonalnych może zająć trochę czasu, biorąc pod uwagę wymogi operacyjne i kadrowe związane z całodobowym obrotem."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ostatecznie sukces 23/5 zależeć będzie od tego, czy giełdom uda się przyciągnąć znaczącą płynność i poszerzyć bazę klientów."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Kluczowe kwestie, na które zwróciłbym uwagę, to płynność, liczba akcji, którymi obracają w ciągu godziny, oraz to, kim są klienci, którzy faktycznie handlują tymi akcjami” – powiedział Owen Lau, cytowany przez CNBC."
+        },
+        {
+          "type": "paragraph",
+          "text": "„To może być jeden z pierwszych kroków w kierunku rozszerzenia ich możliwości” - dodał."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "pr/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "06.12.2026 22:03",
+      "content_sha256": "da2400fad3900a06d01cb6954dabae60fd598fab0e9fa54ec753d6b9208ad063",
+      "date": "2026-12-06",
+      "saved_at": "2026-12-06T21:32:13+00:00",
+      "content_checked_at": "2026-12-06T21:32:13+00:00",
+      "published_time": "22:03",
+      "published_at": "2026-12-06T22:03+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Niedziela jest kamieniem milowym na amerykańskim rynku akcji, ponieważ Nasdaq i NYSE Arca przechodzą tego dnia na handel 23/5 (23 godziny przez pięć dni w tygodniu), co przyspiesza przejście z tradycyjnych dziennych godzin handlowych na globalnie dostępny, niemal ciągły rynek - pisze CNBC.",
+          "Nasdaq i NYSE Arca (skrót od Archipelago Exchange, na której handluje się akcjami i opcjami) rozpoczną handel 23/5 w tę niedzielę o 21:00 czasu wschodniego.",
+          "Handel zostanie wstrzymany tylko na jedną godzinę w ciągu dnia, od 20:00 do 21:00 czasu wschodniego, z powodu prac konserwacyjnych."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "da2400fad3900a06d01cb6954dabae60fd598fab0e9fa54ec753d6b9208ad063"
+      }
+    },
+    {
+      "id": "2d9b8465082ac818",
+      "title": "Skrót wiadomości: sobota-niedziela, 5-6 grudnia",
+      "date": "2026-12-06",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261206/skrot-wiadomosci-sobota-niedziela-5-6-grudnia",
+      "source": "Strefa Inwestorów",
+      "category": "Skróty wiadomości",
+      "kind": "roundup",
+      "attempts": 0,
+      "discovered_at": "2026-12-06T21:32:13+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Przegląd najważniejszych wiadomości gospodarczych, krajowych i ze świata z soboty i niedzieli, 5-6 grudnia."
+        },
+        {
+          "type": "heading",
+          "text": "WIADOMOŚCI GOSPODARCZE KRAJ I ŚWIAT ----------------------------------"
+        },
+        {
+          "type": "paragraph",
+          "text": "Podczas przyszłotygodniowej wizyty w Chinach premier Donald Tusk będzie rozmawiał z władzami w Pekinie nt. możliwości zrównoważenia wymiany handlowej między Polską i całą UE a Chinami - podała kancelaria premiera. Deficyt Unii w handlu z Chinami wyniósł w ub.r. ponad 370 mld euro i nadal rośnie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nie zapadły żadne decyzje dotyczące ewentualnych zmian w strukturze właścicielskiej lub nadzorczej Polregio - poinformowało PAP Ministerstwo Aktywów Państwowych, które pośrednio nadzoruje tę spółkę. Resort zapewnił, że sytuacja spółki oraz perspektywy jej funkcjonowania są stabilne."
+        },
+        {
+          "type": "paragraph",
+          "text": "Od stycznia do końca października 2026 r. 308 firm zwolniło grupowo 19,6 tys. pracowników. To o 5,5 tys. osób (21,8 proc.) mniej niż w tym samym okresie 2025 r. – poinformowało PAP ministerstwo pracy. Zamiar zwolnień grupowych najczęściej zgłaszały firmy z przetwórstwa przemysłowego."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurs bitcoina w sobotę rano spadł do 40.906,74 USD, po czym nieznacznie odbił i obecnie kosztuje 43.000 USD, po spadku o 11 proc. Jak pisze CNBC, kryptowaluta stoi w obliczu kryzysu egzystencjalnego z powodu zagrożenia złamania jego szyfrowania przez sztuczną inteligencję."
+        },
+        {
+          "type": "paragraph",
+          "text": "Odkryte przez OpenAI i Anthropic podatności w systemach kryptograficznych chroniących internet nie stanowią natychmiastowego zagrożenia dla społeczeństwa - podały we wspólnym oświadczeniu obie firmy AI. Ponowiły jednak wezwanie do szybszego przejścia na silniejszy standard szyfrowania danych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Krajowa Izba Rozliczeniowa prowadzi analizy dotyczące wzbogacenia sieci międzybankowej o mechanizmy kryptografii postkwantowej - przekazał PAP wiceprezes KIR Robert Trętowski. Dodał, że Izba przygląda się również możliwościom zastosowania technologii kwantowych w przeciwdziałaniu praniu pieniędzy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Irlandia, która kieruje obecnie pracami legislacyjnymi w UE, zaproponowała w sobotę złagodzenie unijnych wymogów dotyczących emisji CO2 przez nowe samochody oraz rozszerzenie zasady „Made in Europe” na brytyjskie pojazdy elektryczne i komponenty pochodzące z Japonii i Korei Południowej."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ministerstwo sprawiedliwości USA nie dysponuje dowodami na złamanie prawa przez firmę Nvidia albo jej szefa Jensena Huanga - oświadczył w niedzielę prokurator generalny USA Todd Blanche. Dodał, że prowadzonych jest wiele dochodzeń dotyczących firm, którym Nvidia sprzedaje swoje produkty."
+        },
+        {
+          "type": "paragraph",
+          "text": "Odsetek inwestorów spodziewających się w ciągu sześciu miesięcy trendu wzrostowego na GPW wzrósł o 1,1 pkt. proc. i wyniósł 39,1 proc. Odsetek respondentów oczekujących trendu spadkowego spadł o 4,9 pkt. proc. i wynosi 26,1 proc. - wynika z cotygodniowego sondażu Indeksu Nastrojów Inwestorów."
+        },
+        {
+          "type": "heading",
+          "text": "WYDARZENIA Z KRAJU-----------------"
+        },
+        {
+          "type": "paragraph",
+          "text": "43,4 proc. respondentów uważa, że Karol Nawrocki lepiej radzi sobie na stanowisku prezydenta niż Donald Tusk na stanowisku premiera; odwrotnego zdania jest 34,7 proc. badanych - wynika z sondażu pracowni United Surveys dla Wirtualnej Polski."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezes PiS Jarosław Kaczyński zapowiedział w sobotę, że jego ugrupowanie wkrótce przedstawi projekt ustawy dotyczący likwidacji rad nadzorczych w spółkach samorządowych i państwowych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Szef MON Władysław Kosiniak-Kamysz poinformował w niedzielę, że para myśliwców z Malborka kolejny raz w ostatnich dniach przechwyciła rosyjski samolot rozpoznawczy Ił-20 nad Bałtykiem, tym razem ok. 20 km na północny zachód od Ustki. Dodał, że Rosjanie nie naruszyli polskiej strefy powietrznej."
+        },
+        {
+          "type": "paragraph",
+          "text": "Były prezydent Andrzej Duda dołączył do Rady Programowej Rozwoju Plus byłego premiera Mateusza Morawieckiego. Na wspólnej konferencji Morawiecki i Duda zapowiedzieli wspólne stworzenie propozycji programowych na przyszłe wybory, których realizacja ma pozwolić na dalszy rozwój kraju."
+        },
+        {
+          "type": "heading",
+          "text": "WYDARZENIA Z ZAGRANICY----------------------"
+        },
+        {
+          "type": "paragraph",
+          "text": "Irańskie siły zbrojne i media podały w sobotę sprzeczne informacje na temat przyczyn katastrofy amerykańskiego myśliwca F-16, który w piątek rozbił się w pobliżu cieśniny Ormuz. Według agencji Mehr samolot został zestrzelony przez Iran, a według wojska - przez inny myśliwiec USA - podał Reuters."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cztery osoby zginęły w nocy z piątku na sobotę wskutek zmasowanego ostrzału Ukrainy przeprowadzonego przez wojsko Rosji - przekazał prezydent Wołodymyr Zełenski. Atakowane były cele położone m.in. w środkowej części kraju i w graniczącym z Polską obwodzie zakarpackim."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rosja intensyfikuje działania wymierzone w Europę, a rozwój sztucznej inteligencji (AI) przyspiesza eskalację konfliktów - ostrzegła w sobotę szefowa brytyjskiego wywiadu MI6 Blaise Metreweli. Podkreśliła, że choć konflikt z Rosją nie jest nieunikniony, należy przygotować się na zaostrzenie relacji z Moskwą."
+        },
+        {
+          "type": "paragraph",
+          "text": "Przywódca proirańskiego Hezbollahu Naim Kasem zapowiedział w sobotę szeroko zakrojoną akcję protestacyjną „w obronie istnienia organizacji”. Od czterech dni zwolennicy Hezbollahu protestują przeciwko decyzji rządu Libanu w sprawie przemytu materiałów wybuchowych dla tego ugrupowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pięć osób zginęło podczas operacji pakistańskich sił bezpieczeństwa po ataku bojowników na obóz na terenie kopalni miedzi i złota w prowincji Beludżystan, na południowym zachodzie kraju - podały w sobotę lokalne władze. Według nich napastnicy przetrzymują około 20 osób, w tym cudzoziemców, jako zakładników."
+        },
+        {
+          "type": "paragraph",
+          "text": "Iran zwrócił się do Wielkiej Brytanii o pomoc w przełamaniu impasu w negocjacjach z USA w sprawie zakończenia wojny – podał „Telegraph”. Teheranowi zależy na pozyskaniu mediatora, który byłby w stanie wywrzeć presję na Waszyngton. Downing Street zaprzeczyło tym doniesieniom."
+        },
+        {
+          "type": "paragraph",
+          "text": "Przywódca proirańskiego Hezbollahu Naim Kasem zapowiedział w sobotę szeroko zakrojoną akcję protestacyjną „w obronie istnienia organizacji”. Od czterech dni zwolennicy Hezbollahu protestują przeciwko decyzji rządu Libanu w sprawie przemytu materiałów wybuchowych dla tego ugrupowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Do gwałtownych starć zwolenników proirańskiego Hezbollahu z siłami bezpieczeństwa doszło w sobotę wieczorem w stolicy Libanu, Bejrucie. Według policji rannych zostało co najmniej 29 funkcjonariuszy, a według Hezbollahu – około 30 demonstrantów – podała agencja dpa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dyrektor CIA John Ratcliffe ocenił w sobotę, że Władimir Putin liczy na doprowadzenie Ukrainy do upadku tej zimy, a jeśli mu się to nie uda, będzie musiał rozważyć opcje dyplomatyczne, których dotąd nie brał pod uwagę. Zaznaczył, że dane wywiadu sugerują, że Ukraina przetrwa tę zimę."
+        },
+        {
+          "type": "paragraph",
+          "text": "Koncern Meta poinformował w niedzielę, że zablokował ponad 1,5 mln kont australijskich użytkowników Facebooka i Instagrama poniżej 16. roku życia, odkąd rok temu Australia jako pierwszy kraj na świecie wprowadziła zakaz korzystania z serwisów społecznościowych przez osoby w tej grupie wiekowej."
+        },
+        {
+          "type": "paragraph",
+          "text": "Przywódca Rosji Władimir Putin nakazał przygotować gospodarkę rosyjskich regionów arktycznych do możliwej wojny i oskarżył NATO o przygotowywanie się do konfliktu zbrojnego w Arktyce - poinformował tygodnik „Newsweek”, powołując się na podpisaną 26 listopada strategię Moskwy wobec tego regionu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent Wołodymyr Zełenski oświadczył w niedzielę, że Rosja przygotowuje nowe ataki na ukraińską logistykę i energetykę, aby doprowadzić w kraju do blackoutu. W ciągu tygodnia siły rosyjskie użyły przeciwko Ukrainie około 1750 dronów uderzeniowych, ponad 1600 bomb lotniczych oraz 82 rakiet różnych typów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Francja i trzy kraje bałtyckie: Litwa, Łotwa i Estonia wezwały Rosję w opublikowanej w niedzielę wspólnej deklaracji do pełnego i natychmiastowego zawieszenia broni w wojnie przeciwko Ukrainie. Cztery państwa zadeklarowały też dalsze wsparcie finansowe i wojskowe dla Kijowa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent Ukrainy Wołodymyr Zełenski przybył w niedzielę z wizytą do Wielkiej Brytanii, gdzie w poniedziałek w Londynie weźmie udział w piątym szczycie parlamentarnym Platformy Krymskiej. Zapowiedział „ważne wspólne decyzje” z Wielką Brytanią."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jemeńscy rebelianci Huti zaatakowali w niedzielę dronem wieżowiec Al-Fajsalia, jeden z symboli Rijadu, położony w centrum biznesowym saudyjskiej stolicy. Według wstępnych informacji nikt nie został ranny. Dzień wcześniej Huti zagrozili atakiem na ten budynek w odwecie za saudyjskie naloty na Sanę."
+        },
+        {
+          "type": "paragraph",
+          "text": "Europejscy sojusznicy Ukrainy uzgodnili ramy negocjacji pokojowych z Rosją, przewidujące możliwość stopniowego znoszenia sankcji wobec Moskwy w zamian za realizację porozumienia kończącego wojnę - podał w niedzielę portal Politico. Proces jest jednak zablokowany z powodu braku zainteresowania rozmowami ze strony Władimira Putina."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "pat/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "06.12.2026 20:04",
+      "content_sha256": "04908bd29fa1059f98f3b1a37e0c684a5c18b5db15482f4998c49d1de1f67a2c",
+      "saved_at": "2026-12-06T21:32:13+00:00",
+      "content_checked_at": "2026-12-06T21:32:13+00:00",
+      "sections": [
+        "skroty",
+        "makro",
+        "energia",
+        "technologie",
+        "przemysl"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "skroty": [
+          "Skrót wiadomości"
+        ],
+        "makro": [
+          "Temat: gospodark"
+        ],
+        "energia": [
+          "Temat: energety",
+          "Temat: miedzi"
+        ],
+        "technologie": [
+          "Temat: AI",
+          "Temat: sztuczn* inteligenc",
+          "Temat: technologi"
+        ],
+        "przemysl": [
+          "Temat: przemysł",
+          "Temat: logistyk",
+          "Temat: kolej"
+        ]
+      },
+      "published_time": "20:04",
+      "published_at": "2026-12-06T20:04+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Podczas przyszłotygodniowej wizyty w Chinach premier Donald Tusk będzie rozmawiał z władzami w Pekinie nt. możliwości zrównoważenia wymiany handlowej między Polską i całą UE a Chinami - podała kancelaria premiera.",
+          "Deficyt Unii w handlu z Chinami wyniósł w ub.r. ponad 370 mld euro i nadal rośnie.",
+          "43,4 proc. respondentów uważa, że Karol Nawrocki lepiej radzi sobie na stanowisku prezydenta niż Donald Tusk na stanowisku premiera; odwrotnego zdania jest 34,7 proc. badanych - wynika z sondażu pracowni United Surveys dla Wirtualnej Polski."
+        ],
+        "interest_score": 47,
+        "impact_score": 26,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "Podczas przyszłotygodniowej wizyty w Chinach premier Donald Tusk będzie rozmawiał z władzami w Pekinie nt. możliwości zrównoważenia wymiany handlowej między Polską i całą UE a Chinami - podała kancelaria premiera."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "04908bd29fa1059f98f3b1a37e0c684a5c18b5db15482f4998c49d1de1f67a2c"
+      }
+    },
+    {
+      "id": "901abe0c6560ae33",
+      "title": "Odsetek byków na GPW wzrósł do 39,1%, spadków oczekuje 26,1% - INI",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261206/odsetek-bykow-na-gpw-wzrosl-do-391-spadkow-oczekuje-261-ini",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-06T21:32:13+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Odsetek inwestorów spodziewających się w ciągu sześciu miesięcy trendu wzrostowego na GPW wzrósł o 1,1 pkt. proc. i wyniósł 39,1 proc. Odsetek respondentów oczekujących trendu spadkowego spadł o 4,9 pkt. proc. i wynosi 26,1 proc. - wynika z cotygodniowego sondażu Indeksu Nastrojów Inwestorów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Poniżej przedstawiono wyniki sondażu Indeksu Nastrojów Inwestorów (INI) za tydzień zakończony 3 grudnia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inwestorzy oczekują w ciągu najbliższych 6 miesięcy trendu:"
+        },
+        {
+          "type": "paragraph",
+          "text": "- wzrostowego (byki): 39,1 proc. (+1,1 pkt. proc.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "- bocznego (neutralni): 34,8 proc. (+3,8 pkt. proc.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "- spadkowego (niedźwiedzie): 26,1 proc. (-4,9 pkt. proc.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Indeks Nastrojów Inwestorów jest cotygodniowym badaniem prowadzonym przez Stowarzyszenie Inwestorów Indywidualnych. W badaniu bierze udział ponad 350 inwestorów tygodniowo."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "pr/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "06.12.2026 18:37",
+      "content_sha256": "1794c215e7997fef1d71f956578be52b9d665cb9ad10ae917cd20d81e1b99a55",
+      "date": "2026-12-06",
+      "saved_at": "2026-12-06T21:32:13+00:00",
+      "content_checked_at": "2026-12-06T21:32:13+00:00",
+      "published_time": "18:37",
+      "published_at": "2026-12-06T18:37+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Odsetek inwestorów spodziewających się w ciągu sześciu miesięcy trendu wzrostowego na GPW wzrósł o 1,1 pkt. proc. i wyniósł 39,1 proc. Odsetek respondentów oczekujących trendu spadkowego spadł o 4,9 pkt. proc. i wynosi 26,1 proc. - wynika z cotygodniowego sondażu Indeksu Nastrojów Inwestorów.",
+          "Poniżej przedstawiono wyniki sondażu Indeksu Nastrojów Inwestorów (INI) za tydzień zakończony 3 grudnia.",
+          "Indeks Nastrojów Inwestorów jest cotygodniowym badaniem prowadzonym przez Stowarzyszenie Inwestorów Indywidualnych."
+        ],
+        "interest_score": 51,
+        "impact_score": 32,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "Odsetek inwestorów spodziewających się w ciągu sześciu miesięcy trendu wzrostowego na GPW wzrósł o 1,1 pkt. proc. i wyniósł 39,1 proc. Odsetek respondentów oczekujących trendu spadkowego spadł o 4,9 pkt. proc. i wynosi 26,1 proc. - wynika z cotygodniowego sondażu Indeksu Nastrojów Inwestorów."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "1794c215e7997fef1d71f956578be52b9d665cb9ad10ae917cd20d81e1b99a55"
+      }
+    },
+    {
+      "id": "9a977d1491653dc3",
+      "title": "Czy to koniec spadków złota i srebra? Miedź i ropa w 2027 roku – Paweł Wieprzowski | Procent Składany",
+      "url": "https://strefainwestorow.pl/podcast/procent-skladany/zloto-srebro-miedz-ropa-prognozy-2027",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "finanse",
+        "energia",
+        "technologie"
+      ],
+      "companies": [
+        "Spotify"
+      ],
+      "match_reasons": {
+        "finanse": [
+          "Temat: fundusz"
+        ],
+        "energia": [
+          "Temat: energi",
+          "Temat: ropa",
+          "Temat: miedź",
+          "Temat: surowc"
+        ],
+        "technologie": [
+          "Temat: AI"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-06T21:32:13+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Złoto jest wyraźnie poniżej tegorocznych szczytów, ropa tanieje po szoku naftowym, a rewolucja AI zwiększa popyt na miedź i energię. Czy to już koniec spadków złota i srebra, co dalej z ropą i które surowce zyskają na boomie centrów danych? Rozmawiamy z Pawłem Wieprzowskim, zarządzającym funduszem PKO Surowców Globalny w PKO TFI."
+        },
+        {
+          "type": "paragraph",
+          "text": "Choć trwa największa rewolucja technologiczna w historii, Nasdaq zyskał w tym roku tylko ok. 5%, mniej więcej tyle, ile dają obligacje. Paweł Wieprzowski wskazuje dwie główne przyczyny: szok naftowy, który przywrócił podwyżki stóp procentowych, oraz debiuty SpaceX i Anthropic, pod które fundusze musiały zrobić miejsce w portfelach, sprzedając inne spółki technologiczne. Te same czynniki pomogły GPW. Kapitał szukał spółek wartościowych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Najwięcej miejsca poświęcamy złotu. Banki centralne kupują jednak złoto z innych powodów: nie grają na cenie, tylko dywersyfikują rezerwy i odchodzą od dolara. Gość radzi, jak rozsądnie trzymać złoto w portfelu, i na przykładzie kolacji w londyńskim hotelu Savoy pokazuje, że w długim terminie zachowuje ono siłę nabywczą."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miedź według Pawła Wieprzowskiego jest jednym z fundamentów rewolucji AI. Popyt rośnie o ok. 3% rocznie, a produkcja notowanych górników spadła w pierwszym półroczu o 3%. Do tego centrum danych o mocy 1 GW potrzebuje ok. 27 tys. ton miedzi. Rozmawiamy też o tym, dlaczego ropa po 100 USD nie wywołała recesji, czy w 2027 roku czeka nas nadpodaż, dlaczego metale ziem rzadkich wcale nie są rzadkie i czy uran zasili centra danych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Czy debiut Anthropic na giełdzie zakończy hossę na AI? - Biedrzycki i Machalica | Procent Składany"
+        },
+        {
+          "type": "paragraph",
+          "text": "Zapraszamy do wysłuchania najnowszego odcinka podcastu Procent Składany ."
+        },
+        {
+          "type": "heading",
+          "text": "O czym usłyszysz w podcaście:"
+        },
+        {
+          "type": "paragraph",
+          "text": "02:17 Rewolucja AI, a Nasdaq tylko 5% na plusie"
+        },
+        {
+          "type": "paragraph",
+          "text": "04:46 Dlaczego GPW radzi sobie lepiej niż Nasdaq"
+        },
+        {
+          "type": "paragraph",
+          "text": "07:45 Surowce jako klasa aktywów: mała i z dużą dźwignią"
+        },
+        {
+          "type": "paragraph",
+          "text": "11:08 Dolar, PKB i stopy procentowe: co rządzi surowcami"
+        },
+        {
+          "type": "paragraph",
+          "text": "12:48 Złoto przestało być pewniakiem? Skąd przecena"
+        },
+        {
+          "type": "paragraph",
+          "text": "15:14 Gorący pieniądz i luka popytowa na rynku złota"
+        },
+        {
+          "type": "paragraph",
+          "text": "17:28 Po co złoto kupują banki centralne"
+        },
+        {
+          "type": "paragraph",
+          "text": "20:20 Jak inwestować w złoto, żeby spać spokojnie"
+        },
+        {
+          "type": "paragraph",
+          "text": "23:13 Miedź: popyt rośnie, a produkcja spada o 3%"
+        },
+        {
+          "type": "paragraph",
+          "text": "26:06 Miedź w centrach danych i cła w USA"
+        },
+        {
+          "type": "paragraph",
+          "text": "27:53 Srebro: metal przemysłowy czy szlachetny?"
+        },
+        {
+          "type": "paragraph",
+          "text": "29:07 Ropa po 100 USD, a gospodarka bez recesji"
+        },
+        {
+          "type": "paragraph",
+          "text": "30:59 Czy szok naftowy przyspieszy transformację energetyczną?"
+        },
+        {
+          "type": "paragraph",
+          "text": "32:04 Ormuz, nadpodaż i rezerwy strategiczne: co dalej z ropą"
+        },
+        {
+          "type": "paragraph",
+          "text": "34:16 Metale ziem rzadkich wcale nie są takie rzadkie"
+        },
+        {
+          "type": "paragraph",
+          "text": "38:56 Uran i atom dla centrów danych"
+        },
+        {
+          "type": "paragraph",
+          "text": "41:03 Czego spodziewać się po surowcach w 2027 roku?"
+        },
+        {
+          "type": "paragraph",
+          "text": "43:40 W co inwestuje fundusz PKO Surowców Globalny"
+        },
+        {
+          "type": "paragraph",
+          "text": "Rok selekcji na GPW. Na jakie spółki stawiać w 2027? - Sylwia Jaśkiewicz | Procent Składany"
+        },
+        {
+          "type": "heading",
+          "text": "Pobierz podcast:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Podcast Procent Składany (kliknij prawym klawiszem myszy i wybierz \"Zapisz element docelowy jako\")"
+        },
+        {
+          "type": "paragraph",
+          "text": "Słuchaj podcastu w iTunes: Podcast Procent Składany w iTunes"
+        },
+        {
+          "type": "paragraph",
+          "text": "Słuchaj podcastu na Spotify: Słuchaj podcastu na Spotify"
+        },
+        {
+          "type": "heading",
+          "text": "Paweł Wieprzowski, PKO TFI"
+        },
+        {
+          "type": "paragraph",
+          "text": "Paweł Wieprzowski jest zarządzającym i głównym analitykiem w PKO TFI. Wcześniej zajmował się analizą spółek przemysłowych, wydobywczych, chemicznych i rolnych oraz analizą indeksów giełdowych w WOOD & Company i Biurze Maklerskim mBanku. Jest absolwentem SGH i University of Cambridge, doktorem ekonomii oraz uczestnikiem licznych międzynarodowych konferencji poświęconych rynkom kapitałowym."
+        },
+        {
+          "type": "paragraph",
+          "text": "----"
+        },
+        {
+          "type": "paragraph",
+          "text": "Zawarte w materiale dane, opracowania, informacje, analizy zostały przygotowane wyłącznie w celach informacyjnych, są tylko i wyłącznie subiektywnymi opiniami autorów i nie są rekomendacjami zawarcia transakcji w rozumieniu § 3 Rozporządzenia Ministra Finansów z dnia 19 października 2005 r. w sprawie informacji stanowiących rekomendacje dotyczące instrumentów finansowych, lub ich emitentów lub wystawców m. in. nie opierają się na żadnej metodzie wyceny walorów oraz nie określają ryzyka inwestycyjnego, nie zawierają bezpośrednich zaleceń podjęcia określonych działań inwestycyjnych, przez co nie mogą być traktowane jako doradztwo finansowe, prawne, podatkowe czy też jakiekolwiek inne doradztwo inwestycyjne w rozumieniu art.76 ustawy z dnia 29 lipca 2005r. o obrocie instrumentami finansowymi. Zgodnie z powyższym autorzy nie ponoszą jakiejkolwiek odpowiedzialności za decyzje inwestycyjne podejmowane na podstawie treści zawartych w artykule albowiem nie jest intencją Usługodawcy dokonywanie bezpośrednich porad inwestycyjnych."
+        }
+      ],
+      "author": "Paweł Biedrzycki",
+      "published_display": "06.12.2026 17:59",
+      "content_sha256": "d8d0d25fa462798f779af750e41e1402ecde167598849da529e05d1781a4cf3b",
+      "date": "2026-12-06",
+      "saved_at": "2026-12-06T21:32:13+00:00",
+      "content_checked_at": "2026-12-06T21:32:13+00:00",
+      "published_time": "17:59",
+      "published_at": "2026-12-06T17:59+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Złoto jest wyraźnie poniżej tegorocznych szczytów, ropa tanieje po szoku naftowym, a rewolucja AI zwiększa popyt na miedź i energię.",
+          "Czy to już koniec spadków złota i srebra, co dalej z ropą i które surowce zyskają na boomie centrów danych?",
+          "Paweł Wieprzowski wskazuje dwie główne przyczyny: szok naftowy, który przywrócił podwyżki stóp procentowych, oraz debiuty SpaceX i Anthropic, pod które fundusze musiały zrobić miejsce w portfelach, sprzedając inne spółki technologiczne."
+        ],
+        "interest_score": 65,
+        "impact_score": 60,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "Czy to już koniec spadków złota i srebra, co dalej z ropą i które surowce zyskają na boomie centrów danych?"
+          },
+          {
+            "factor": "Stopy procentowe lub regulacje",
+            "excerpt": "Paweł Wieprzowski wskazuje dwie główne przyczyny: szok naftowy, który przywrócił podwyżki stóp procentowych, oraz debiuty SpaceX i Anthropic, pod które fundusze musiały zrobić miejsce w portfelach, sprzedając inne spółki technologiczne."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "Orlen",
+            "sections": [
+              "energia"
+            ],
+            "terms": [
+              "ropa",
+              "ropy",
+              "paliw*",
+              "gaz",
+              "gazu",
+              "energi*",
+              "offshore",
+              "wiatrow*"
+            ],
+            "reason": "Paliwa, gaz i energetyka, w tym morska energetyka wiatrowa.",
+            "source": "https://raportroczny.orlen.pl/sprawozdanie-z-dzialalnosci/nasza-dzialalnosc-w-2025-r/energy/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "ropa",
+              "energi*"
+            ],
+            "checked_at": "2026-10-07"
+          },
+          {
+            "name": "PKO BP",
+            "sections": [
+              "finanse",
+              "makro"
+            ],
+            "terms": [
+              "stop* procentow*",
+              "RPP",
+              "kredyt*",
+              "bank*",
+              "NBP"
+            ],
+            "reason": "Działalność bankowa; temat może dotyczyć kosztu finansowania, popytu na kredyt lub wyniku odsetkowego.",
+            "source": "https://www.pkobp.pl/o-banku",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "stop* procentow*",
+              "bank*"
+            ],
+            "checked_at": "2026-10-07"
+          },
+          {
+            "name": "Asseco",
+            "sections": [
+              "technologie"
+            ],
+            "terms": [
+              "oprogramowan*",
+              "informaty*",
+              "cyfryzac*",
+              "AI",
+              "sztuczn* inteligenc*"
+            ],
+            "reason": "Producent oprogramowania; temat może dotyczyć popytu na rozwiązania informatyczne.",
+            "source": "https://inwestor.asseco.com/o-asseco/aktualnosci/asseco-najwiekszym-producentem-oprogramowania-w-europie-srodkowo-wschodniej-5425/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "AI"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "d8d0d25fa462798f779af750e41e1402ecde167598849da529e05d1781a4cf3b"
+      }
+    },
+    {
+      "id": "e22ce43e41c6a7a9",
+      "title": "21% Rocznie 446 EXTRA | Podcast | Jak inwestować - LPP, Intercars, Diagnostyka, Medicalgorythmics, Żabka",
+      "url": "https://strefainwestorow.pl/podcast/21-rocznie-extra/29-jak-inwestowac-446",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "konsumpcja"
+      ],
+      "companies": [
+        "LPP",
+        "Żabka"
+      ],
+      "match_reasons": {
+        "konsumpcja": [
+          "Firma: LPP",
+          "Firma: Żabka"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-06T21:32:13+00:00",
+      "body": [
+        {
+          "type": "heading",
+          "text": "Pełna treść dostępna jest tylko dla płatnych abonentów StrefaInwestorow.pl."
+        },
+        {
+          "type": "heading",
+          "text": "Zarejestruj się Zaloguj się"
+        },
+        {
+          "type": "heading",
+          "text": "Trwa nabór do Strefy Inwestorów"
+        },
+        {
+          "type": "heading",
+          "text": "Rejestracja w serwisie Strefa Inwestorów odbywa się w ramach naborów. Ostatni przed wakacjami nabór do społeczności inwestorów trwać będzie tylko do niedzieli, 22 czerwca 2025 roku. Sprawdź szczegóły i dołącz już teraz."
+        },
+        {
+          "type": "heading",
+          "text": "Oto, co zyskujesz dołączając teraz do Strefy Inwestorów:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Komentarze giełdowe - omówienie sesji giełdowej - indeksy i wybrane spółki"
+        },
+        {
+          "type": "paragraph",
+          "text": "Podsumowanie tygodnia - komentarz weekendowy - zobacz przykładowy wpis"
+        },
+        {
+          "type": "paragraph",
+          "text": "Edukacyjny portfel inwestycyjny Strefy Inwestorów – praktyczne przykłady inwestowania w akcje, głównie z GPW w oparciu o analizę wykresów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Edukacyjny portfel \"Petard\" – praktyczne przykłady inwestowania w akcje spółek z GPW w oparciu o analizę fundamentalną."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Ewy Walkowiak \"W poszukiwaniu sygnałów\" - techniki DiNapoli'ego na GPW."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Tomasza Krynickiego \"Impuls i korekta\" - w poszukiwaniu okazji inwestycyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Rafała Irzyńskiego \"Fundamenty i Spekulacja\" - w poszukiwaniu okazji inwestycyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Podcast \"21% Rocznie EXTRA | Jak inwestować\" - cotygodniowe omówienie sytuacji wybranych spółek z polskiej giełdy w przystępnej formie audio."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pakiet Środy z Siłą Relatywną (SzSR) , a w nim:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wykład wideo \"Jak inwestować siłą relatywną?\""
+        },
+        {
+          "type": "paragraph",
+          "text": "21 stronicowy Raport PDF na temat strategii inwestowania siłą relatywną oraz jej skuteczności, zatytułowany \"Siła Relatywna – Prawda czy Złudzenie\" ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Co tydzień w środę komentarz w blogu opisujący sytuację rynkową okiem Siły Relatywnej, pozwalający prowadzić portfel z użyciem tej strategii inwestowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Artykuły edukacyjne - praktyczna wiedza w przystępnej formie, gotowa do zastosowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dostęp do bieżących dyskusji w gronie innych inwestorów giełdowych."
+        },
+        {
+          "type": "heading",
+          "text": "Bonusy:"
+        },
+        {
+          "type": "paragraph",
+          "text": "BONUS SPECJALNY ①: Miesięczny abonament w Sindicator.net - całkowicie bezpłatny dostęp do skanera rynku giełdowego na 1 miesiąc."
+        }
+      ],
+      "author": "Paweł Biedrzycki",
+      "published_display": "06.12.2026 17:51",
+      "content_sha256": "179c98fe28a36ec176e55e02b484ae6f88097c981a920bfe7285150c945a4bf1",
+      "date": "2026-12-06",
+      "saved_at": "2026-12-06T21:32:13+00:00",
+      "content_checked_at": "2026-12-06T21:32:13+00:00",
+      "published_time": "17:51",
+      "published_at": "2026-12-06T17:51+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Edukacyjny portfel inwestycyjny Strefy Inwestorów – praktyczne przykłady inwestowania w akcje, głównie z GPW w oparciu o analizę wykresów.",
+          "Edukacyjny portfel \"Petard\" – praktyczne przykłady inwestowania w akcje spółek z GPW w oparciu o analizę fundamentalną.",
+          "21 stronicowy Raport PDF na temat strategii inwestowania siłą relatywną oraz jej skuteczności, zatytułowany \"Siła Relatywna – Prawda czy Złudzenie\" ."
+        ],
+        "interest_score": 33,
+        "impact_score": 20,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "179c98fe28a36ec176e55e02b484ae6f88097c981a920bfe7285150c945a4bf1"
+      }
+    },
+    {
+      "id": "502de03f4e1c5dab",
+      "title": "Od połowy marca bezpłatny przejazd autostradą A4 między Krakowem i Katowicami",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261206/od-polowy-marca-bezplatny-przejazd-autostrada-a4-miedzy-krakowem-i-katowicami",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-06T21:32:13+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "16 marca 2027 r. zniesiona zostanie opłata za przejazd autostradą A4, między Krakowem a Katowicami. Jest to efekt przejęcia koncesji przez GDDKiA od spółki Stalexport Autostrada Małopolska. Ciężarówki będą rozliczne w systemie e-TOLL, natomiast kierowcy aut i motocykli przejadą całą A4 bez opłat."
+        },
+        {
+          "type": "paragraph",
+          "text": "Minister infrastruktury Dariusz Klimczak przypomniał w niedzielę na briefingu w podkrakowskich Balicach, że pozostało 100 dni do zakończenia koncesji na ok. 60 km odcinku A4 między Krakowem a Katowicami."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Za 100 dni, 16 marca 2027 roku kończy się pewna era na polskich drogach. 16 marca skończy się era płatnej A4. Równo 100 dni od dzisiaj jest do momentu, kiedy wygasa umowa z koncesjonariuszem\" - powiedział Klimczak."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jak mówił, za 100 dni państwo polskie, czyli Generalna Dyrekcja Dróg Krajowych i Autostrad (GDDKiA) przejmie odpowiedzialność, zarządzanie, utrzymanie, za ten kilkudziesięciokilometrowy odcinek drogi. Zapewnił, że GDDKiA jest do tego gotowa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Według zapowiedzi ministra, o liczbie dni pozostałych do końca koncesji informować będą specjalne tablice, które zostaną zamontowane na trasie, a o północy z 15 na 16 marca podniesione zostaną szlabany na A4. Od tego momentu samochody osobowe i motocykle będą bezpłatnie korzystać z odcinka drogi. Klimczak zauważył, że wiele osób każdego dnia jeździ trasą w celach zawodowych. Kierowca samochodu osobowego musi zapłacić 36 zł za pokonanie odcinka drogi w jedną stronę. W obie strony to kwota 72 zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Ale to też bardzo dobra wiadomość dla przedsiębiorców, dla tych którzy realizują transporty ciężarówkami, bo różnica między opłatą dzisiaj, a od 16 marca, będzie bardzo duża\" – dodał szef resortu infrastruktury."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jak mówił Klimczak, GDDKiA przygotowuje się również do rozbudowy autostrady A4 Katowice-Kraków, tzn. poszerzenia jej o trzeci pas w związku z dużym natężeniem ruchu. Powstać mają też – jak zapowiedział minister – nowe obiekty inżynieryjne."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wiceminister infrastruktury Stanisław Bukowiec doprecyzował, że podpisana już została umowa na przygotowanie dokumentacji dot. poszerzenia o trzeci pas 24-kilometrowego odcinka między Dulową a Balicami. W najbliższym czasie – jak poinformował wiceminister - będzie podpisana umowa na 16-kilometrowy fragment między Brzęczkowicami a Byczyną; środowy odcinek, między Byczyną a Dulową, będzie – jak zauważył Bukowiec – po poszerzeniu stanowił element łączący obwodnice Chrzanowa i Trzebini."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bukowiec podkreślił, że po przejęciu odcinka koncesyjnego państwo rozpocznie procedurę związaną z wyłonieniem firmy, która zdemontuje bramki na A4 w Balicach i przed Katowicami."
+        },
+        {
+          "type": "paragraph",
+          "text": "Spółka Stalexport Autostrada Małopolska przesłała również w niedzielę PAP oświadczenie, w którym poinformowała, że od 16 marca zarządzanie trasą przejmie GDDKiA."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Przez blisko trzy dekady autostrada A4 Katowice–Kraków była przedmiotem wspólnego projektu, którego efekty wykraczają poza sam okres obowiązywania koncesji. Dziś priorytetem jest odpowiedzialne zamknięcie tego etapu i przekazanie infrastruktury stronie publicznej. Ten proces prowadzony jest w duchu wzajemnego poszanowania, dialogu i partnerskiej współpracy z GDDKiA” – przekazała spółka i podkreśliła, że najważniejsze jest dla niej, aby autostrada nadal dobrze służyła kierowcom, mieszkańcom regionu i polskiej gospodarce."
+        },
+        {
+          "type": "paragraph",
+          "text": "W listopadzie Stalexport Autostrada Małopolska informowała o zwolnieniach grupowych w związku z wygaśnięciem umowy koncesyjnej; mają one objąć wszystkich pracowników poza członkami zarządu. W spółce pracują 53 osoby."
+        },
+        {
+          "type": "paragraph",
+          "text": "W III kwartale 2026 r. odcinkiem autostrady A4 Katowice-Kraków przejeżdżało średnio ok. 56,1 tys. pojazdów dziennie. Dotychczas w 2026 r. rekordowy był 14 sierpnia, kiedy tym odcinkiem przejechało 64 766 pojazdów."
+        },
+        {
+          "type": "paragraph",
+          "text": "GDDKiA krytykowała podwyżki cen za przejazd, które wprowadzał koncesjonariusz. Wskazywała, że uderzają one w kierowców, a także mogą prowadzić do przenoszenia części ruchu na drogi lokalne, negatywnie wpływając na bezpieczeństwo ruchu drogowego."
+        },
+        {
+          "type": "paragraph",
+          "text": "Udzielenie 30-letniej koncesji w 1997 r. oznaczało przeniesienie przez państwo (w ramach partnerstwa publiczno-prywatnego) na podmiot prywatny zadań uzyskania finansowania, przeprowadzenia inwestycji, a następnie spłaty zadłużenia, remontowania i utrzymania drogi. Wszystkie te działania finansowane są dotąd z opłat za przejazd. Koncesjonariusz nie korzysta z subwencji czy dotacji ze środków publicznych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Przedstawiciele spółki Stalexport Autostrad Małopolska podkreślali, że pierwszą dywidendę wypłacono w 2016 r., a kredyty zaciągnięte na początku umowy spłacono około 2020 r., jednocześnie ponosząc ryzyko związane m.in. z natężeniem ruchu. Według spółki w latach 2016-2026 Skarb Państwa zyskał na wpływach z koncesji ponad 1 mld zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "Całą Polskę z zachodu na wschód można przejechać autostradą A4 od Zgorzelca do Korczowej. A4, licząca prawie 670 km, jest głównym szlakiem drogowym z Europy Zachodniej na Ukrainę. Po zmianie samochody osobowe i motocykle pojadą za darmo całą A4.(PAP)"
+        },
+        {
+          "type": "paragraph",
+          "text": "bko/ aop/ pr/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "06.12.2026 15:01",
+      "content_sha256": "8dc9694ee98a54803cfaa828cb477cc0c6c3439219027ed728e3404ecf0779f8",
+      "date": "2026-12-06",
+      "saved_at": "2026-12-06T21:32:13+00:00",
+      "content_checked_at": "2026-12-06T21:32:13+00:00",
+      "published_time": "15:01",
+      "published_at": "2026-12-06T15:01+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "16 marca 2027 r. zniesiona zostanie opłata za przejazd autostradą A4, między Krakowem a Katowicami.",
+          "Jest to efekt przejęcia koncesji przez GDDKiA od spółki Stalexport Autostrada Małopolska.",
+          "60 km odcinku A4 między Krakowem a Katowicami."
+        ],
+        "interest_score": 77,
+        "impact_score": 64,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Zmiana kapitału lub wypłaty",
+            "excerpt": "Jest to efekt przejęcia koncesji przez GDDKiA od spółki Stalexport Autostrada Małopolska."
+          },
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "Równo 100 dni od dzisiaj jest do momentu, kiedy wygasa umowa z koncesjonariuszem\" - powiedział Klimczak."
+          },
+          {
+            "factor": "Stopy procentowe lub regulacje",
+            "excerpt": "Jest to efekt przejęcia koncesji przez GDDKiA od spółki Stalexport Autostrada Małopolska."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "8dc9694ee98a54803cfaa828cb477cc0c6c3439219027ed728e3404ecf0779f8"
+      }
+    },
     {
       "id": "bb098c4a0c350ef0",
       "title": "Impuls i korekta - 06 grudnia 2026",
@@ -696,7 +1640,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-12-06T13:32:10+00:00",
+      "discovered_at": "2026-12-06T21:32:13+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -1099,7 +2043,7 @@
       "published_display": "04.12.2026 21:04",
       "content_sha256": "61f6beb98454fe20026b0516754594be564b875d3dacb93f5b8a66854ae3b298",
       "saved_at": "2026-12-05T00:15:07+00:00",
-      "content_checked_at": "2026-12-06T13:32:10+00:00",
+      "content_checked_at": "2026-12-06T21:32:13+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -2249,7 +3193,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-12-06T13:32:10+00:00",
+      "discovered_at": "2026-12-06T21:32:13+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -2604,7 +3548,7 @@
       "published_display": "04.12.2026 17:03",
       "content_sha256": "58efef32b3da38d8b9bb9b25cc3ba468c80fbdcac6caf204d7acc85032e232b6",
       "saved_at": "2026-12-04T17:29:51+00:00",
-      "content_checked_at": "2026-12-06T13:32:10+00:00",
+      "content_checked_at": "2026-12-06T21:32:13+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -706061,7 +707005,7 @@
           "Temat: walut"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706079,7 +707023,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706098,7 +707042,7 @@
           "Temat: surowc"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706116,7 +707060,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706134,7 +707078,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706152,7 +707096,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706170,7 +707114,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706188,7 +707132,7 @@
           "Temat: energety"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706206,7 +707150,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706224,7 +707168,7 @@
           "Temat: przemysł"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706242,7 +707186,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706260,7 +707204,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706278,7 +707222,7 @@
           "Temat: infrastruktur"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706296,7 +707240,7 @@
           "Temat: OZE"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706314,7 +707258,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706334,7 +707278,7 @@
           "Firma: OT Logistics"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706354,7 +707298,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706372,7 +707316,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706390,7 +707334,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706408,7 +707352,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706426,7 +707370,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706444,7 +707388,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706464,7 +707408,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706482,7 +707426,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706500,7 +707444,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706518,7 +707462,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706536,7 +707480,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706556,7 +707500,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706574,7 +707518,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706592,7 +707536,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706610,7 +707554,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706630,7 +707574,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706648,7 +707592,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706666,7 +707610,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706684,7 +707628,7 @@
           "Temat: gaming"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706704,7 +707648,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706722,7 +707666,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706740,7 +707684,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706758,7 +707702,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706776,7 +707720,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706796,7 +707740,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706814,7 +707758,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706832,7 +707776,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706850,7 +707794,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706871,7 +707815,7 @@
           "Temat: paliw"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706889,7 +707833,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706907,7 +707851,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706928,7 +707872,7 @@
           "Temat: bank"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -706946,7 +707890,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -707000,7 +707944,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -707018,7 +707962,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -707036,7 +707980,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -707054,7 +707998,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -707074,7 +708018,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -707092,7 +708036,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -707112,7 +708056,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -707130,7 +708074,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -707148,7 +708092,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -707166,7 +708110,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -707186,7 +708130,7 @@
           "Firma: Trans Polonia"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -707204,7 +708148,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -707222,7 +708166,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -707240,7 +708184,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -707260,7 +708204,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -707278,7 +708222,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -707296,7 +708240,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -707314,7 +708258,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -707332,7 +708276,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -707352,7 +708296,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -707370,7 +708314,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -707388,7 +708332,7 @@
           "Temat: gra"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -707406,7 +708350,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 168,
+      "attempts": 169,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -707501,6 +708445,14 @@
     }
   ],
   "warnings": [
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-26/wyniki-finansowe-pcc-rokita-3q25",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-25/wyniki-finansowe-benefit-systems-za-iii-kwartal-2025",
+      "error": "ValueError"
+    },
     {
       "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-21/wyniki-finansowe-neuca-3-kwartal-2025",
       "error": "ValueError"
@@ -707779,34 +708731,6 @@
     },
     {
       "url": "https://strefainwestorow.pl/artykuly/swiece_japonskie/swiece_japonskie_formacje_tweezers_jako_sygnal_odwrocenia_trendu",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/artykuly/dywidendy",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/artykuly/obligacje",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/artykuly/debiut-ipo",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/artykuly/rekomendacje",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/artykuly/raporty",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-28/wyniki-finansowe-mex-polska-iii-kwartal-2025-plany-rozwoju",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-12-02/emisja-akcji-ipo-newconnect-plany-rozwoju-do-rzeczy",
       "error": "ValueError"
     }
   ],
