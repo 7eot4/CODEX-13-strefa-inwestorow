@@ -1,8 +1,1032 @@
 {
   "schema_version": 4,
-  "last_checked": "2026-12-12T18:15:01+00:00",
+  "last_checked": "2026-12-13T23:11:32+00:00",
   "mode": "full_text",
   "articles": [
+    {
+      "id": "3b9f213ed59e3608",
+      "title": "21% Rocznie 447 EXTRA | Podcast | Jak inwestować - ASBiS, MODIVO, CD PROJEKT, Benefit Systems",
+      "url": "https://strefainwestorow.pl/podcast/21-rocznie-extra/30-jak-inwestowac-447",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "technologie",
+        "konsumpcja"
+      ],
+      "companies": [
+        "CD PROJEKT",
+        "Modivo"
+      ],
+      "match_reasons": {
+        "technologie": [
+          "Firma: CD PROJEKT"
+        ],
+        "konsumpcja": [
+          "Firma: Modivo"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-13T23:11:32+00:00",
+      "body": [
+        {
+          "type": "heading",
+          "text": "Pełna treść dostępna jest tylko dla płatnych abonentów StrefaInwestorow.pl."
+        },
+        {
+          "type": "heading",
+          "text": "Zarejestruj się Zaloguj się"
+        },
+        {
+          "type": "heading",
+          "text": "Trwa nabór do Strefy Inwestorów"
+        },
+        {
+          "type": "heading",
+          "text": "Rejestracja w serwisie Strefa Inwestorów odbywa się w ramach naborów. Ostatni przed wakacjami nabór do społeczności inwestorów trwać będzie tylko do niedzieli, 22 czerwca 2025 roku. Sprawdź szczegóły i dołącz już teraz."
+        },
+        {
+          "type": "heading",
+          "text": "Oto, co zyskujesz dołączając teraz do Strefy Inwestorów:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Komentarze giełdowe - omówienie sesji giełdowej - indeksy i wybrane spółki"
+        },
+        {
+          "type": "paragraph",
+          "text": "Podsumowanie tygodnia - komentarz weekendowy - zobacz przykładowy wpis"
+        },
+        {
+          "type": "paragraph",
+          "text": "Edukacyjny portfel inwestycyjny Strefy Inwestorów – praktyczne przykłady inwestowania w akcje, głównie z GPW w oparciu o analizę wykresów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Edukacyjny portfel \"Petard\" – praktyczne przykłady inwestowania w akcje spółek z GPW w oparciu o analizę fundamentalną."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Ewy Walkowiak \"W poszukiwaniu sygnałów\" - techniki DiNapoli'ego na GPW."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Tomasza Krynickiego \"Impuls i korekta\" - w poszukiwaniu okazji inwestycyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Rafała Irzyńskiego \"Fundamenty i Spekulacja\" - w poszukiwaniu okazji inwestycyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Podcast \"21% Rocznie EXTRA | Jak inwestować\" - cotygodniowe omówienie sytuacji wybranych spółek z polskiej giełdy w przystępnej formie audio."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pakiet Środy z Siłą Relatywną (SzSR) , a w nim:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wykład wideo \"Jak inwestować siłą relatywną?\""
+        },
+        {
+          "type": "paragraph",
+          "text": "21 stronicowy Raport PDF na temat strategii inwestowania siłą relatywną oraz jej skuteczności, zatytułowany \"Siła Relatywna – Prawda czy Złudzenie\" ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Co tydzień w środę komentarz w blogu opisujący sytuację rynkową okiem Siły Relatywnej, pozwalający prowadzić portfel z użyciem tej strategii inwestowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Artykuły edukacyjne - praktyczna wiedza w przystępnej formie, gotowa do zastosowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dostęp do bieżących dyskusji w gronie innych inwestorów giełdowych."
+        },
+        {
+          "type": "heading",
+          "text": "Bonusy:"
+        },
+        {
+          "type": "paragraph",
+          "text": "BONUS SPECJALNY ①: Miesięczny abonament w Sindicator.net - całkowicie bezpłatny dostęp do skanera rynku giełdowego na 1 miesiąc."
+        }
+      ],
+      "author": "Paweł Biedrzycki",
+      "published_display": "13.12.2026 23:52",
+      "content_sha256": "179c98fe28a36ec176e55e02b484ae6f88097c981a920bfe7285150c945a4bf1",
+      "date": "2026-12-13",
+      "saved_at": "2026-12-13T23:11:32+00:00",
+      "content_checked_at": "2026-12-13T23:11:32+00:00",
+      "published_time": "23:52",
+      "published_at": "2026-12-13T23:52+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Edukacyjny portfel inwestycyjny Strefy Inwestorów – praktyczne przykłady inwestowania w akcje, głównie z GPW w oparciu o analizę wykresów.",
+          "Edukacyjny portfel \"Petard\" – praktyczne przykłady inwestowania w akcje spółek z GPW w oparciu o analizę fundamentalną.",
+          "21 stronicowy Raport PDF na temat strategii inwestowania siłą relatywną oraz jej skuteczności, zatytułowany \"Siła Relatywna – Prawda czy Złudzenie\" ."
+        ],
+        "interest_score": 33,
+        "impact_score": 20,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [
+          {
+            "name": "CD PROJEKT",
+            "sections": [
+              "technologie"
+            ],
+            "terms": [
+              "gaming*",
+              "gry",
+              "gier",
+              "premier*",
+              "Wiedźmin",
+              "Cyberpunk",
+              "Steam"
+            ],
+            "reason": "Produkcja i sprzedaż gier — związek z premierami, sprzedażą i warunkami rynku gamingowego.",
+            "source": "https://www.cdprojekt.com/pl/grupa-kapitalowa/",
+            "relation": "Wymieniona w tekście",
+            "matched_topics": [],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "179c98fe28a36ec176e55e02b484ae6f88097c981a920bfe7285150c945a4bf1"
+      }
+    },
+    {
+      "id": "d0c091b57c3d9604",
+      "title": "Skrót wiadomości: sobota-niedziela, 12-13 grudnia",
+      "date": "2026-12-13",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261213/skrot-wiadomosci-sobota-niedziela-12-13-grudnia",
+      "source": "Strefa Inwestorów",
+      "category": "Skróty wiadomości",
+      "kind": "roundup",
+      "attempts": 0,
+      "discovered_at": "2026-12-13T23:11:32+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Przegląd najważniejszych wiadomości gospodarczych, krajowych i ze świata z soboty i niedzieli, 12-13 grudnia."
+        },
+        {
+          "type": "heading",
+          "text": "WIADOMOŚCI GOSPODARCZE KRAJ I ŚWIAT ----------------------------------"
+        },
+        {
+          "type": "paragraph",
+          "text": "Zakłady mechaniczne Tarnów z Polskiej Grupy Zbrojeniowej oraz firma Tantalit z Grupy WB podpisały umowy z kontrahentami z Wietnamu - poinformowała wiceminister obrony narodowej Magdalena Sobkowiak-Czarnecka. W mijającym w stolicy Wietnamu – Hanoi odbyły się targi przemysłu obronnego Vietnam Defence Expo 2022. W wydarzeniu udział wzięli przedstawiciele polskiego przemysłu zbrojeniowego w tym firmy należące do PGZ i Grupy WB."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezes Polskiej Grupy Zbrojeniowej (PGZ) Adam Leszkiewicz uważa, że polska zbrojeniówka jest gotowa ubiegać się o środki z unijnego Funduszu Konkurencyjności, stając w konkursach z firmami zachodnimi. Jego zdaniem należy skończyć z modelem, w którym Zachód sprzedaje, a my kupujemy. Leszkiewicz liczy też, że wydzielona w Funduszu Konkurencyjności pula na obronność utrzyma się na poziomie 130 mld euro i w negocjacjach budżetowych obejdzie się bez dalszych cięć."
+        },
+        {
+          "type": "paragraph",
+          "text": "Polscy producenci części mogą być partnerem dla chińskich producentów pojazdów, ale niezbędne jest zapewnienie sprawiedliwych warunków handlowych, wyrównanie szans dostawców, a także skuteczna ochrona własności intelektualnej - ocenili w rozmowie z PAP przedstawiciele polskiej branży motoryzacyjnej."
+        },
+        {
+          "type": "paragraph",
+          "text": "Co piąty Polak ograniczy wydatki, np. na ubrania czy rozrywkę, by obniżyć koszt przygotowania świąt Bożego Narodzenia, a 26 proc. respondentów zamierza zrezygnować z zakupu nowych dekoracji - wynika z badania Santander Consumer Banku. Zgodnie z badaniem, rezygnacja z zakupu nowych dekoracji jest najczęstszą strategią na obniżenie świątecznych kosztów. Jednocześnie część respondentów szuka oszczędności w upominkach – 17 proc. zmniejszy grono osób, które je otrzyma, a 15 proc. uzgodni z bliskimi limit kwotowy na prezenty."
+        },
+        {
+          "type": "paragraph",
+          "text": "W 2027 roku mieszkania na rynku wtórnym mogą w niektórych lokalizacjach realnie stracić na wartości nawet do 5 proc. - wynika z prognozy SonarHome.pl. W ocenie ekspertów średnia cena lokalu będzie rosła wolniej od inflacji."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ministrom środowiska po kilkunastu godzinach obrad nie udało się uzgodnić wspólnego stanowiska w sprawie reformy systemu ETS - poinformowała w sobotę nad ranem irlandzka prezydencja. Proponowany przez Irlandczyków kompromis, w którym nie było odroczenia systemu ETS2, odrzuciły m.in. Polska i Włochy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Premier Kanady Mark Carney poinformował o pomyślnym zakończeniu negocjacji z Indiami w sprawie umowy o wolnym handlu, która zniesie lub zmniejszy cła na ponad 95 proc. wymiany handlowej. W sobotę w Ottawie Carney spotkał się z premierem Indii Narendrą Modim."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zjawisko pogodowe „Super El Nino” z rekordową temperaturą, powodziami, wzrostem liczby gwałtownych burz oraz tornad ma osiągnąć w USA apogeum na początku 2027 roku. Może stać się jednym najsilniejszych od rozpoczęcia pomiarów w 1950 roku - wynika z danych Krajowej Administracji Oceanicznej i Atmosferycznej USA (NOAA)."
+        },
+        {
+          "type": "heading",
+          "text": "WYDARZENIA Z KRAJU-----------------"
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent Karol Nawrocki w wywiadzie dla dziennika „Sunday Times” powiedział, że Rosja prowadzi wojnę hybrydową, na którą Europa i świat nie były do tej pory przygotowane. Odnosząc się do inicjatywy zestrzeliwania przez Polskę rosyjskich pocisków nad Ukrainą, ocenił, że to zbyt ryzykowne. Nawrocki ocenił, że nie tylko byłoby to politycznie niemożliwe w ramach NATO, ale także problematyczne, ponieważ wiązałoby się z ryzykiem wciągnięcia państwa członkowskiego bądź całego Sojuszu do bezpośredniej wojny."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kongres partii Razem jednogłośnie przyjął uchwałę o samodzielnym starcie ugrupowania w wyborach do Sejmu w 2027 roku – poinformowali w niedzielę przedstawiciele partii. Celem partii jest silny klub parlamentarny w przyszłym Sejmie - zapowiedzieli liderzy ugrupowania Adrian Zandberg i Aleksandra Owca."
+        },
+        {
+          "type": "paragraph",
+          "text": "W niedzielę wszedł w życie nowy rozkład jazdy na kolei; PKP Intercity zaplanowało w nim 600 połączeń dziennie, o 69 więcej niż dotychczas. Prezes PKP PLK Piotr Wyborski wskazał, że rozkład jest rekordowy w historii spółki."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zewnętrzna firma obsługująca systemy reklamacyjne PLL LOT została zaatakowana przez cyberprzestępców; nieuprawnione osoby pobrały część danych - wynika z informacji przekazanych w sobotę przez dyrektora biura marketingu i komunikacji lotniczej Polskiej Grupy Lotniczej Bartłomieja Zdanowicza. Przedstawiciel PGL, w skład której wchodzi narodowy przewoźnik lotniczy, zapewnił jednak, że zagrożenie zostało błyskawicznie wykryte przez systemy bezpieczeństwa wdrożone przez Grupę."
+        },
+        {
+          "type": "heading",
+          "text": "WYDARZENIA Z ZAGRANICY----------------------"
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent USA Donald Trump zasugerował w sobotę, że obecnie nie przewiduje żadnych bezpośrednich działań militarnych wobec Kuby - przekazała agencja AFP. Trump odniósł się do doniesień prasowych, według których Stany Zjednoczone wywierają presję na kubańskich przywódców, by udali się na emigrację w obliczu ewentualnej interwencji."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trump podczas szczytu G20 w Miami przyjmie przywódcę Chin Xi Jinpinga na małej kolacji, podpisze umowę handlową z Wietnamem i spotka się z prezydentem Turcji - zapowiedział w sobotę Biały Dom. Trump zapowiedział też podpisanie umowy handlowej z Indiami."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trump poinformował w sobotę, że przywódca Rosji Władimir Putin weźmie udział w dyskusjach na forum G20, łącząc się zdalnie. Na czele rosyjskiej delegacji na poniedziałkowym szczycie G20 w Miami stoi szef MSZ Siergiej Ławrow. Urzędnicy Białego Domu w sobotę przyznali, że nie otrzymali uzasadnienia, dlaczego prezydent Putin nie zdecydował się na przyjazd do USA."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wiceprezydent USA J.D. Vance oznajmił w przemówieniu do szefów korporacji, że era globalizmu dobiegła końca. Obiecał firmom niskie podatki w zamian za stawianie interesów Ameryki na pierwszym miejscu. Wezwał firmy do ekonomicznego patriotyzmu i kierowania się interesem kraju oraz amerykańskich pracowników."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trump zarzucił w rozmowie z prezydentem Ukrainy utrudnianie rozmów pokojowych i polecił mu, by spotkał się z Władimirem Putinem w Moskwie na rozmowach pokojowych - doniósł w sobotę „Financial Times”. W sobotę zapewnił, że Rosja zaprzestanie ataków sabotażowych na Europę. Trump miał też powielać tezy rosyjskiej propagandy na temat wojny."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trump poinformował w sobotę, że podpisał ustawę przedłużającą tymczasowy budżet do 19 marca. Dzięki temu rząd federalny uniknie przerwy w funkcjonowaniu, a Trump nie zrealizuje groźby wycofania wojsk z Europy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nowy premier Izraela Gadi Ajzenkot w przyszłym tygodniu ma się spotkać z prezydentem USA Donaldem Trumpem w jego rezydencji w Mar-a-Lago na Florydzie - poinformowała w niedzielę agencja Reutera. Były szef sztabu generalnego izraelskiej armii Ajzenkot 10 grudnia objął stanowisko premiera, kończąc rządy Benjamina Netanjahu. Ten budzący skrajne emocje polityk stał na czele rządu łącznie przez ponad 19 lat, najdłużej w historii Izraela."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent Ukrainy Wołodymyr Zełenski rozmawiał w sobotę przez telefon z przewodniczącym Rady Europejskiej Antonio Costą o negocjacjach akcesyjnych i propozycji zawieszenia broni w wojnie z Rosją w Boże Narodzenie i Nowy Rok. Costa poinformował, że zaprosił Zełenskiego do Brukseli na czwartek 17 grudnia. Obaj przywódcy wraz z szefową Komisji Europejskiej Ursulą von der Leyen mają podsumować rok i wyznaczyć dalsze kierunki działania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Przystąpienie Ukrainy do NATO jest najbardziej wiarygodną i efektywną kosztowo gwarancją jej bezpieczeństwa - tak uważają europejscy sojusznicy Ukrainy, o czym w niedzielę poinformowała agencja Bloomberga. Europejscy sojusznicy szacują - Bloomberg nie precyzuje którzy - że Ukraina w NATO, objęta ochroną z artykułu 5, potrzebowałaby armii liczącej około 460 tys. żołnierzy. Koszt ich utrzymania w ciągu 10 lat oceniany jest na blisko 470 mld euro. Natomiast Ukraina poza NATO potrzebowałaby armii liczącej 600-730 tys. żołnierzy, co kosztowałoby w ciągu dekady 580-680 mld euro."
+        },
+        {
+          "type": "paragraph",
+          "text": "Finlandia planuje budowę umocnień obronnych na wschodniej granicy kraju. Pewne obszary wzdłuż liczącej 1340 km granicy z Rosją zostaną zaminowane, powstaną też rowy przeciwczołgowe oraz ustawione zostaną betonowe tzw. zęby smoka - ujawnił dowódca wojsk lądowych gen. Pasi Valimaki."
+        },
+        {
+          "type": "paragraph",
+          "text": "Premier Belgii Bart De Wever podał się do dymisji w związku z załamaniem się negocjacji w sprawie budżetu na 2027 r. Król Belgów Filip przyjął rezygnację i powierzył dotychczasowemu gabinetowi pełnienie obowiązków rządu tymczasowego. De Wever zrezygnował po wielotygodniowym impasie w sprawie oszczędności w przyszłorocznym budżecie państwa w jego liczącej pięć partii koalicji rządowej. Ostatnia runda rozmów zakończyła się w nocy z piątku na sobotę bez porozumienia."
+        },
+        {
+          "type": "paragraph",
+          "text": "W sobotę nad ranem w eksplozjach w zakładach produkujących materiały wybuchowe w Bariczu pod Belgradem zginęło co najmniej 13 osób, a ponad 1,7 tys. zostało rannych. Jak dotąd nie stwierdzono przyczyny tragedii. W Serbii od niedzieli obowiązuje trzydniowa żałoba narodowa. Okolica eksplozji przypomina krajobraz po trzęsieniu ziemi. Dla poszkodowanych w wybuchach w kilku miastach Serbii organizowane są zbiórki. Do wybuchów w fabryce produkującej materiały wybuchowe w miejscowości Baricz doszło w nocy, ok. godziny 3.40. Na terenie gminy Obrenovac, gdzie znajduje się zakład, ogłoszono stan wyjątkowy. Odnotowano serię wstrząsów wywołanych eksplozją, a najsilniejszy z nich osiągnął magnitudę 2,8."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trzy tankowce uderzyły w miny morskie i zapaliły się w cieśninie Ormuz od sobotniej nocy - poinformowało w niedzielę irańskie wojsko, cytowane przez agencję Reutera. Armia dodała, że incydenty miały miejsce, pomimo eskorty amerykańskich samolotów wojskowych. Poinformowano również, że armia amerykańska straciła w nocy kolejnego drona MQ-9 i ostrzeżono, że jednostki ignorujące instrukcje Teheranu zostaną ukarane - przekazał Reuters."
+        },
+        {
+          "type": "paragraph",
+          "text": "Linie lotnicze Wizz Air poinformowały w sobotę o incydencie związanym z cyberbezpieczeństwem, a polegającym na uzyskaniu przez nieuprawnioną osobę dostępu do kilku kont klientów. Ostrzegły też przed oszustami podszywającymi się pod przewoźnika. Wizz Air zapewnił również, że niezwłocznie podjął działania w celu zabezpieczenia systemu i zablokowania nieuprawnionego dostępu."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "tus/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "13.12.2026 20:15",
+      "content_sha256": "9c4d972e9179c5bdba3e8914f295121d6c9e93088e8dc07e5a7e65b526e3434b",
+      "saved_at": "2026-12-13T23:11:32+00:00",
+      "content_checked_at": "2026-12-13T23:11:32+00:00",
+      "sections": [
+        "skroty",
+        "makro",
+        "finanse",
+        "przemysl",
+        "nieruchomosci"
+      ],
+      "companies": [
+        "Santander"
+      ],
+      "match_reasons": {
+        "skroty": [
+          "Skrót wiadomości"
+        ],
+        "makro": [
+          "Temat: inflacj"
+        ],
+        "finanse": [
+          "Firma: Santander",
+          "Temat: bank",
+          "Temat: fundusz"
+        ],
+        "przemysl": [
+          "Temat: przemysł",
+          "Temat: obronn",
+          "Temat: zbrojeni",
+          "Temat: kolej"
+        ],
+        "nieruchomosci": [
+          "Temat: mieszkani"
+        ]
+      },
+      "published_time": "20:15",
+      "published_at": "2026-12-13T20:15+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Zakłady mechaniczne Tarnów z Polskiej Grupy Zbrojeniowej oraz firma Tantalit z Grupy WB podpisały umowy z kontrahentami z Wietnamu - poinformowała wiceminister obrony narodowej Magdalena Sobkowiak-Czarnecka.",
+          "W 2027 roku mieszkania na rynku wtórnym mogą w niektórych lokalizacjach realnie stracić na wartości nawet do 5 proc. - wynika z prognozy SonarHome.pl.",
+          "Były szef sztabu generalnego izraelskiej armii Ajzenkot 10 grudnia objął stanowisko premiera, kończąc rządy Benjamina Netanjahu."
+        ],
+        "interest_score": 47,
+        "impact_score": 36,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "Zakłady mechaniczne Tarnów z Polskiej Grupy Zbrojeniowej oraz firma Tantalit z Grupy WB podpisały umowy z kontrahentami z Wietnamu - poinformowała wiceminister obrony narodowej Magdalena Sobkowiak-Czarnecka."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "9c4d972e9179c5bdba3e8914f295121d6c9e93088e8dc07e5a7e65b526e3434b"
+      }
+    },
+    {
+      "id": "a52375f079af155d",
+      "title": "9 lat temu kupił Grupę Żabka. W co inwestuje dzisiaj? - Krzysztof Krawczyk | Procent Składany",
+      "url": "https://strefainwestorow.pl/podcast/procent-skladany/krzysztof-krawczyk-cvc-k2inwestment-zabka",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "konsumpcja"
+      ],
+      "companies": [
+        "Allegro",
+        "Dino",
+        "Modivo",
+        "Spotify",
+        "WB Group",
+        "Żabka"
+      ],
+      "match_reasons": {
+        "konsumpcja": [
+          "Firma: Żabka"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-13T23:11:32+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Gdy CVC kupowało Żabkę na przełomie 2016 i 2017 roku, rynek należał do dyskontów, a mały osiedlowy sklep wydawał się formatem bez przyszłości. Dziewięć lat później sieć ma ponad 13 tys. sklepów, a przejmuje ją kanadyjski Couche-Tard. Rozmawiamy z Krzysztofem Krawczykiem, byłym szefem CVC Capital Partners w Polsce, a dziś założycielem K2 Investments, o kulisach inwestycji w Żabkę, o zmianach w private equity i o tym, gdzie dziś szukać okazji inwestycyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Krzysztof Krawczyk wspomina, jak wyglądało due diligence Żabki: zapracowani Polacy, coraz więcej jedno- i dwuosobowych gospodarstw domowych i brak na rynku miejsca, w którym można szybko kupić zdrowy posiłek w dobrej cenie. Giełda od początku była dla Krawczyka pierwszym wyborem przy wyjściu z inwestycji, ale, jak podkreśla, IPO nie byłoby możliwe bez zarządu, który był znaczącym akcjonariuszem i chciał zostać w spółce. Pytamy też, ile potencjału ma jeszcze Żabka, gdzie poza segmentem off-price widzi miejsce na nowe marki konsumenckie i dlaczego najlepsze aktywa warto trzymać 10–15 lat, tak jak robił to Warren Buffett."
+        },
+        {
+          "type": "paragraph",
+          "text": "W tym odcinku Procent Składany rozmawiamy też o kondycji branży private equity. Exity z Allegro, Żabki i Pepco to efekt globalnego problemu z płynnością, a ponadprzeciętne zwroty trzeba dziś budować kreacją wartości, a nie tanim finansowaniem i dźwignią. Krawczyk mówi o przesunięciu wartości w stronę spółek innowacyjnych, o coraz większej liczbie spółek bez głównego akcjonariusza na GPW i o lukach kapitałowych w Polsce. Tłumaczy, dlaczego pieniądze na obronność powinny budować polskie IP zamiast trafiać na zakup sprzętu za granicą. Opowiada też o K2 Investments i inwestycjach w Eycore oraz G2A, o zasadzie 40, a na koniec o tym, jak AI zmieni spółki i dlaczego sam na razie omija firmy stricte AI-owe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bańka AI pęka? IPO WB Group. Jak inwestować na emeryturę? - Paweł Borys | Procent Składany"
+        },
+        {
+          "type": "paragraph",
+          "text": "Zapraszamy do wysłuchania najnowszego odcinka podcastu Procent Składany ."
+        },
+        {
+          "type": "heading",
+          "text": "O czym usłyszysz w podcaście:"
+        },
+        {
+          "type": "paragraph",
+          "text": "02:52 Żabka: inwestycja, którą pamięta się przez całe życie"
+        },
+        {
+          "type": "paragraph",
+          "text": "05:18 2017 rok: dlaczego CVC postawiło na małe sklepy, gdy rządziły dyskonty"
+        },
+        {
+          "type": "paragraph",
+          "text": "09:11 Co przesądziło o sukcesie?"
+        },
+        {
+          "type": "paragraph",
+          "text": "10:53 Czy bez Dino Żabka trafiłaby na giełdę?"
+        },
+        {
+          "type": "paragraph",
+          "text": "12:57 Delisting Żabki. Ile potencjału zostało w sieci?"
+        },
+        {
+          "type": "paragraph",
+          "text": "14:34 CVC i Modivo w off-price. Gdzie szukać okazji w konsumpcji?"
+        },
+        {
+          "type": "paragraph",
+          "text": "17:09 Exity z Allegro, Żabki i Pepco. Problem płynności private equity"
+        },
+        {
+          "type": "paragraph",
+          "text": "19:01 Jak dziś zarabia private equity? Kreacja wartości zamiast lewara"
+        },
+        {
+          "type": "paragraph",
+          "text": "29:20 Luki kapitałowe w Polsce. Jakich funduszy nam brakuje?"
+        },
+        {
+          "type": "paragraph",
+          "text": "32:11 Czy ICEYE i ElevenLabs dostałyby dziś finansowanie w Polsce?"
+        },
+        {
+          "type": "paragraph",
+          "text": "35:54 Dyscyplina cenowa i „from good to great”: jak wybierać spółki"
+        },
+        {
+          "type": "paragraph",
+          "text": "39:50 Kolejny motor GPW? Obronność i polskie IP zamiast zagranicznego sprzętu"
+        },
+        {
+          "type": "paragraph",
+          "text": "42:34 K2 Investments: family office zamiast funduszu 10+2"
+        },
+        {
+          "type": "paragraph",
+          "text": "44:03 Eycore: satelitarny radar jako „silnik Formuły 1”"
+        },
+        {
+          "type": "paragraph",
+          "text": "48:05 G2A: globalny marketplace z połową przychodów z USA"
+        },
+        {
+          "type": "paragraph",
+          "text": "50:06 Zasada 40: wzrost przychodów plus marża"
+        },
+        {
+          "type": "paragraph",
+          "text": "56:56 Dlaczego Krawczyk unika spółek stricte AI? Czy AI skończy jak telekomy"
+        },
+        {
+          "type": "paragraph",
+          "text": "Czy to koniec spadków złota i srebra? Miedź i ropa w 2027 roku – Paweł Wieprzowski | Procent Składany"
+        },
+        {
+          "type": "heading",
+          "text": "Pobierz podcast:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Podcast Procent Składany (kliknij prawym klawiszem myszy i wybierz \"Zapisz element docelowy jako\")"
+        },
+        {
+          "type": "paragraph",
+          "text": "Słuchaj podcastu w iTunes: Podcast Procent Składany w iTunes"
+        },
+        {
+          "type": "paragraph",
+          "text": "Słuchaj podcastu na Spotify: Słuchaj podcastu na Spotify"
+        },
+        {
+          "type": "heading",
+          "text": "Krzysztof Krawczyk, K2 Investments"
+        },
+        {
+          "type": "paragraph",
+          "text": "Krzysztof Krawczyk jest założycielem i partnerem zarządzającym K2 Investments, family office, który inwestuje w spółki napędzane technologią razem z koalicją partnerów. W jego portfelu są m.in. G2A, Eycore (twórca satelitarnych radarów SAR) i filipiński neobank Tonik. Przez 11 lat był partnerem i szefem warszawskiego biura CVC Capital Partners, gdzie odpowiadał m.in. za inwestycję w Żabkę. Od przejęcia sieci w 2017 r. po debiut na GPW. Do czerwca 2026 r. zasiadał w radzie nadzorczej Żabka Group. Wcześniej, w latach 2000–2015, pracował w Innova Capital, gdzie przez wiele lat był partnerem zarządzającym. Z rynkiem private equity jest związany od 1997 roku."
+        },
+        {
+          "type": "paragraph",
+          "text": "----"
+        },
+        {
+          "type": "paragraph",
+          "text": "Zawarte w materiale dane, opracowania, informacje, analizy zostały przygotowane wyłącznie w celach informacyjnych, są tylko i wyłącznie subiektywnymi opiniami autorów i nie są rekomendacjami zawarcia transakcji w rozumieniu § 3 Rozporządzenia Ministra Finansów z dnia 19 października 2005 r. w sprawie informacji stanowiących rekomendacje dotyczące instrumentów finansowych, lub ich emitentów lub wystawców m. in. nie opierają się na żadnej metodzie wyceny walorów oraz nie określają ryzyka inwestycyjnego, nie zawierają bezpośrednich zaleceń podjęcia określonych działań inwestycyjnych, przez co nie mogą być traktowane jako doradztwo finansowe, prawne, podatkowe czy też jakiekolwiek inne doradztwo inwestycyjne w rozumieniu art.76 ustawy z dnia 29 lipca 2005r. o obrocie instrumentami finansowymi. Zgodnie z powyższym autorzy nie ponoszą jakiejkolwiek odpowiedzialności za decyzje inwestycyjne podejmowane na podstawie treści zawartych w artykule albowiem nie jest intencją Usługodawcy dokonywanie bezpośrednich porad inwestycyjnych."
+        }
+      ],
+      "author": "Paweł Biedrzycki",
+      "published_display": "13.12.2026 17:56",
+      "content_sha256": "ba4197f6f58c9ae93e6647d78be72159c79dd78a7ae8dc795163d4176d61a9f5",
+      "date": "2026-12-13",
+      "saved_at": "2026-12-13T23:11:32+00:00",
+      "content_checked_at": "2026-12-13T23:11:32+00:00",
+      "published_time": "17:56",
+      "published_at": "2026-12-13T17:56+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Gdy CVC kupowało Żabkę na przełomie 2016 i 2017 roku, rynek należał do dyskontów, a mały osiedlowy sklep wydawał się formatem bez przyszłości.",
+          "Rozmawiamy z Krzysztofem Krawczykiem, byłym szefem CVC Capital Partners w Polsce, a dziś założycielem K2 Investments, o kulisach inwestycji w Żabkę, o zmianach w private equity i o tym, gdzie dziś szukać okazji inwestycyjnych.",
+          "Krzysztof Krawczyk jest założycielem i partnerem zarządzającym K2 Investments, family office, który inwestuje w spółki napędzane technologią razem z koalicją partnerów."
+        ],
+        "interest_score": 33,
+        "impact_score": 20,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [
+          {
+            "name": "Allegro",
+            "sections": [
+              "konsumpcja"
+            ],
+            "terms": [
+              "konsumpcj*",
+              "konsumen*",
+              "handel",
+              "e-commerce",
+              "zakup*",
+              "sprzedaż detaliczna"
+            ],
+            "reason": "Handel internetowy; możliwy związek z popytem konsumenckim i warunkami zakupów online.",
+            "source": "https://about.allegro.eu/pl/",
+            "relation": "Wymieniona w tekście",
+            "matched_topics": [
+              "konsumen*",
+              "zakup*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "ba4197f6f58c9ae93e6647d78be72159c79dd78a7ae8dc795163d4176d61a9f5"
+      }
+    },
+    {
+      "id": "46bbc6b65d3b60f8",
+      "title": "Zakłady Mechaniczne Tarnów i Tantalit podpisały kontrakty z kontrahentami z Wietnamu",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261213/zaklady-mechaniczne-tarnow-i-tantalit-podpisaly-kontrakty-z-kontrahentami-z",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "przemysl"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "przemysl": [
+          "Temat: zbrojeni"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-13T23:11:32+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Zakłady mechaniczne Tarnów z Polskiej Grupy Zbrojeniowej oraz firma Tantalit z Grupy WB podpisały umowy z kontrahentami z Wietnamu - poinformowała wiceminister obrony narodowej Magdalena Sobkowiak-Czarnecka."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Zakłady Mechaniczne Tarnów, z grupy PGZ podpisały umowę na dostawy części zamiennych do armat przeciwlotniczych ZU-23-2CP. Kontrakt otwiera drogę do znacznie szerszej współpracy i udziału polskiej spółki w przyszłych projektach modernizacji uzbrojenia wietnamskiej armii. Spółka Tantalit z GRUPY WB podpisała porozumienie z Viettel High Technology Industries Corporation w zakresie teleinformatyki, integracji systemów i oprogramowania” - przekazała Sobkowiak-Czarnecka na X w sobotę."
+        },
+        {
+          "type": "paragraph",
+          "text": "W tym tygodniu w stolicy Wietnamu – Hanoi odbyły się targi przemysłu obronnego Vietnam Defence Expo 2022. Na wystawie zorganizowanej przez wietnamskie Ministerstwo Obrony Narodowej swoje rozwiązania zaprezentowało 174 wystawców z 30 państw. W wydarzeniu udział wzięli przedstawiciele polskiego przemysłu zbrojeniowego w tym firmy należące do PGZ i Grupy WB."
+        },
+        {
+          "type": "paragraph",
+          "text": "Polska Grupa Zbrojeniowa to grupa kapitałowa skupiająca kilkadziesiąt zakładów przemysłowych, obiektów serwisowych i ośrodków badawczych kluczowych dla polskiego przemysłu obronnego. Skupione w PGZ firmy dostarczają m.in. systemy radarowe i radiolokacyjne, broń strzelecką, optoelektronikę, kołowe transportery opancerzone, artylerię lufową, bezzałogowe systemy powietrzne czy systemy zarządzania polem bitwy. Większość udziałów w PGZ ma Skarb Państwa."
+        },
+        {
+          "type": "paragraph",
+          "text": "GRUPA WB to prywatny polski producent oferujący technologie łączności i dowodzenia i zaawansowane rozwiązania dla sił zbrojnych, takie jak systemy obserwacyjno – rozpoznawcze; systemy dowodzenia, łączności i zarządzania na polu walki; systemy kierowania ogniem, drony obserwacyjne i uderzeniowe, a także systemy informatyczne i cyberbezpieczeństwa. Ponad 26 proc. udziałów w Grupie należy do Polskiego Funduszu Rozwoju (PFR). (PAP)"
+        },
+        {
+          "type": "paragraph",
+          "text": "gkc/ agz/ pel/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "13.12.2026 15:43",
+      "content_sha256": "6e20a45791e589a978a41150ea78eecc71fdcd676fe767026b233a3fa9d2514f",
+      "date": "2026-12-13",
+      "saved_at": "2026-12-13T23:11:32+00:00",
+      "content_checked_at": "2026-12-13T23:11:32+00:00",
+      "published_time": "15:43",
+      "published_at": "2026-12-13T15:43+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Zakłady mechaniczne Tarnów z Polskiej Grupy Zbrojeniowej oraz firma Tantalit z Grupy WB podpisały umowy z kontrahentami z Wietnamu - poinformowała wiceminister obrony narodowej Magdalena Sobkowiak-Czarnecka.",
+          "„Zakłady Mechaniczne Tarnów, z grupy PGZ podpisały umowę na dostawy części zamiennych do armat przeciwlotniczych ZU-23-2CP.",
+          "Kontrakt otwiera drogę do znacznie szerszej współpracy i udziału polskiej spółki w przyszłych projektach modernizacji uzbrojenia wietnamskiej armii."
+        ],
+        "interest_score": 47,
+        "impact_score": 26,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "Zakłady mechaniczne Tarnów z Polskiej Grupy Zbrojeniowej oraz firma Tantalit z Grupy WB podpisały umowy z kontrahentami z Wietnamu - poinformowała wiceminister obrony narodowej Magdalena Sobkowiak-Czarnecka."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "Budimex",
+            "sections": [
+              "przemysl"
+            ],
+            "terms": [
+              "budownictw*",
+              "infrastruktur*",
+              "kolej*",
+              "drog*",
+              "kontrakt*"
+            ],
+            "reason": "Budownictwo infrastrukturalne i kolejowe; możliwy związek z popytem na inwestycje i kontrakty.",
+            "source": "https://budimex.pl/o-nas/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "drog*",
+              "kontrakt*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "6e20a45791e589a978a41150ea78eecc71fdcd676fe767026b233a3fa9d2514f"
+      }
+    },
+    {
+      "id": "327e94e0c9fae609",
+      "title": "Podsumowanie tygodnia - WIG-Banki przełamuje ważne wsparcie",
+      "url": "https://strefainwestorow.pl/blog/podsumowanie-sesji/podsumowanie-tygodnia-wig-banki-przelamuje-wazne-wsparcie",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro",
+        "finanse"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: WIG"
+        ],
+        "finanse": [
+          "Temat: bank"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-13T23:11:32+00:00",
+      "body": [
+        {
+          "type": "heading",
+          "text": "Pełna treść dostępna jest tylko dla płatnych abonentów StrefaInwestorow.pl."
+        },
+        {
+          "type": "heading",
+          "text": "Zarejestruj się Zaloguj się"
+        },
+        {
+          "type": "heading",
+          "text": "Trwa nabór do Strefy Inwestorów"
+        },
+        {
+          "type": "heading",
+          "text": "Rejestracja w serwisie Strefa Inwestorów odbywa się w ramach naborów. Ostatni przed wakacjami nabór do społeczności inwestorów trwać będzie tylko do niedzieli, 22 czerwca 2025 roku. Sprawdź szczegóły i dołącz już teraz."
+        },
+        {
+          "type": "heading",
+          "text": "Oto, co zyskujesz dołączając teraz do Strefy Inwestorów:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Komentarze giełdowe - omówienie sesji giełdowej - indeksy i wybrane spółki"
+        },
+        {
+          "type": "paragraph",
+          "text": "Podsumowanie tygodnia - komentarz weekendowy - zobacz przykładowy wpis"
+        },
+        {
+          "type": "paragraph",
+          "text": "Edukacyjny portfel inwestycyjny Strefy Inwestorów – praktyczne przykłady inwestowania w akcje, głównie z GPW w oparciu o analizę wykresów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Edukacyjny portfel \"Petard\" – praktyczne przykłady inwestowania w akcje spółek z GPW w oparciu o analizę fundamentalną."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Ewy Walkowiak \"W poszukiwaniu sygnałów\" - techniki DiNapoli'ego na GPW."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Tomasza Krynickiego \"Impuls i korekta\" - w poszukiwaniu okazji inwestycyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Rafała Irzyńskiego \"Fundamenty i Spekulacja\" - w poszukiwaniu okazji inwestycyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Podcast \"21% Rocznie EXTRA | Jak inwestować\" - cotygodniowe omówienie sytuacji wybranych spółek z polskiej giełdy w przystępnej formie audio."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pakiet Środy z Siłą Relatywną (SzSR) , a w nim:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wykład wideo \"Jak inwestować siłą relatywną?\""
+        },
+        {
+          "type": "paragraph",
+          "text": "21 stronicowy Raport PDF na temat strategii inwestowania siłą relatywną oraz jej skuteczności, zatytułowany \"Siła Relatywna – Prawda czy Złudzenie\" ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Co tydzień w środę komentarz w blogu opisujący sytuację rynkową okiem Siły Relatywnej, pozwalający prowadzić portfel z użyciem tej strategii inwestowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Artykuły edukacyjne - praktyczna wiedza w przystępnej formie, gotowa do zastosowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dostęp do bieżących dyskusji w gronie innych inwestorów giełdowych."
+        },
+        {
+          "type": "heading",
+          "text": "Bonusy:"
+        },
+        {
+          "type": "paragraph",
+          "text": "BONUS SPECJALNY ①: Miesięczny abonament w Sindicator.net - całkowicie bezpłatny dostęp do skanera rynku giełdowego na 1 miesiąc."
+        }
+      ],
+      "author": "Paweł Biedrzycki",
+      "published_display": "13.12.2026 15:34",
+      "content_sha256": "179c98fe28a36ec176e55e02b484ae6f88097c981a920bfe7285150c945a4bf1",
+      "date": "2026-12-13",
+      "saved_at": "2026-12-13T23:11:32+00:00",
+      "content_checked_at": "2026-12-13T23:11:32+00:00",
+      "published_time": "15:34",
+      "published_at": "2026-12-13T15:34+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Edukacyjny portfel inwestycyjny Strefy Inwestorów – praktyczne przykłady inwestowania w akcje, głównie z GPW w oparciu o analizę wykresów.",
+          "Edukacyjny portfel \"Petard\" – praktyczne przykłady inwestowania w akcje spółek z GPW w oparciu o analizę fundamentalną.",
+          "21 stronicowy Raport PDF na temat strategii inwestowania siłą relatywną oraz jej skuteczności, zatytułowany \"Siła Relatywna – Prawda czy Złudzenie\" ."
+        ],
+        "interest_score": 25,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [
+          {
+            "name": "PKO BP",
+            "sections": [
+              "finanse",
+              "makro"
+            ],
+            "terms": [
+              "stop* procentow*",
+              "RPP",
+              "kredyt*",
+              "bank*",
+              "NBP"
+            ],
+            "reason": "Działalność bankowa; temat może dotyczyć kosztu finansowania, popytu na kredyt lub wyniku odsetkowego.",
+            "source": "https://www.pkobp.pl/o-banku",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "bank*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "179c98fe28a36ec176e55e02b484ae6f88097c981a920bfe7285150c945a4bf1"
+      }
+    },
+    {
+      "id": "b8642eee201a7487",
+      "title": "Impuls i korekta - 13 grudnia 2026",
+      "url": "https://strefainwestorow.pl/impuls-i-korekta/impuls-i-korekta-13-grudnia-2026",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-13T23:11:32+00:00",
+      "body": [
+        {
+          "type": "heading",
+          "text": "Pełna treść dostępna jest tylko dla płatnych abonentów StrefaInwestorow.pl."
+        },
+        {
+          "type": "heading",
+          "text": "Zarejestruj się Zaloguj się"
+        },
+        {
+          "type": "heading",
+          "text": "Trwa nabór do Strefy Inwestorów"
+        },
+        {
+          "type": "heading",
+          "text": "Rejestracja w serwisie Strefa Inwestorów odbywa się w ramach naborów. Ostatni przed wakacjami nabór do społeczności inwestorów trwać będzie tylko do niedzieli, 22 czerwca 2025 roku. Sprawdź szczegóły i dołącz już teraz."
+        },
+        {
+          "type": "heading",
+          "text": "Oto, co zyskujesz dołączając teraz do Strefy Inwestorów:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Komentarze giełdowe - omówienie sesji giełdowej - indeksy i wybrane spółki"
+        },
+        {
+          "type": "paragraph",
+          "text": "Podsumowanie tygodnia - komentarz weekendowy - zobacz przykładowy wpis"
+        },
+        {
+          "type": "paragraph",
+          "text": "Edukacyjny portfel inwestycyjny Strefy Inwestorów – praktyczne przykłady inwestowania w akcje, głównie z GPW w oparciu o analizę wykresów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Edukacyjny portfel \"Petard\" – praktyczne przykłady inwestowania w akcje spółek z GPW w oparciu o analizę fundamentalną."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Ewy Walkowiak \"W poszukiwaniu sygnałów\" - techniki DiNapoli'ego na GPW."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Tomasza Krynickiego \"Impuls i korekta\" - w poszukiwaniu okazji inwestycyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Rafała Irzyńskiego \"Fundamenty i Spekulacja\" - w poszukiwaniu okazji inwestycyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Podcast \"21% Rocznie EXTRA | Jak inwestować\" - cotygodniowe omówienie sytuacji wybranych spółek z polskiej giełdy w przystępnej formie audio."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pakiet Środy z Siłą Relatywną (SzSR) , a w nim:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wykład wideo \"Jak inwestować siłą relatywną?\""
+        },
+        {
+          "type": "paragraph",
+          "text": "21 stronicowy Raport PDF na temat strategii inwestowania siłą relatywną oraz jej skuteczności, zatytułowany \"Siła Relatywna – Prawda czy Złudzenie\" ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Co tydzień w środę komentarz w blogu opisujący sytuację rynkową okiem Siły Relatywnej, pozwalający prowadzić portfel z użyciem tej strategii inwestowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Artykuły edukacyjne - praktyczna wiedza w przystępnej formie, gotowa do zastosowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dostęp do bieżących dyskusji w gronie innych inwestorów giełdowych."
+        },
+        {
+          "type": "heading",
+          "text": "Bonusy:"
+        },
+        {
+          "type": "paragraph",
+          "text": "BONUS SPECJALNY ①: Miesięczny abonament w Sindicator.net - całkowicie bezpłatny dostęp do skanera rynku giełdowego na 1 miesiąc."
+        }
+      ],
+      "author": "Tomasz Krynicki",
+      "published_display": "13.12.2026 15:06",
+      "content_sha256": "179c98fe28a36ec176e55e02b484ae6f88097c981a920bfe7285150c945a4bf1",
+      "date": "2026-12-13",
+      "saved_at": "2026-12-13T23:11:32+00:00",
+      "content_checked_at": "2026-12-13T23:11:32+00:00",
+      "published_time": "15:06",
+      "published_at": "2026-12-13T15:06+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Edukacyjny portfel inwestycyjny Strefy Inwestorów – praktyczne przykłady inwestowania w akcje, głównie z GPW w oparciu o analizę wykresów.",
+          "Wpisy w blogu inwestorskim Tomasza Krynickiego \"Impuls i korekta\" - w poszukiwaniu okazji inwestycyjnych.",
+          "21 stronicowy Raport PDF na temat strategii inwestowania siłą relatywną oraz jej skuteczności, zatytułowany \"Siła Relatywna – Prawda czy Złudzenie\" ."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "179c98fe28a36ec176e55e02b484ae6f88097c981a920bfe7285150c945a4bf1"
+      }
+    },
+    {
+      "id": "fe2d6d98e68454d8",
+      "title": "Trump podpisał prowizorium budżetowe, USA uniknęły shutdownu",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261212/trump-podpisal-prowizorium-budzetowe-usa-uniknely-shutdownu",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-13T23:11:32+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Prezydent USA Donald Trump poinformował w sobotę, że podpisał ustawę przedłużającą tymczasowy budżet do 19 marca. Dzięki temu rząd federalny uniknie przerwy w funkcjonowaniu, a Trump nie zrealizuje groźby wycofania wojsk z Europy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trump poinformował o podpisaniu ustawy podczas rozmowy z dziennikarzami przed odlotem do New Jersey na mecz drużyn footballowych akademii US Army i Marynarki Wojennej. \"To zostało załatwione\" - oznajmił."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dotychczasowy prowizoryczny budżet wygasł w nocy z piątku na sobotę. Kongres przegłosował ustawę na trzy godziny przed tym terminem. Nie jest jasne, kiedy doszło do podpisu, jednak niezależnie od tego Stanom Zjednoczonym udało się uniknąć w praktyce przerwy w finansowaniu administracji federalnej i tzw. shutdownu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Senat przyjął ustawę stosunkiem głosów 82-14. W środę tę samą ustawę przegłosowała Izba Reprezentantów przy poparciu ponad dwóch trzecich kongresmenów z obu partii."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ustawa zawiera przedłużenie obecnego prowizorycznego budżetu do 19 marca, a także całoroczny budżet agencji związanych ze sprawami weteranów, budowy obiektów wojskowych oraz władzy ustawodawczej."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jeszcze w poniedziałek Trump groził, że w przypadku shutdownu wycofa wojska USA m.in. z Europy i Azji oraz wstrzyma pomoc dla Ukrainy. Stosowny rozkaz w tej sprawie miał przygotować szef Pentagonu Pete Hegseth."
+        },
+        {
+          "type": "paragraph",
+          "text": "Z Waszyngtonu Oskar Górzyński (PAP)"
+        },
+        {
+          "type": "paragraph",
+          "text": "osk/ zm/ pel/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "12.12.2026 20:21",
+      "content_sha256": "4900df907bd533e6daf0424c57d2ddb516102d4b3ad5007bee25bb4a85b8d972",
+      "date": "2026-12-12",
+      "saved_at": "2026-12-13T23:11:32+00:00",
+      "content_checked_at": "2026-12-13T23:11:32+00:00",
+      "published_time": "20:21",
+      "published_at": "2026-12-12T20:21+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Prezydent USA Donald Trump poinformował w sobotę, że podpisał ustawę przedłużającą tymczasowy budżet do 19 marca.",
+          "Dzięki temu rząd federalny uniknie przerwy w funkcjonowaniu, a Trump nie zrealizuje groźby wycofania wojsk z Europy.",
+          "Trump poinformował o podpisaniu ustawy podczas rozmowy z dziennikarzami przed odlotem do New Jersey na mecz drużyn footballowych akademii US Army i Marynarki Wojennej."
+        ],
+        "interest_score": 47,
+        "impact_score": 28,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Stopy procentowe lub regulacje",
+            "excerpt": "Prezydent USA Donald Trump poinformował w sobotę, że podpisał ustawę przedłużającą tymczasowy budżet do 19 marca."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "4900df907bd533e6daf0424c57d2ddb516102d4b3ad5007bee25bb4a85b8d972"
+      }
+    },
     {
       "id": "a88211f617a81180",
       "title": "Polska branża motoryzacyjna chce wyrównania warunków handlowych z Chinami",
@@ -913,7 +1937,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-12-12T18:15:01+00:00",
+      "discovered_at": "2026-12-13T23:11:32+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -1224,7 +2248,7 @@
       "published_display": "11.12.2026 21:05",
       "content_sha256": "b8233ebfaa13a5bbb5924c0843b26bd134208c007390818149f274532de2e483",
       "saved_at": "2026-12-12T02:55:09+00:00",
-      "content_checked_at": "2026-12-12T18:15:01+00:00",
+      "content_checked_at": "2026-12-13T23:11:32+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -3450,7 +4474,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-12-12T18:15:01+00:00",
+      "discovered_at": "2026-12-13T23:11:32+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -3673,7 +4697,7 @@
       "published_display": "11.12.2026 17:03",
       "content_sha256": "e8862d4d11ddbdab66c5ac49938af550c8be10dcc80ea075f281b2dd9b9947cb",
       "saved_at": "2026-12-12T02:55:09+00:00",
-      "content_checked_at": "2026-12-12T18:15:01+00:00",
+      "content_checked_at": "2026-12-13T23:11:32+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -775707,7 +776731,7 @@
           "Temat: walut"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -775725,7 +776749,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -775744,7 +776768,7 @@
           "Temat: surowc"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -775762,7 +776786,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -775780,7 +776804,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -775798,7 +776822,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -775816,7 +776840,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -775834,7 +776858,7 @@
           "Temat: energety"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -775852,7 +776876,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -775870,7 +776894,7 @@
           "Temat: przemysł"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -775888,7 +776912,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -775906,7 +776930,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -775924,7 +776948,7 @@
           "Temat: infrastruktur"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -775942,7 +776966,7 @@
           "Temat: OZE"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -775960,7 +776984,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -775980,7 +777004,7 @@
           "Firma: OT Logistics"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776000,7 +777024,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776018,7 +777042,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776036,7 +777060,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776054,7 +777078,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776072,7 +777096,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776090,7 +777114,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776110,7 +777134,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776128,7 +777152,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776146,7 +777170,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776164,7 +777188,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776182,7 +777206,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776202,7 +777226,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776220,7 +777244,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776238,7 +777262,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776256,7 +777280,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776276,7 +777300,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776442,7 +777466,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 173,
+      "attempts": 174,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776460,7 +777484,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 173,
+      "attempts": 174,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776478,7 +777502,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 173,
+      "attempts": 174,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776496,7 +777520,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 173,
+      "attempts": 174,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776517,7 +777541,7 @@
           "Temat: paliw"
         ]
       },
-      "attempts": 173,
+      "attempts": 174,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776535,7 +777559,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 173,
+      "attempts": 174,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776553,7 +777577,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 173,
+      "attempts": 174,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776574,7 +777598,7 @@
           "Temat: bank"
         ]
       },
-      "attempts": 173,
+      "attempts": 174,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776592,7 +777616,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 173,
+      "attempts": 174,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -776610,7 +777634,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -776628,7 +777652,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -776646,7 +777670,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -776664,7 +777688,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -776682,7 +777706,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -776700,7 +777724,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -776720,7 +777744,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -776738,7 +777762,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -776758,7 +777782,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -776776,7 +777800,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -776794,7 +777818,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -776812,7 +777836,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -776832,7 +777856,7 @@
           "Firma: Trans Polonia"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -776850,7 +777874,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -776868,7 +777892,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -776886,7 +777910,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -776906,7 +777930,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -776924,7 +777948,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -776942,7 +777966,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -776960,7 +777984,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -776978,7 +778002,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -776998,7 +778022,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -777016,7 +778040,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -777034,7 +778058,7 @@
           "Temat: gra"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -777052,7 +778076,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -777070,7 +778094,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -777088,7 +778112,7 @@
           "Temat: obligacj"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -777106,7 +778130,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -777124,7 +778148,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -777142,11 +778166,39 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 174,
+      "attempts": 175,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     }
   ],
   "warnings": [
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-27/wyniki-finansowe-grupy-kghm-iv-kwartal-2025-rok",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-26/wyniki-finansowe-pcc-exol-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-26/wyniki-finansowe-benefit-systems-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-18/synektik-podzial-syn2bio",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-06/unimot-wplyw-konfliktu-na-bliskim-wschodzie-rynek-paliw-w-polsce",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-02-23/wideokonferencja-ambra-wyniki-finansowe-1h20252026",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-02-13/wyniki-finansowe-lug-2025",
+      "error": "ValueError"
+    },
     {
       "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-12-16/nowa-strategia-bnp-paribas-bank-polska-na-lata-2026-2030-czat",
       "error": "ValueError"
@@ -777401,38 +778453,6 @@
     },
     {
       "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-15/wyniki-finansowe-kghm-1q2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-15/wyniki-finansowe-lug-za-i-kwartal-2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-07/wyniki-finansowe-grupy-ambra-za-iii-kwartal-20252026-r-czat",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-23/wyniki-finansowe-gaming-factory-2025-rok-plany-rozwoju",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-23/wyniki-finansowe-unimot-2025-rok",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-16/mex-polska-wyniki-finansowe-2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-08/grupa-pracuj-wyniki-finansowe-2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-27/wyniki-finansowe-grupy-neuca-2025-rok",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-31/wyniki-finansowe-pcc-rokita-za-2025",
       "error": "ValueError"
     }
   ],
