@@ -1,8 +1,596 @@
 {
   "schema_version": 4,
-  "last_checked": "2026-12-17T20:50:31+00:00",
+  "last_checked": "2026-12-18T00:37:11+00:00",
   "mode": "full_text",
   "articles": [
+    {
+      "id": "6a71b156e0b13709",
+      "title": "Cyberatak na Orlen: zamknięte stacje na Litwie i Słowacji, problemy z płatnościami w Polsce",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261217/cyberatak-na-orlen-zamkniete-stacje-na-litwie-i-slowacji-problemy-z",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "energia",
+        "przemysl"
+      ],
+      "companies": [
+        "Orlen",
+        "Tauron"
+      ],
+      "match_reasons": {
+        "energia": [
+          "Firma: Orlen",
+          "Temat: paliw"
+        ],
+        "przemysl": [
+          "Temat: infrastruktur"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-18T00:37:11+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "W wyniku czwartkowego cyberataku na infrastrukturę Orlenu dochodziło do problemów z płatnościami za paliwo na polskich stacjach koncernu. Litewskie i słowackie stacje koncernu zostały zamknięte, a na lotnisku im. Chopina dochodziło do opóźnień w tankowaniu samolotów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Koncern podał, że w czwartek doszło do ataku cybernetycznego na infrastrukturę Grupy Orlen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Z informacji przekazanych PAP wynika, że wg Orlenu źródło ataku jest „na wschodzie”. Jak tłumaczyło w ciągu dnia biuro prasowe Orlenu, „klienci Orlenu mogą doświadczać przejściowych trudności przy płaceniu kartą”. Jednak użytkownicy serwisu X zwracają uwagę, że problemy z płatnościami występują cały czas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Spółka podkreśliła, że należące do grupy rafinerie i zakłady energetyczne działają dzięki podjętym działaniom zabezpieczającym. Jednak dostęp do kont klientów gazowej części koncernu, czyli MyOrlen (wcześniej było to PGNiG) był w czwartek wieczorem niemożliwy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wieczorem Orlen poinformował na platformie X, że wznawia wydawanie paliw w swoich bazach paliwowych, „czasowo zakłócone przez dzisiejszy cyberatak”."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Pełna funkcjonalność systemów elektronicznych będzie przywracana stopniowo” - podała spółka."
+        },
+        {
+          "type": "paragraph",
+          "text": "Agencja TASR poinformowała, powołując się na rzeczniczkę spółki Klaudię Hrdliczkovą, że słowacka spółka zależna polskiego koncernu Orlen zamknęła po cyberataku wszystkie swoje stacje paliw w kraju. Decyzja obowiązuje do odwołania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Także prace stacji Orlenu na Litwie zostały wstrzymane z powodu ataku cybernetycznego, o czym informował tamtejszy portal informacyjny 15 min."
+        },
+        {
+          "type": "paragraph",
+          "text": "Z kolei spółka Orlen Unipetrol, do której należą jedyne dwie rafinerie w Czechach, poinformowała na platformie X, że w związku z atakiem cybernetycznym ma problemy z realizacją zamówień hurtowych. Jednocześnie zapewniła, że obecnie na stacjach benzynowych Orlenu w Czechach nie brakuje paliwa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Także na warszawskim lotnisku im. Chopina doszło do opóźnień w tankowaniu samolotów. Jak powiedział kierownik Działu Komunikacji Polskich Portów Lotniczych Piotr Rudzki, na lotnisku działają 3 firmy dostarczające paliwo, więc samoloty są tankowane, „nawet jeśli jedna z nich doświadczyła ataku hakerskiego”."
+        },
+        {
+          "type": "paragraph",
+          "text": "O ataku na Orlen mówił w Polsat News minister energii Miłosz Motyka. Zapewnił, że spółki energetyczne zwiększyły ostatnio nakłady i liczbę specjalistów zajmujących się cyberbezpieczeństwem."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Dlatego wzmocniliśmy nakłady i liczbę specjalistów zajmujących się cyberbezpieczeństwem, cały system powiadomienia, ochrony i zabezpieczenia spółek. Natomiast nowe technologie, nowe zagrożenia, także atrybucja tych ataków - Orlen wskazuje najprawdopodobniej Federację Rosyjską - świadczą też o tym, że jest to wróg, który stale będzie zmieniał metodę działania i jest oczywiście bardzo żywo zainteresowany tym, żeby jak najwięcej szkód narobić\" - mówił szef Ministerstwa Energii (ME)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wcześniej, w ciągu dnia, doszło do spotkania premiera Donalda Tuska z ministrem aktywów państwowych Wojciechem Balczunem i koordynatorem służb specjalnych Tomaszem Siemoniakiem w związku z cyberatakiem na Orlen, o czym informował na platformie X rzecznik rządu Adam Szłapka."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Zostały wdrożone procedury alarmowe. Na miejscu są wszystkie polskie służby, jest Agencja Bezpieczeństwa Wewnętrznego, jest NASK, jest Centralne Biuro Zwalczania Cyberprzestępczości, są służby, które też działają, żeby zidentyfikować sprawców i wektor ataku. Na tę chwilę wiemy, że systemy zostały niektóre prewencyjnie wyłączone, szczególnie te dotyczące płatności za paliwo, ale dla działania rafinerii i całości procesu wytwórczego w Orlenie nie ma dzisiaj niebezpieczeństwa\" - powiedział w czwartek w Sejmie wicepremier, minister cyfryzacji Krzysztof Gawkowski."
+        },
+        {
+          "type": "paragraph",
+          "text": "Również w czwartek Tauron poinformował o możliwym wycieku danych osobowych części klientów z systemów wykorzystywanych przez spółki Tauron Sprzedaż i Tauron Sprzedaż GZE. Firma zaleciła klientom zastrzeżenie numeru PESEL, co można zrobić za pośrednictwem aplikacji mObywatel, a także osobiście np. w banku i urzędzie gminy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jak powiedział wieczorem w TVN24 Adam Szłapka, nie ma informacji, że czwartkowe cyberataki na systemy Orlenu i Taurona są ze sobą powiązane."
+        },
+        {
+          "type": "paragraph",
+          "text": "Orlen i jego spółki zależne to multienergetyczny koncern, który posiada rafinerie w Polsce, Czechach i na Litwie oraz sieć stacji paliw, w tym także w Niemczech, na Słowacji, Węgrzech i w Austrii. Rozwija również segment wydobywczy ropy naftowej i gazu ziemnego, segment petrochemiczny, a także energetyczny, w tym z odnawialnych źródeł energii. Planuje też rozwój energetyki jądrowej opartej na małych, modułowych reaktorach SMR. (PAP)"
+        },
+        {
+          "type": "paragraph",
+          "text": "ms/ drag/ mow/ doa/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "17.12.2026 23:43",
+      "content_sha256": "0d2d57ce53018b42de130e83f0dd7ac9c1b223d59f3bfed6a4f516780c845867",
+      "date": "2026-12-17",
+      "saved_at": "2026-12-18T00:37:11+00:00",
+      "content_checked_at": "2026-12-18T00:37:11+00:00",
+      "published_time": "23:43",
+      "published_at": "2026-12-17T23:43+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "W wyniku czwartkowego cyberataku na infrastrukturę Orlenu dochodziło do problemów z płatnościami za paliwo na polskich stacjach koncernu.",
+          "Także prace stacji Orlenu na Litwie zostały wstrzymane z powodu ataku cybernetycznego, o czym informował tamtejszy portal informacyjny 15 min.",
+          "Orlen i jego spółki zależne to multienergetyczny koncern, który posiada rafinerie w Polsce, Czechach i na Litwie oraz sieć stacji paliw, w tym także w Niemczech, na Słowacji, Węgrzech i w Austrii."
+        ],
+        "interest_score": 61,
+        "impact_score": 64,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "W wyniku czwartkowego cyberataku na infrastrukturę Orlenu dochodziło do problemów z płatnościami za paliwo na polskich stacjach koncernu."
+          },
+          {
+            "factor": "Ryzyko operacyjne lub finansowe",
+            "excerpt": "Chopina dochodziło do opóźnień w tankowaniu samolotów."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "Orlen",
+            "sections": [
+              "energia"
+            ],
+            "terms": [
+              "ropa",
+              "ropy",
+              "paliw*",
+              "gaz",
+              "gazu",
+              "energi*",
+              "offshore",
+              "wiatrow*"
+            ],
+            "reason": "Paliwa, gaz i energetyka, w tym morska energetyka wiatrowa.",
+            "source": "https://raportroczny.orlen.pl/sprawozdanie-z-dzialalnosci/nasza-dzialalnosc-w-2025-r/energy/",
+            "relation": "Wymieniona w tekście",
+            "matched_topics": [
+              "paliw*"
+            ],
+            "checked_at": "2026-10-07"
+          },
+          {
+            "name": "Budimex",
+            "sections": [
+              "przemysl"
+            ],
+            "terms": [
+              "budownictw*",
+              "infrastruktur*",
+              "kolej*",
+              "drog*",
+              "kontrakt*"
+            ],
+            "reason": "Budownictwo infrastrukturalne i kolejowe; możliwy związek z popytem na inwestycje i kontrakty.",
+            "source": "https://budimex.pl/o-nas/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "infrastruktur*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "0d2d57ce53018b42de130e83f0dd7ac9c1b223d59f3bfed6a4f516780c845867"
+      }
+    },
+    {
+      "id": "ae75abf109518258",
+      "title": "Captor Therapeutics zawarł umowę o współpracy badawczej z Isomorphic Labs; otrzyma 12 mln USD opłaty wstępnej",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261217/captor-therapeutics-zawarl-umowe-o-wspolpracy-badawczej-z-isomorphic-labs",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-18T00:37:11+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Captor Therapeutics zawarł umowę o współpracy badawczej z Isomorphic Labs. Na mocy umowy spółka otrzyma opłatę wstępną w wysokości 12 mln USD - podała spółka w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jak podano, na mocy umowy Captor otrzyma opłatę wstępną w wysokości 12 mln USD (płatną w dwóch transzach) oraz opłaty z tytułu osiąganych kamieni milowych (o ile będą osiągnięte)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Isomorphic Labs dodatkowo pokryje koszty prac badawczo-rozwojowych."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Współpraca nie wpływa na programy leków znajdujące się w pipelinie spółki\" - dodano."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "doa/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "17.12.2026 23:29",
+      "content_sha256": "d3870a3933b62472f947d10bef575626f145ce486bb18fed9b71b8a8fdc9ee0b",
+      "date": "2026-12-17",
+      "saved_at": "2026-12-18T00:37:11+00:00",
+      "content_checked_at": "2026-12-18T00:37:11+00:00",
+      "published_time": "23:29",
+      "published_at": "2026-12-17T23:29+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Captor Therapeutics zawarł umowę o współpracy badawczej z Isomorphic Labs.",
+          "Na mocy umowy spółka otrzyma opłatę wstępną w wysokości 12 mln USD - podała spółka w komunikacie.",
+          "Jak podano, na mocy umowy Captor otrzyma opłatę wstępną w wysokości 12 mln USD (płatną w dwóch transzach) oraz opłaty z tytułu osiąganych kamieni milowych (o ile będą osiągnięte)."
+        ],
+        "interest_score": 47,
+        "impact_score": 26,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "Captor Therapeutics zawarł umowę o współpracy badawczej z Isomorphic Labs."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "d3870a3933b62472f947d10bef575626f145ce486bb18fed9b71b8a8fdc9ee0b"
+      }
+    },
+    {
+      "id": "7770f9092ca110e3",
+      "title": "Kwartalne wyniki Micron powyżej oczekiwań, ale akcje tracą ponad 5%",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261217/kwartalne-wyniki-micron-powyzej-oczekiwan-ale-akcje-traca-ponad-5",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-18T00:37:11+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Micron Technology opublikował wyniki finansowe za pierwszy kwartał roku obrotowego, które przewyższyły szacunki analityków. Po publikacji wyników akcje spółki w handlu pozasesyjnym tracą jednak ponad 5 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Przychody firmy w pierwszym kwartale roku obrotowego wyniosły 63,61 mld USD w porównaniu z oczekiwanymi 62,12 mld USD. Przychody wzrosły ponad czterokrotnie, w porównaniu rdr."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zysk na akcję wyniósł 39,93 USD po uwzględnieniu korekt, w porównaniu z szacowanymi 38,34 USD."
+        },
+        {
+          "type": "paragraph",
+          "text": "W drugim kwartale firma spodziewa się przychodów w wysokości około 68 mld USD oraz zysku na akcję wynoszącego 43,15 USD. Analitycy spodziewali się przychodów na poziomie 67,64 mld USD oraz zysku na akcję w wysokości 42,33 USD."
+        },
+        {
+          "type": "paragraph",
+          "text": "Firma jest jednym z największych beneficjentów boomu na sztuczną inteligencję, który spowodował historyczny wzrost zapotrzebowania na pamięć. Cena akcji Micron Technology wzrosła w tym roku o około 200 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Amerykański producent pamięci zawarł nową umowę z firmą Apple i zamierza zainwestować ponad 250 mld USD w rozbudowę produkcji chipów oraz badań w stanach Idaho, Nowy Jork i Wirginia."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "doa/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "17.12.2026 22:36",
+      "content_sha256": "a7a3dd40d5f5a79b2c8cfffc481797370a5e2506fdf57dd11bdec57b76e58d5f",
+      "date": "2026-12-17",
+      "saved_at": "2026-12-18T00:37:11+00:00",
+      "content_checked_at": "2026-12-18T00:37:11+00:00",
+      "published_time": "22:36",
+      "published_at": "2026-12-17T22:36+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Micron Technology opublikował wyniki finansowe za pierwszy kwartał roku obrotowego, które przewyższyły szacunki analityków.",
+          "Po publikacji wyników akcje spółki w handlu pozasesyjnym tracą jednak ponad 5 proc.",
+          "Przychody firmy w pierwszym kwartale roku obrotowego wyniosły 63,61 mld USD w porównaniu z oczekiwanymi 62,12 mld USD."
+        ],
+        "interest_score": 61,
+        "impact_score": 44,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "Micron Technology opublikował wyniki finansowe za pierwszy kwartał roku obrotowego, które przewyższyły szacunki analityków."
+          },
+          {
+            "factor": "Prognozy lub oczekiwania",
+            "excerpt": "Micron Technology opublikował wyniki finansowe za pierwszy kwartał roku obrotowego, które przewyższyły szacunki analityków."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "a7a3dd40d5f5a79b2c8cfffc481797370a5e2506fdf57dd11bdec57b76e58d5f"
+      }
+    },
+    {
+      "id": "a6c254adeef648f4",
+      "title": "Orlen wznowił wydawanie paliw w swoich bazach po cyberataku",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261217/orlen-wznowil-wydawanie-paliw-w-swoich-bazach-po-cyberataku",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "energia"
+      ],
+      "companies": [
+        "Orlen"
+      ],
+      "match_reasons": {
+        "energia": [
+          "Firma: Orlen",
+          "Temat: paliw"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-18T00:37:11+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Orlen wznowił wydawanie paliw w swoich bazach, które było czasowo zakłócone przez cyberatak. Pełna funkcjonalność systemów elektronicznych będzie przywracana stopniowo - poinformował Orlen na platformie X."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Wznawiany wydawanie paliw w naszych bazach, czasowo zakłócone przez dzisiejszy cyberatak na infrastrukturę ORLEN. Pełna funkcjonalność systemów elektronicznych będzie przywracana stopniowo\" - podał Orlen na portalu X."
+        },
+        {
+          "type": "paragraph",
+          "text": "Grupa Orlen poinformowała w czwartek o cyberataku na swoją infrastrukturę, który skutkował przejściowymi problemami z płatnościami na niektórych stajach. Wicepremier Gawkowski przekazał, że systemy spółki zostały zabezpieczone i częściowo prewencyjnie wyłączone. Incydent objął stacje na Litwie i w Czechach. Słowacka spółka zależna polskiego koncernu Orlen zamknęła po cyberataku wszystkie swoje stacje paliw w kraju."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "doa/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "17.12.2026 22:22",
+      "content_sha256": "04809c5f37629ab6f94105486e41c0418ec6514b7fbfd231a6f74b24e5a2c507",
+      "date": "2026-12-17",
+      "saved_at": "2026-12-18T00:37:11+00:00",
+      "content_checked_at": "2026-12-18T00:37:11+00:00",
+      "published_time": "22:22",
+      "published_at": "2026-12-17T22:22+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Orlen wznowił wydawanie paliw w swoich bazach, które było czasowo zakłócone przez cyberatak.",
+          "\"Wznawiany wydawanie paliw w naszych bazach, czasowo zakłócone przez dzisiejszy cyberatak na infrastrukturę ORLEN.",
+          "Słowacka spółka zależna polskiego koncernu Orlen zamknęła po cyberataku wszystkie swoje stacje paliw w kraju."
+        ],
+        "interest_score": 25,
+        "impact_score": 20,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [
+          {
+            "name": "Orlen",
+            "sections": [
+              "energia"
+            ],
+            "terms": [
+              "ropa",
+              "ropy",
+              "paliw*",
+              "gaz",
+              "gazu",
+              "energi*",
+              "offshore",
+              "wiatrow*"
+            ],
+            "reason": "Paliwa, gaz i energetyka, w tym morska energetyka wiatrowa.",
+            "source": "https://raportroczny.orlen.pl/sprawozdanie-z-dzialalnosci/nasza-dzialalnosc-w-2025-r/energy/",
+            "relation": "Wymieniona w tekście",
+            "matched_topics": [
+              "paliw*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "04809c5f37629ab6f94105486e41c0418ec6514b7fbfd231a6f74b24e5a2c507"
+      }
+    },
+    {
+      "id": "4abf980c3337a3e2",
+      "title": "Dzień na rynkach: mocne wzrosty na Wall Street napędzane przez sektor technologiczny",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261217/dzien-na-rynkach-mocne-wzrosty-na-wall-street-napedzane-przez-sektor",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro",
+        "technologie"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: Nasdaq"
+        ],
+        "technologie": [
+          "Temat: technologi"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-18T00:37:11+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Czwartkowa sesja na Wall Street zakończyła się mocnymi wzrostami głównych indeksów, w tym ponad 4 proc. wzrostem Nasdaq. Ożywienie na rynku napędza sektor technologiczny."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dow Jones Industrial na zamknięciu wzrósł o 2,21 proc. i wyniósł 48.973,79 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "S&P 500 na koniec dnia zyskał 3,19 proc. i wyniósł 7.196,60 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nasdaq Composite zwyżkował o 4,14 proc. do 24.420,175 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Czwartek był drugim z rzędu dniem wzrostów. Nadal zyskiwały akcje spółek z branży półprzewodników - kurs akcji Nvidii wzrósł o prawie 12 proc., a AMD o ponad 11 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inwestorzy obawiają się podwyżek stóp procentowych, spadku wartości akcji spółek z sektora sztucznej inteligencji – na czele z firmą Nvidia – oraz rosnącej liczby cyberataków. Koniec roku może jednak przynieść jeszcze zwyżki."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Biorąc pod uwagę korzystną sytuację w zakresie wyników finansowych oraz słabość rynku w ciągu ostatnich kilku miesięcy, nie zdziwiłbym się, gdyby pod koniec roku nastąpił wzrost cen” – powiedział Bill Fitzpatrick, dyrektor zarządzający w Logan Capital Management."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ostrzegł jednak przed napięciami na rynku po upływie tego okresu, dodając, że nadal znajdujemy się w okresie podwyższonej zmienności."
+        },
+        {
+          "type": "paragraph",
+          "text": "W czwartek uwaga skupiła się na akcjach Nvidii, ponieważ sekretarz ds. handlu Howard Lutnick zeznawał przed senacką komisją bankową w sprawie tego, czy jego departament podjął wystarczające działania, aby zapobiec dostarczeniu zaawansowanych chipów Nvidii do Chin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Minister handlu USA Howard Lutnick powiedział w czwartek w Senacie, że spodziewa się zarzutów karnych dla Alice Huang, podejrzanej o szpiegostwo byłej kochanki szefa Nvidii Jensena Huanga. Lutnick zaprzeczał zarzutom, że przyzwalał na przemyt chipów do Chin i sugerował, że winni są inni ministrowie. Lutnick stanowczo odrzucał wszelkie twierdzenia, że kierowany przez niego resort przymykał oko na przemyt zaawansowanych chipów AI, by pozwolić Nvidii na czerpanie większych zysków."
+        },
+        {
+          "type": "paragraph",
+          "text": "Doniesienia wskazujące na to, że prezydent Donald Trump poinformował swojego chińskiego odpowiednika Xi Jinpinga, że Stany Zjednoczone są gotowe eksportować więcej układów scalonych do Chin, a warta 8,5 mld USD umowa Micron-Apple na zakup układów pamięci w dużej mierze ożywiła zainteresowanie branżą sztucznej inteligencji."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"W perspektywie krótkoterminowej, jeśli chodzi o sektor technologiczny, jesteśmy właściwie pełni optymizmu” – powiedział Keith Lerner, dyrektor ds. inwestycji w Truist Securities."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lerner zaznaczył również, że dobre wyniki Oracle, ogłoszone w poniedziałek, pomogły przyciągnąć inwestorów, a nastroje na rynku zostaną poddane próbie po ogłoszeniu wyników finansowych firmy Micron Technology, które mają zostać opublikowane po zamknięciu sesji w czwartek."
+        },
+        {
+          "type": "paragraph",
+          "text": "W jego ocenie, sektor technologiczny nadal ma potencjał wzrostowy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Akcje Micron Technology wzrosły o ponad 7 proc. przed publikacją kwartalnego raportu finansowego spółki. Ponadto, Wells Fargo obniżył rekomendację dla akcji spółki z \"przeważaj\" do \"neutralnie\". Joe Quatrochi z Wells Fargo napisał, że popyt i podaż na produkty z tego sektora będą podlegać cyklicznym wahaniom."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wzrosły akcje producentów układów scalonych: Broadcom zyskał prawie 8 proc., Intel ponad 9 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "W czwartek wzrosły również akcje innych firm technologicznych, takich jak Microsoft, Alphabet i Meta Platforms. Wszystkie odnotowały wzrost o kilka proc., podobnie jak akcje Tesli."
+        },
+        {
+          "type": "paragraph",
+          "text": "Akcje spółki Anthropic, zajmującej się sztuczną inteligencją, wzrosły o ponad 4 proc., odnotowując kolejny dzień wzrostów z rzędu. Na początku tego tygodnia kilka dużych banków rozpoczęło pokrywanie spółki, przyznając optymistyczne oceny."
+        },
+        {
+          "type": "paragraph",
+          "text": "Agencja Bloomberga podała, powołując się na źródła, że firma Anthropic zamierza pozyskać około 17 mld USD w formie długu z przeznaczeniem na zakup układów scalonych od Nvidii. Jest to pierwsza transakcja w ramach partnerstwa o wartości 500 mld USD, o którym poinformowano na początku tego roku."
+        },
+        {
+          "type": "paragraph",
+          "text": "Departament Handlu USA podał w komunikacie, że liczba rozpoczętych inwestycji w zakresie budowy domów mieszkalnych w USA w listopadzie wyniosła 1,191 mln w ujęciu zanualizowanym (SAAR). Miesiąc wcześniej wskaźnik ten wyniósł 1,282 mln, po korekcie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Liczba wydanych nowych pozwoleń na budowę domów w USA w listopadzie (wskaźnik aktywności w przyszłości w tym sektorze) wyniosła w ujęciu zanualizowanym (SAAR) 1,191 mln wobec oczekiwanych 1,31 mln i wobec 1,297 mln w poprzednim miesiącu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Z kolei Departament Pracy USA podał, że liczba osób ubiegających się po raz pierwszy o zasiłek dla bezrobotnych w ubiegłym tygodniu w USA wyniosła 181 tys. Ekonomiści spodziewali się, że liczba nowych bezrobotnych wyniesie 195 tys. wobec 195 tys. poprzednio, po korekcie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fed z Philadelphii poinformował, że indeks aktywności wytwórczej Philadelphia Fed w grudniu spadł do 2,3 pkt. z 6,3 pkt. przed miesiącem."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na rynku ropy kontrakty na WTI na styczeń zwyżkują o 3,61 proc. do 81,17 USD za baryłkę, a lutowe futures na Brent rosną o 3,67 proc. do 89,34 USD/b."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "doa/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "17.12.2026 22:22",
+      "content_sha256": "a9d5492832663928d61e6e739a9355cb6e70d758bb1e28b97120d9cbc94fb5d6",
+      "date": "2026-12-17",
+      "saved_at": "2026-12-18T00:37:11+00:00",
+      "content_checked_at": "2026-12-18T00:37:11+00:00",
+      "published_time": "22:22",
+      "published_at": "2026-12-17T22:22+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Czwartkowa sesja na Wall Street zakończyła się mocnymi wzrostami głównych indeksów, w tym ponad 4 proc. wzrostem Nasdaq.",
+          "Ożywienie na rynku napędza sektor technologiczny.",
+          "Liczba wydanych nowych pozwoleń na budowę domów w USA w listopadzie (wskaźnik aktywności w przyszłości w tym sektorze) wyniosła w ujęciu zanualizowanym (SAAR) 1,191 mln wobec oczekiwanych 1,31 mln i wobec 1,297 mln w poprzednim miesiącu."
+        ],
+        "interest_score": 51,
+        "impact_score": 32,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "S&P 500 na koniec dnia zyskał 3,19 proc. i wyniósł 7.196,60 pkt."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "a9d5492832663928d61e6e739a9355cb6e70d758bb1e28b97120d9cbc94fb5d6"
+      }
+    },
     {
       "id": "085a403ab7eb24d6",
       "title": "Skrót wiadomości - czwartek, 17 grudnia, 21.00",
@@ -12,7 +600,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-12-17T20:50:31+00:00",
+      "discovered_at": "2026-12-18T00:37:11+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -543,7 +1131,7 @@
       "published_display": "17.12.2026 21:05",
       "content_sha256": "c6678965e1ca4781bf02b84bcb486814cf13ea1d97354bb091ad0551f756719a",
       "saved_at": "2026-12-17T20:50:31+00:00",
-      "content_checked_at": "2026-12-17T20:50:31+00:00",
+      "content_checked_at": "2026-12-18T00:37:11+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -5779,7 +6367,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-12-17T20:50:31+00:00",
+      "discovered_at": "2026-12-18T00:37:11+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -6286,7 +6874,7 @@
       "published_display": "17.12.2026 17:04",
       "content_sha256": "4cb20ea1c3c4f9ff67ce0b54682e288f420eb61ee22a555b9453af2f2de616a1",
       "saved_at": "2026-12-17T16:37:20+00:00",
-      "content_checked_at": "2026-12-17T20:50:31+00:00",
+      "content_checked_at": "2026-12-18T00:37:11+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -838035,7 +838623,7 @@
           "Temat: walut"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838053,7 +838641,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838072,7 +838660,7 @@
           "Temat: surowc"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838090,7 +838678,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838108,7 +838696,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838126,7 +838714,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838144,7 +838732,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838162,7 +838750,7 @@
           "Temat: energety"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838180,7 +838768,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838198,7 +838786,7 @@
           "Temat: przemysł"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838216,7 +838804,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838234,7 +838822,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838252,7 +838840,7 @@
           "Temat: infrastruktur"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838270,7 +838858,7 @@
           "Temat: OZE"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838288,7 +838876,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838308,7 +838896,7 @@
           "Firma: OT Logistics"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838328,7 +838916,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838346,7 +838934,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838364,7 +838952,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838382,7 +838970,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838400,7 +838988,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838418,7 +839006,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838438,7 +839026,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838456,7 +839044,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838474,7 +839062,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838492,7 +839080,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838510,7 +839098,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838530,7 +839118,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838548,7 +839136,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838566,7 +839154,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838584,7 +839172,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838604,7 +839192,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838622,7 +839210,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838640,7 +839228,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838658,7 +839246,7 @@
           "Temat: gaming"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838678,7 +839266,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838696,7 +839284,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838714,7 +839302,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838732,7 +839320,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838750,7 +839338,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838770,7 +839358,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838788,7 +839376,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838806,7 +839394,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838824,7 +839412,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838845,7 +839433,7 @@
           "Temat: paliw"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838863,7 +839451,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838881,7 +839469,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838902,7 +839490,7 @@
           "Temat: bank"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838920,7 +839508,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838938,7 +839526,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -838956,7 +839544,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -838974,7 +839562,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -838992,7 +839580,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839010,7 +839598,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839028,7 +839616,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839048,7 +839636,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839066,7 +839654,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839086,7 +839674,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839234,7 +839822,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839252,7 +839840,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839270,7 +839858,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839288,7 +839876,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839306,7 +839894,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839326,7 +839914,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839344,7 +839932,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839362,7 +839950,7 @@
           "Temat: gra"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839380,7 +839968,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 178,
+      "attempts": 179,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839398,7 +839986,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -839416,7 +840004,7 @@
           "Temat: obligacj"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -839434,7 +840022,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -839452,7 +840040,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -839470,7 +840058,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -839488,13 +840076,161 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 8,
+      "attempts": 9,
       "discovered_at": "2026-12-15T08:02:42+00:00"
     }
   ],
   "warnings": [
     {
       "url": "https://strefainwestorow.pl/wiadomosci/20261214/zamkniecia-na-gieldach-w-europie-tabela",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-09-10/wyniki-unimot-za-1-polrocze-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/20250902/wyniki-finansowe-gpw-za-ii-kwartal-2025-roku",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/20250826/wyniki-finansowe-pcc-exol-za-i-polrocze-2025-roku",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/20250829/wyniki-finansowe-pcc-rokita-1h2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-08-29/wyniki-finansowe-grupy-neuca",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/20250821/wyniki-finansowe-kghm-1h2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/artykuly/kontrakty_terminowe/kontrakty_terminowe_maszynka_do_robienia_pieniedzy",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/artykuly/podstawy_inwestowania/gielda_to_nie_gra_o_sumie_zerowej",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/rekomendacje/lista-rekomendacji",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/strefa-global-market/waluty",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/strefa-global-market/kryptowaluty",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/paliwa-i-surowce",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/strefa-global-market/rynki-zagraniczne",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/strefa-global-market/gielda-usa",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/strefa-global-market/gpw-globalconnect",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/klimat",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/energetyka",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/elektromobilnosc",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/przemysl",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/finanse",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/srodowisko",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/infrastruktura",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/oze",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-25/wyniki-finansowe-rex-concepts-1h26",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-24/wyniki-finansowe-ot-logistics-1h26",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-17/wyniki-finansowe-unimot-1h26",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-16/wyniki-finansowe-ambra-2026",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-08/wyniki-finansowe-gpw-1h26",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-08/wyniki-finansowe-benefit-systems-1h26",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-08-28/wyniki-finansowe-grupy-neuca-za-i-polrocze-2026",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-08-28/wyniki-finansowe-pcc-exol-1h26",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-08-21/wyniki-finansowe-grupy-kghm-za-i-polrocze-2026",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-08-20/wyniki-finansowe-pcc-rokita-1h26",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-07-01/wyniki-finansowe-rex-concepts-1q26",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-06-12/synektik-wyniki-finansowe-2025-2026",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-29/wyniki-finansowe-pcc-rokita-i-kwartal-2026",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-27/wyniki-finansowe-unimot-za-i-kwartal-2026",
       "error": "ValueError"
     },
     {
@@ -839635,34 +840371,6 @@
     },
     {
       "url": "https://strefainwestorow.pl/czaty-inwestorskie/20251117/wyniki-finansowe-kghm-3q2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/20251114/wyniki-finansowe-lug-3q2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-06/wyniki-finansowe-grupy-ambra",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-10-20/strategia-i-plany-rozwoju-baked-games",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-10-03/trans-polonia-wyniki-za-i-polrocze-i-perspektywy-rozwoju",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-09-17/wideokonferencja-ambra-wyniki-finansowe",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-09-12/enea-wyniki-finansowe-1h2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-09-11/wyniki-finansowe-benefit-systems-za-2-kwartal-2025",
       "error": "ValueError"
     }
   ],
