@@ -1,8 +1,825 @@
 {
   "schema_version": 4,
-  "last_checked": "2026-12-18T00:37:11+00:00",
+  "last_checked": "2026-12-18T05:58:25+00:00",
   "mode": "full_text",
   "articles": [
+    {
+      "id": "9041a4b91b0412cf",
+      "title": "Polska powinna ograniczyć wzrost ekspozycji banków na obligacje skarbowe - MFW",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261218/polska-powinna-ograniczyc-wzrost-ekspozycji-bankow-na-obligacje-skarbowe-mfw",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro",
+        "finanse"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: obligacj",
+          "Temat: walut"
+        ],
+        "finanse": [
+          "Temat: bank",
+          "Temat: fundusz"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-18T05:58:25+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "W ocenie Międzynarodowego Funduszu Walutowego polski sektor bankowy pozostaje odporny na zagrożenia, jednak władze powinny rozważyć ograniczenie wzrostu ekspozycji banków na dług publiczny, w tym przez neutralne dla budżetu zniesienie podatku bankowego, czy dodatkowe wymogi kapitałowe dla ekspozycji na SPW."
+        },
+        {
+          "type": "paragraph",
+          "text": "MFW wystosowało oświadczenie końcowe po cyklicznej misji pod przewodnictwem Geoffa Gottlieba, która przebywała w Warszawie w dniach 8–18 grudnia 2026 r. w ramach konsultacji na podstawie art. IV Statutu MFW."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Sektor bankowy pozostaje odporny na zagrożenia, jednak organy nadzoru powinny rozważyć działania ograniczające wzrost ekspozycji banków na dług publiczny. Adekwatność kapitałowa, płynność i rentowność sektora bankowego utrzymują się na wysokim poziomie. Powodem do niepokoju jest jednak fakt, że ekspozycja polskich banków na skarbowe papiery wartościowe jest najwyższa w Unii Europejskiej i wynosi 26 proc. aktywów” – napisano w oświadczeniu MFW."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Obecnie bufory kapitałowe oraz wysoki udział obligacji utrzymywanych do zapadalności pomagają ograniczać ryzyko. Jednak w nadchodzących latach zaangażowanie banków w obligacje skarbowe oraz związane z nimi ryzyka fiskalne mogą nieproporcjonalnie wzrosnąć. Jednym z rozwiązań, które pomogłoby ograniczyć to ryzyko i wyeliminować istotne zakłócenie w funkcjonowaniu sektora bankowego, byłoby zniesienie w sposób neutralny dla budżetu podatku od aktywów bankowych, który zachęca do inwestowania w dług publiczny” – dodano."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ponadto organy nadzoru mogłyby w ocenie MFW rozważyć wprowadzenie dodatkowych wymogów kapitałowych, które zaczynałyby obowiązywać po przekroczeniu przez bank określonego progu ekspozycji na dług publiczny, a następnie rosłyby w sposób nieliniowy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Po dekadzie kosztownych sporów prawnych rząd powinien wg misji MFW konsekwentnie wzmacniać przepisy regulujące udzielanie kredytów, tak aby wspierały dostępność finansowania, a jednocześnie zapewniały ochronę konsumentów."
+        },
+        {
+          "type": "paragraph",
+          "text": "W tym zakresie Fundusz rekomenduje sankcje za naruszenie obowiązków informacyjnych przy udzielaniu kredytów konsumenckich, które powinny być proporcjonalne do wagi naruszenia, zamiast automatycznie pozbawiać kredytodawców prawa do wszystkich odsetek i opłat."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Kluczowe jest, aby przygotowywane obecnie przepisy umożliwiały stosowanie proporcjonalnych sankcji” – dodano."
+        },
+        {
+          "type": "paragraph",
+          "text": "MF odnotowuje, że niejasności dotyczące prawnie dopuszczalnych opłat za wcześniejszą spłatę kredytów skłoniły banki do uwzględniania dodatkowych kosztów w oprocentowaniu kredytów hipotecznych o stałej stopie procentowej."
+        },
+        {
+          "type": "paragraph",
+          "text": "MFW zaleca w tym kontekście wprowadzenie przejrzystej formuły ustawowej, opartej na publicznie dostępnych stopach referencyjnych i przewidującej górne limity opłat."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Formuła ta powinna pozwalać kredytodawcom na rekompensatę możliwych do udokumentowania strat ekonomicznych, ale nie rekompensować utraconych zysków. Takie rozwiązanie wspierałoby dostępność kredytów hipotecznych o stałej stopie procentowej, przy jednoczesnym zachowaniu prawa kredytobiorców do refinansowania” – dodano."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fundusz ocenia ponadto, że działania na rzecz zachęcania gospodarstw domowych do oszczędzania w instrumentach rynku kapitałowego powinny stawiać na pierwszym miejscu korzyści dla oszczędzających, a nie dla krajowych instytucji finansowych."
+        },
+        {
+          "type": "paragraph",
+          "text": "MFW odnotował, że majątek polskich gospodarstw domowych pozostaje skoncentrowany w depozytach bankowych i nieruchomościach. W związku z powyższym większa dywersyfikacja portfeli inwestycyjnych, w tym szersze wykorzystanie akcji i obligacji, mogłaby znacząco zwiększyć oszczędności gospodarstw domowych, w tym środki na przyszłe emerytury."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fundusz wskazuje na trzy główne przeszkody w osiągnięciu tego celu."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Po pierwsze, przepisy dotyczące produktów oszczędnościowych korzystających z preferencji podatkowych nakładają daleko idące wymogi inwestowania w aktywa denominowane w złotych. Ogranicza to możliwości inwestycyjne i skorygowane o ryzyko stopy zwrotu, a w konsekwencji zmniejsza zachęty do korzystania z tych produktów. Ograniczenia te utrudniają również działania na rzecz budowy unii rynków kapitałowych w UE” - napisano."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ponadto, opłaty za dystrybucję produktów inwestycyjnych pozostają wg MFW nadmiernie wysokie, co również zniechęca do inwestowania. W tym kontekście zwiększenie wiedzy finansowej społeczeństwa oraz konkurencji w dystrybucji funduszy inwestycyjnych mogłoby sprzyjać szerszemu wykorzystaniu płynnych instrumentów inwestycyjnych o niskich kosztach, w tym funduszy ETF."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Po trzecie, aby zachęcić gospodarstwa domowe do większego inwestowania na rynkach kapitałowych, należy znieść preferencje podatkowe dotyczące nieruchomości. Obciążają one budżet państwa i sprzyjają nadmiernej koncentracji majątku w mało płynnych i nieproduktywnych aktywach” – dodano."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "tus/ gor/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "18.12.2026 06:04",
+      "content_sha256": "bb3beb518c8abb0815274024faacc778415e7317a0a7d630925d77fc50baa599",
+      "date": "2026-12-18",
+      "saved_at": "2026-12-18T05:58:25+00:00",
+      "content_checked_at": "2026-12-18T05:58:25+00:00",
+      "published_time": "06:04",
+      "published_at": "2026-12-18T06:04+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "W ocenie Międzynarodowego Funduszu Walutowego polski sektor bankowy pozostaje odporny na zagrożenia, jednak władze powinny rozważyć ograniczenie wzrostu ekspozycji banków na dług publiczny, w tym przez neutralne dla budżetu zniesienie podatku bankowego, czy dodatkowe wymogi kapitałowe dla ekspozycji na SPW.",
+          "„Sektor bankowy pozostaje odporny na zagrożenia, jednak organy nadzoru powinny rozważyć działania ograniczające wzrost ekspozycji banków na dług publiczny.",
+          "Powodem do niepokoju jest jednak fakt, że ekspozycja polskich banków na skarbowe papiery wartościowe jest najwyższa w Unii Europejskiej i wynosi 26 proc. aktywów” – napisano w oświadczeniu MFW."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [
+          {
+            "name": "PKO BP",
+            "sections": [
+              "finanse",
+              "makro"
+            ],
+            "terms": [
+              "stop* procentow*",
+              "RPP",
+              "kredyt*",
+              "bank*",
+              "NBP"
+            ],
+            "reason": "Działalność bankowa; temat może dotyczyć kosztu finansowania, popytu na kredyt lub wyniku odsetkowego.",
+            "source": "https://www.pkobp.pl/o-banku",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "bank*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "bb3beb518c8abb0815274024faacc778415e7317a0a7d630925d77fc50baa599"
+      }
+    },
+    {
+      "id": "baf152ed2c0522a5",
+      "title": "MFW rekomenduje niewielkie zacieśnienie polityki pieniężnej w Polsce i ostrzega przed ryzykiem osłabienia złotego",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261218/mfw-rekomenduje-niewielkie-zaciesnienie-polityki-pienieznej-w-polsce-i-ostrzega",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro",
+        "finanse"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: walut"
+        ],
+        "finanse": [
+          "Temat: fundusz"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-18T05:58:25+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "W ocenie Międzynarodowego Funduszu Walutowego wskazane byłoby niewielkie, ostrożnościowe zacieśnienie polityki pieniężnej w Polsce w najbliższym czasie, przy gotowości do dalszych działań. MFW wskazuje na ryzyko osłabienia złotego ze względu na wzrost dysparytetu stóp i rosnącej wrażliwości rynków na sytuację fiskalną."
+        },
+        {
+          "type": "paragraph",
+          "text": "MFW wystosowało oświadczenie końcowe po cyklicznej misji pod przewodnictwem Geoffa Gottlieba, która przebywała w Warszawie w dniach 8–18 grudnia 2026 r. w ramach konsultacji na podstawie art. IV Statutu MFW."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Choć presja na wzrost cen na razie pozostaje ograniczona, zdaniem MFW wskazane byłoby niewielkie zacieśnienie polityki pieniężnej. W ostatnich latach NBP utrzymywał restrykcyjną politykę pieniężną, co przyczyniło się do trwałego spadku inflacji i ograniczenia presji na inflacje bazową w bieżącym roku, pomimo silnego szoku energetycznego. Jednak szereg czynników zwiększa ryzyko wzrostu inflacji w najbliższym okresie” – napisano."
+        },
+        {
+          "type": "paragraph",
+          "text": "„(…) Zdaniem MFW wskazane byłoby niewielkie zacieśnienie polityki pieniężnej w najbliższym czasie, przy zachowaniu gotowości do dalszych działań w razie potrzeby. Byłoby to uzasadnionym krokiem ostrożnościowym, pozwalającym odpowiednio zarządzać ryzykami w przyszłości. Niemniej, otoczenie zewnętrzne pozostaje niestabilne i w przypadku nagłej poprawy sytuacji, zasadne może się okazać przyjęcie innego kierunku polityki” – dodano."
+        },
+        {
+          "type": "paragraph",
+          "text": "MFW ocenia, że polityka pieniężna w Polsce jest obecnie nieznacznie łagodna, przy rosnących krótkoterminowych oczekiwaniach inflacyjnych. Jednocześnie domknięta luka popytowa i odradzający się wzrost akcji kredytowej wskazują na stosunkowo mocny popyt."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Jako że w najbliższym okresie inflacja ma utrzymywać się w górnej części przedziału odchyleń od celu inflacyjnego NBP, możliwości absorpcji nowych wstrząsów, szybszego od oczekiwań zakończenia spadku cen żywności czy silniejszego od przewidywań przełożenia wzrostu cen energii na inflację bazową będą ograniczone” – ocenia MFW."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fundusz wskazuje ponadto, że wobec zacieśniania polityki pieniężnej w innych gospodarkach oraz rosnącej wrażliwości rynków finansowych na sytuację fiskalną, istnieje ryzyko osłabienia złotego, które może wywrzeć presję na wzrost inflacji, nawet jeśli przełożenie zmian kursu walutowego na ceny pozostanie umiarkowane."
+        },
+        {
+          "type": "paragraph",
+          "text": "W oświadczeniu MFW wskazano także, iż zarządzanie bilansem banku centralnego powinno nadal wspierać skuteczne prowadzenie polityki pieniężnej."
+        },
+        {
+          "type": "paragraph",
+          "text": "MFW ocenia, że nadzwyczajne operacje mające na celu realizację zysków z wyceny aktywów w celu wsparcia budżetu państwa mogłyby budzić obawy dotyczące podporządkowania polityki pieniężnej potrzebom fiskalnym oraz sytuacji kapitałowej banku centralnego."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Co do zasady, decyzje o przekazywaniu zysku banku centralnego do budżetu powinny opierać się na ostrożnej ocenie przyszłych ryzyk finansowych oraz testach warunków skrajnych, tak aby wypłaty te nie prowadziły do trwałych strat ani nie ograniczały zdolności banku centralnego do realizacji jego mandatu. Zasadne byłoby również rozważenie przeglądu obowiązujących ram prawnych pod kątem tego, czy odpowiednio sprzyjają one utrzymaniu silnej pozycji bilansowej banku centralnego” – dodano."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "tus/ gor/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "18.12.2026 06:04",
+      "content_sha256": "08ea23ef2ac11b97079c3195a7f207bffe321233a807daa3f38a7371c050b31b",
+      "date": "2026-12-18",
+      "saved_at": "2026-12-18T05:58:25+00:00",
+      "content_checked_at": "2026-12-18T05:58:25+00:00",
+      "published_time": "06:04",
+      "published_at": "2026-12-18T06:04+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "W ocenie Międzynarodowego Funduszu Walutowego wskazane byłoby niewielkie, ostrożnościowe zacieśnienie polityki pieniężnej w Polsce w najbliższym czasie, przy gotowości do dalszych działań.",
+          "„(…) Zdaniem MFW wskazane byłoby niewielkie zacieśnienie polityki pieniężnej w najbliższym czasie, przy zachowaniu gotowości do dalszych działań w razie potrzeby.",
+          "Fundusz wskazuje ponadto, że wobec zacieśniania polityki pieniężnej w innych gospodarkach oraz rosnącej wrażliwości rynków finansowych na sytuację fiskalną, istnieje ryzyko osłabienia złotego, które może wywrzeć presję na wzrost inflacji, nawet jeśli przełożenie zmian kursu walutowego na ceny pozostanie umiarkowane."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [
+          {
+            "name": "PKO BP",
+            "sections": [
+              "finanse",
+              "makro"
+            ],
+            "terms": [
+              "stop* procentow*",
+              "RPP",
+              "kredyt*",
+              "bank*",
+              "NBP"
+            ],
+            "reason": "Działalność bankowa; temat może dotyczyć kosztu finansowania, popytu na kredyt lub wyniku odsetkowego.",
+            "source": "https://www.pkobp.pl/o-banku",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "NBP"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "08ea23ef2ac11b97079c3195a7f207bffe321233a807daa3f38a7371c050b31b"
+      }
+    },
+    {
+      "id": "5714796a9c415b8c",
+      "title": "MFW: Polska powinna zadbać o nowoczesny potencjał obronny, sektor energetyczny i emerytury",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261218/mfw-polska-powinna-zadbac-o-nowoczesny-potencjal-obronny-sektor-energetyczny-i",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro",
+        "finanse",
+        "energia",
+        "przemysl"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: walut"
+        ],
+        "finanse": [
+          "Temat: fundusz"
+        ],
+        "energia": [
+          "Temat: energety"
+        ],
+        "przemysl": [
+          "Temat: obronn"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-18T05:58:25+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Wobec nadchodzących istotnych przemian strukturalnych Polska powinna zwrócić szczególną uwagę na budowę nowoczesnego potencjału obronnego, rozwój ekologicznego i konkurencyjnego sektora energetycznego oraz zapewnienie odpowiednich dochodów emerytalnych starzejącemu się społeczeństwu - ocenia Międzynarodowy Fundusz Walutowy."
+        },
+        {
+          "type": "paragraph",
+          "text": "MFW wystosowało oświadczenie końcowe po cyklicznej misji pod przewodnictwem Geoffa Gottlieba, która przebywała w Warszawie w dniach 8–18 grudnia 2026 r. w ramach konsultacji na podstawie art. IV Statutu MFW."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"W nadchodzących dekadach Polska stanie przed wieloma istotnymi przemianami strukturalnymi, które będą wymagały odpowiedniego zarządzania, aby utrzymać wysokie tempo wzrostu gospodarczego i długookresową stabilność finansów publicznych, a tym samym dokończyć proces konwergencji dochodowej do najbogatszych gospodarek świata. Trzy szczególnie ważne obszary to budowa nowoczesnego potencjału obronnego, rozwój ekologicznego i konkurencyjnego sektora energetycznego oraz zapewnienie odpowiednich dochodów emerytalnych starzejącemu się społeczeństwu\" - napisano w oświadczeniu MFW."
+        },
+        {
+          "type": "paragraph",
+          "text": "W ocenie MFW, skoro zwiększanie potencjału obronnego Polski ma w coraz większym stopniu służyć również wspieraniu wzrostu gospodarczego, kluczowe znaczenie ma odpowiednie projektowanie polityki w tym obszarze, tak aby ograniczyć koszty i zmaksymalizować potencjalne korzyści dla pozostałych sektorów gospodarki."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Ponieważ dotychczas priorytetem było zwiększenie gotowości obronnej, wpływ rosnących wydatków na obronność na produkcję krajową pozostawał stosunkowo ograniczony. Większość zakupionego sprzętu pochodziła z importu, a wydatki na badania i rozwój oraz inwestycje venture capital nie zwiększyły się w porównywalnym stopniu. W ostatnim czasie podejmowane są działania na rzecz zwiększenia korzyści dla krajowej gospodarki, wiążą się one jednak z pewnymi kompromisami\" - podaje MFW."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wspieranie produkcji krajowej może w ocenie Funduszu zwiększać aktywność gospodarczą i wzmacniać bezpieczeństwo łańcuchów dostaw, ale może też być bardziej kosztowne i wywoływać silniejszą presję inflacyjną niż specjalizacja i integracja w ramach europejskich łańcuchów wartości w sektorze obronnym."
+        },
+        {
+          "type": "paragraph",
+          "text": "MFW rekomenduje poprawę efektywności kosztowej wydatków na obronność. Plany inwestycyjne powinny w ocenie MFW minimalizować fiskalne koszty realizacji celów bezpieczeństwa."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Wymaga to konkurencyjnych procedur zamówień, wspólnych zakupów europejskich pozwalających wykorzystać korzyści skali, koordynacji z sojusznikami w celu ograniczenia powielania działań oraz odpowiedniego wyważenia udziału kontraktów o stałej cenie i typu „koszt-plus”, tak aby właściwie rozłożyć ryzyko przekroczenia planowanych kosztów\" - napisano."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ponadto Fundusz wskazuje, że ostrożnie zaplanowane zwiększanie potencjału obronnego może przynieść dodatkowe korzyści całej gospodarce."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Wzrost produktywności może być wspierany przez transfer technologii i zwiększenie wydatków na badania i rozwój. Odpowiednio zaprojektowane procedury zamówień publicznych mogą ułatwiać wejście na rynek innowacyjnym przedsiębiorstwom, zamiast umacniać pozycję firm już na nim obecnych. Ponadto jasne i wiarygodne zobowiązania dotyczące zamówień w średnim okresie mogą zapewnić przedsiębiorstwom większą przewidywalność, zachęcając je do podejmowania niezbędnych inwestycji\" - dodano."
+        },
+        {
+          "type": "paragraph",
+          "text": "W kontekście kwestii energetycznych MFW wskazuje, iż w obecnym kształcie system ETS2 zapewniłby Polsce bardzo potrzebne dochody, które mogłyby zostać wykorzystane do rekompensowania wrażliwym gospodarstwom domowym wzrostu kosztów energii, a jednocześnie stworzyłby silne bodźce do ograniczania zużycia paliw kopalnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "MFW ocenia ponadto, że reforma systemu emerytalnego w Polsce jest niezbędna, aby zapewnić odpowiednią wysokość przyszłych świadczeń, a jednocześnie wspierać stabilność finansów publicznych."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Przy obecnych zasadach funkcjonowania systemu stopa zastąpienia w powszechnym systemie emerytalnym ma według prognoz spaść z 58 proc. w 2022 roku do 27 proc. w 2050 roku, co budzi obawy o adekwatność przyszłych świadczeń. Alternatywnie, gdyby rząd zdecydował się utrzymać wysokość emerytur poprzez szeroko zakrojone zwiększenie wydatków emerytalnych, wywarłoby to znaczną presję na finanse publiczne\" - napisano."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bardziej trwałe i sprawiedliwe rozwiązanie powinno opierać się wg MFW na trzech filarach. Wskazano po pierwsze na lepsze ukierunkowanie ochrony przed ubóstwem wśród osób starszych."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Podstawowym zadaniem systemu jest zapewnienie odpowiedniego wsparcia osobom starszym, których gospodarstwa domowe nie dysponują wystarczającymi środkami, zwłaszcza osobom z krótkim lub przerywanym stażem składkowym. Wsparcie to powinno łączyć, w odpowiednich proporcjach, świadczenia z pomocy społecznej i systemu emerytalnego. Lepsza koordynacja obu systemów pomogłaby wyeliminować luki w ochronie oraz nakładanie się świadczeń\" - podaje MFW."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fundusz rekomenduje także poprawę kondycji finansowej powszechnego systemu emerytalnego, a najważniejszą reformą jest wydłużenie okresu aktywności zawodowej poprzez zrównanie wieku emerytalnego kobiet i mężczyzn na poziomie 65 lat, a następnie powiązanie go z oczekiwaną długością życia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kolejnym krokiem powinno być wg MFW ograniczenie zachęt do wcześniejszego przechodzenia na emeryturę, zwłaszcza tych związanych z trzynastą i czternastą emeryturą, przy jednoczesnym zapewnieniu bardziej przejrzystych informacji o korzyściach finansowych wynikających z późniejszego przejścia na emeryturę."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wreszcie, MFW rekomenduje poszerzenie podstawy wymiaru składek poprzez likwidację preferencyjnych zasad ich opłacania, na przykład przez osoby samozatrudnione, co wzmocniłoby finanse systemu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Eksperci Funduszu proponują także zdecydowane zwiększenie skali dodatkowego oszczędzania na emeryturę, poprzez zwiększenie atrakcyjności uczestnictwa w dobrowolnym systemie oszczędzania emerytalnego, zarówno pod względem liczby uczestników, jak i wysokości corocznych oszczędności."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Można to osiągnąć poprzez oferowanie tanich produktów oszczędnościowych umożliwiających szeroką dywersyfikację inwestycji oraz ograniczenie preferencji podatkowych dla alternatywnych form lokowania kapitału, takich jak nieruchomości, uwzględniając przy tym profil ryzyka uczestników\" - napisano."
+        },
+        {
+          "type": "paragraph",
+          "text": "W ramach trwającego przeglądu Pracowniczych Planów Kapitałowych (PPK) należy wg MFW wspierać częstszy automatyczny ponowny zapis do programu oraz lepiej zaprojektować zasady dotyczące składek, wypłat środków przed osiągnięciem wieku emerytalnego i wypłat świadczeń."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "tus/ gor/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "18.12.2026 06:04",
+      "content_sha256": "d9b39e57644106626db36ce22fd96bf65d22379fb7d87c89c8ebcfe4b54b4019",
+      "date": "2026-12-18",
+      "saved_at": "2026-12-18T05:58:25+00:00",
+      "content_checked_at": "2026-12-18T05:58:25+00:00",
+      "published_time": "06:04",
+      "published_at": "2026-12-18T06:04+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Wobec nadchodzących istotnych przemian strukturalnych Polska powinna zwrócić szczególną uwagę na budowę nowoczesnego potencjału obronnego, rozwój ekologicznego i konkurencyjnego sektora energetycznego oraz zapewnienie odpowiednich dochodów emerytalnych starzejącemu się społeczeństwu - ocenia Międzynarodowy Fundusz Walutowy.",
+          "\"W nadchodzących dekadach Polska stanie przed wieloma istotnymi przemianami strukturalnymi, które będą wymagały odpowiedniego zarządzania, aby utrzymać wysokie tempo wzrostu gospodarczego i długookresową stabilność finansów publicznych, a tym samym dokończyć proces konwergencji dochodowej do najbogatszych gospodarek świata.",
+          "Trzy szczególnie ważne obszary to budowa nowoczesnego potencjału obronnego, rozwój ekologicznego i konkurencyjnego sektora energetycznego oraz zapewnienie odpowiednich dochodów emerytalnych starzejącemu się społeczeństwu\" - napisano w oświadczeniu MFW."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "d9b39e57644106626db36ce22fd96bf65d22379fb7d87c89c8ebcfe4b54b4019"
+      }
+    },
+    {
+      "id": "1b61e42905a19178",
+      "title": "MFW: Polska powinna redukować deficyt o ok. 1% PKB rocznie dla stabilności finansów publicznych",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261218/mfw-polska-powinna-redukowac-deficyt-o-ok-1-pkb-rocznie-dla-stabilnosci",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro",
+        "finanse"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: PKB",
+          "Temat: walut"
+        ],
+        "finanse": [
+          "Temat: fundusz"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-18T05:58:25+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Międzynarodowy Fundusz Walutowy ocenia, że Polska potrzebuje jak najszybciej rozpocząć istotne dostosowanie fiskalne, aby zapewnić stabilność finansów publicznych. MFW zaleca stopniowe obniżanie deficytu sektora gg o ok. 1 proc. PKB rocznie. Struktura konsolidacji powinna ograniczać wpływ na wzrost gospodarczy, przy zwiększeniu efektywności wydatków."
+        },
+        {
+          "type": "paragraph",
+          "text": "MFW wystosowało oświadczenie końcowe po cyklicznej misji pod przewodnictwem Geoffa Gottlieba, która przebywała w Warszawie w dniach 8–18 grudnia 2026 r. w ramach konsultacji na podstawie art. IV Statutu MFW."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Polska potrzebuje istotnego dostosowania fiskalnego, aby zapewnić średnioterminową stabilność finansów publicznych. Choć dług publiczny Polski pozostaje na stosunkowo niskim poziomie 64 proc. PKB (zbliżonym do unijnej mediany wynoszącej 60 proc. PKB), deficyt finansów publicznych jest o niemal 4 pp. PKB wyższy od poziomu pozwalającego ustabilizować dług. Oznacza to, że w nadchodzących latach zadłużenie będzie nadal szybko rosło” – napisano w oświadczeniu MFW."
+        },
+        {
+          "type": "paragraph",
+          "text": "Poza wysokością deficytu istotnym powodem do niepokoju są w ocenie MFW jego przyczyny. Zdaniem ekspertów Funduszu nie wynika on z przejściowego osłabienia koniunktury ani z wyraźnie sprzyjających wzrostowi gospodarczemu inwestycji publicznych, które mogłyby uzasadniać zwiększanie zadłużenia."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Jest natomiast przede wszystkim skutkiem znacznego i trwałego wzrostu wydatków bieżących (wydatki na obronność odpowiadają jedynie za jedną czwartą całego wzrostu wydatków). Dodatkowym problemem jest to, że ograniczenie deficytu będzie coraz trudniejsze ze względu na pogarszającą się sytuację demograficzną i rosnące koszty odsetkowe” – napisano."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zahamowanie wzrostu długu publicznego wymaga w ocenie MFW konsekwentnych działań."
+        },
+        {
+          "type": "paragraph",
+          "text": "MFW zaleca wskazanie działań fiskalnych o wartości 5,5 proc. PKB, które pozwolą obniżyć deficyt sektora gg do 3,4 proc. PKB i ustabilizować dług do 2032 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Takie dostosowanie ograniczyłoby ryzyka fiskalne i wsparłoby proces obniżania inflacji. W tym celu MFW zaleca stopniowe obniżanie deficytu gg o około 1 proc. PKB rocznie w średnim okresie, aż do osiągnięcia poziomu zapewniającego stabilizację długu."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Wskazane jest jak najszybsze rozpoczęcie konsolidacji, aby wykorzystać utrzymujące się wysokie tempo wzrostu gospodarczego w Polsce oraz stworzenie szans na obniżenie premii za ryzyko” – dodano."
+        },
+        {
+          "type": "paragraph",
+          "text": "Struktura dostosowania fiskalnego powinna w ocenie MFW ograniczać jego negatywny wpływ na wzrost gospodarczy i sytuację wrażliwych grup społecznych znajdujących się w trudniejszym położeniu, jednocześnie zwiększając efektywność wydatków publicznych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Należy przy tym uwzględnić, jak podaje Fundusz, pięć głównych kwestii. Na pierwszym wskazano racjonalizację wydatków bieżących."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Świadczenia rodzinne w Polsce (3 proc. PKB) powinny być uzależnione od dochodu, a ich system uproszczony. Jednocześnie wydatki na wynagrodzenia w sektorze publicznym w relacji do PKB powinny zbliżyć się do średniej unijnej głównie poprzez ograniczenie nadmiernego tempa wzrostu płac” – napisano."
+        },
+        {
+          "type": "paragraph",
+          "text": "MFW rekomenduje też poszerzenie bazy podatkowej."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Preferencyjne zasady opodatkowania dochodów osób prowadzących działalność gospodarczą powinny zostać zniesione lub ograniczone, ponieważ zmniejszają dochody podatkowe i sprawiają, że system podatkowy jest mniej sprawiedliwy. W przypadku VAT należy ograniczyć i zracjonalizować preferencyjne stawki podatkowe” – wskazano."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ponadto MFW rekomenduje zwiększenie dochodów podatkowych przy jednoczesnym wzmocnieniu progresywności opodatkowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Podatek dochodowy od osób fizycznych przynosi w Polsce mniejsze dochody i jest mniej progresywny niż w rozwiniętych gospodarkach europejskich. Różnicę tę można zmniejszyć poprzez odpowiednie połączenie następujących działań: (i) zniesienie kwoty wolnej od podatku dla osób o wyższych dochodach, (ii) podwyższenie krańcowych stawek podatkowych lub (iii) wprowadzenie dodatkowego, pośredniego progu podatkowego” – napisano."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ponadto MFW zaleca szersze zastosowanie podatków w mniejszym stopniu zakłócających procesy gospodarcze."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Władze mogą ograniczyć zależność od podatków silniej zakłócających decyzje gospodarcze (opodatkowania pracy i kapitału), zwiększając dochody z opodatkowania nieruchomości (zwłaszcza innych niż główne miejsce zamieszkania) oraz emisji gazów cieplarnianych (np. w ramach ETS2)” – napisano."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wreszcie, Fundusz wskazuje na ochronę i poprawę efektywności wydatków sprzyjających wzrostowi gospodarczemu."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Wraz ze zmniejszaniem napływu środków unijnych ważne jest utrzymanie inwestycji publicznych finansowanych ze środków krajowych, a także wydatków na edukację i ochronę zdrowia. Jednocześnie należy dążyć do zwiększenia ich efektywności poprzez przeglądy wydatków publicznych” – napisano."
+        },
+        {
+          "type": "paragraph",
+          "text": "Istotną kwestią, na którą zwraca uwagę MF, jest też to, czy krajowe reguły fiskalne wymuszą dostosowanie fiskalne w nadchodzących latach."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mogłoby to znacząco zmienić ścieżkę długu publicznego i wzrostu gospodarczego w porównaniu z bazowym scenariuszem MFW."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jak podano w komunikacie MFW, w niektórych scenariuszach dług publiczny, liczony według węższej definicji stosowanej w polskim prawie, może przekroczyć w latach 2027–2028 próg 55 proc. PKB określony w krajowych regułach fiskalnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Jeśli tak się stanie, a nie dojdzie do porozumienia politycznego w sprawie zmiany tych reguł, władze będą prawnie zobowiązane do przeprowadzenia gwałtownego dostosowania fiskalnego, które może wynieść 3 proc. PKB w ciągu dwóch lat. Ponadto przepisy przewidują, że przekroczenie tego progu automatycznie uruchamia zamrożenie wynagrodzeń w sektorze publicznym, ograniczenia wzrostu emerytur i świadczeń socjalnych oraz zakaz rozpoczynania nowych inwestycji publicznych” – napisano."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Środki te muszą pozostać w mocy do czasu, aż dług publiczny spadnie poniżej wspomnianego progu. Choć takie dostosowanie mogłoby wzmocnić wiarygodność polityki fiskalnej, a tym samym obniżyć premię za ryzyko, jego szybkie tempo i struktura silnie hamowałyby wzrost gospodarczy, a utrzymanie takiej polityki w dłuższym okresie byłoby trudne” – dodano."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "tus/ gor/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "18.12.2026 06:04",
+      "content_sha256": "3d846aef28e41de35608751420bc3696a1ab00387b7109ba1915bdf20df04b41",
+      "date": "2026-12-18",
+      "saved_at": "2026-12-18T05:58:25+00:00",
+      "content_checked_at": "2026-12-18T05:58:25+00:00",
+      "published_time": "06:04",
+      "published_at": "2026-12-18T06:04+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Międzynarodowy Fundusz Walutowy ocenia, że Polska potrzebuje jak najszybciej rozpocząć istotne dostosowanie fiskalne, aby zapewnić stabilność finansów publicznych.",
+          "„Polska potrzebuje istotnego dostosowania fiskalnego, aby zapewnić średnioterminową stabilność finansów publicznych.",
+          "Choć dług publiczny Polski pozostaje na stosunkowo niskim poziomie 64 proc. PKB (zbliżonym do unijnej mediany wynoszącej 60 proc. PKB), deficyt finansów publicznych jest o niemal 4 pp."
+        ],
+        "interest_score": 51,
+        "impact_score": 32,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Ryzyko operacyjne lub finansowe",
+            "excerpt": "Oznacza to, że w nadchodzących latach zadłużenie będzie nadal szybko rosło” – napisano w oświadczeniu MFW."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "3d846aef28e41de35608751420bc3696a1ab00387b7109ba1915bdf20df04b41"
+      }
+    },
+    {
+      "id": "f15799916b4a0297",
+      "title": "Główną słabością polskiej gospodarki jest rosnąca presja na finanse publiczne – MFW",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261218/glowna-slaboscia-polskiej-gospodarki-jest-rosnaca-presja-na-finanse-publiczne",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro",
+        "finanse"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: walut",
+          "Temat: gospodark"
+        ],
+        "finanse": [
+          "Temat: fundusz"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-18T05:58:25+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "W ocenie Międzynarodowego Funduszu Walutowego główną słabością polskiej gospodarki, posiadającej solidne fundamenty, jest rosnąca presja na finanse publiczne. W warunkach wysokich potrzeb pożyczkowych nieprzewidziane wstrząsy mogłyby wywołać negatywne sprzężenie zwrotne konsolidacji fiskalnej i spowolnienia gospodarczego."
+        },
+        {
+          "type": "paragraph",
+          "text": "MFW wystosowało oświadczenie końcowe po cyklicznej misji pod przewodnictwem Geoffa Gottlieba, która przebywała w Warszawie w dniach 8–18 grudnia 2026 r. w ramach konsultacji na podstawie art. IV Statutu MFW."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Główną słabością polskiej gospodarki jest rosnąca presja na finanse publiczne. Od 2021 r. deficyt wzrósł o niemal 5 pp. PKB, co wynika wyłącznie z rosnących wydatków. Według prognoz w 2026 r. deficyt utrzyma się na poziomie ponad 6 proc. PKB trzeci rok z rzędu. Wysiłki na rzecz konsolidacji fiskalnej zostały zniwelowane przez wzrost wydatków na działania osłonowe związane z cenami energii, ochronę zdrowia oraz obsługę długu\" - napisano."
+        },
+        {
+          "type": "paragraph",
+          "text": "W rezultacie MFW szacuje, że w 2026 r. dług sektora instytucji rządowych i samorządowych Polski wzrośnie o ok. 7 pp., do 67 proc. PKB."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Pogorszenie stanu finansów publicznych doprowadziło do niedawnego obniżenia ratingu kredytowego Polski i przyczyniło się do wzrostu premii za ryzyko polskich obligacji skarbowych\" - dodano."
+        },
+        {
+          "type": "paragraph",
+          "text": "W nadchodzących latach Polska będzie mierzyć się w ocenie MFW z coraz większymi wyzwaniami wynikającymi z jednoczesnego spowolnienia wzrostu gospodarczego i narastania długu publicznego."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tempo wzrostu gospodarczego Polski prawdopodobnie spadnie, początkowo w związku ze zmniejszaniem się napływu dotacji z Krajowego Planu Odbudowy (KPO), a w dalszej perspektywie wskutek kurczenia się populacji w wieku produkcyjnym i spowolnienia wzrostu produktywności."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jednocześnie, przy prognozowanej jedynie ograniczonej konsolidacji fiskalnej, rosnącej presji wydatkowej związanej ze starzeniem się społeczeństwa i zwiększających się kosztach obsługi długu, dług publiczny wzrośnie wg prognoz MFW do około 82 proc. PKB w 2031 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Według prognoz MFW inflacja pozostanie w górnej części pasma wahań wokół celu i jeszcze wzrośnie w 2028 r., zakładając obecnie planowane wprowadzenie drugiego unijnego systemu handlu uprawnieniami do emisji (ETS2). W 2029 r. inflacja ma powrócić do celu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Choć polska gospodarka ma solidne fundamenty, w ocenie MFW pozostaje narażona na potencjalne wstrząsy."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Oprócz wysokich rezerw walutowych i płynnego kursu walutowego Polska dysponuje dobrze skapitalizowanym sektorem bankowym, a zadłużenie sektora prywatnego jest wyjątkowo niskie. Niemniej jednak wstrząs zewnętrzny, taki jak eskalacja konfliktu w regionie lub globalna korekta na rynkach finansowych związana ze sztuczną inteligencją, mógłby osłabić popyt krajowy i zagraniczny, jednocześnie doprowadzając do znacznego osłabienia złotego i wzrostu premii za ryzyko\" - napisano."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"W warunkach wysokich potrzeb pożyczkowych państwa takie wstrząsy mogłyby wywołać negatywne sprzężenie zwrotne konsolidacji fiskalnej i spowolnienia gospodarczego\" - konkluduje w oświadczeniu MFW."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "tus/ gor/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "18.12.2026 06:04",
+      "content_sha256": "7c229a3c064e4c5a02769446843aa8ca4c69ed6c30d23bf97f99f2531701cfc9",
+      "date": "2026-12-18",
+      "saved_at": "2026-12-18T05:58:25+00:00",
+      "content_checked_at": "2026-12-18T05:58:25+00:00",
+      "published_time": "06:04",
+      "published_at": "2026-12-18T06:04+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "W ocenie Międzynarodowego Funduszu Walutowego główną słabością polskiej gospodarki, posiadającej solidne fundamenty, jest rosnąca presja na finanse publiczne.",
+          "\"Główną słabością polskiej gospodarki jest rosnąca presja na finanse publiczne.",
+          "Według prognoz MFW inflacja pozostanie w górnej części pasma wahań wokół celu i jeszcze wzrośnie w 2028 r., zakładając obecnie planowane wprowadzenie drugiego unijnego systemu handlu uprawnieniami do emisji (ETS2)."
+        ],
+        "interest_score": 61,
+        "impact_score": 44,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "PKB, co wynika wyłącznie z rosnących wydatków."
+          },
+          {
+            "factor": "Prognozy lub oczekiwania",
+            "excerpt": "Według prognoz w 2026 r. deficyt utrzyma się na poziomie ponad 6 proc. PKB trzeci rok z rzędu."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "7c229a3c064e4c5a02769446843aa8ca4c69ed6c30d23bf97f99f2531701cfc9"
+      }
+    },
+    {
+      "id": "a63aed18d546d37c",
+      "title": "Ceny energii elektrycznej dla gospodarstw domowych w 2027 r. bez zmian, rachunki lekko spadną – URE",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261218/ceny-energii-elektrycznej-dla-gospodarstw-domowych-w-2027-r-bez-zmian-rachunki",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "energia"
+      ],
+      "companies": [
+        "Energa",
+        "PGE",
+        "Tauron"
+      ],
+      "match_reasons": {
+        "energia": [
+          "Temat: energi"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-18T05:58:25+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Średnia cena energii elektrycznej dla gospodarstw domowych objętych taryfami zatwierdzanymi przez URE pozostanie w 2027 r. na poziomie 495,16 zł/MWh netto - podał URE."
+        },
+        {
+          "type": "paragraph",
+          "text": "Taryfy dystrybucyjne dla grupy G11 spadną średnio o 2,18 proc., a łączny rachunek za energię elektryczną dla typowego gospodarstwa domowego powinien obniżyć się o 0,56 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezes URE Renata Mroczek zatwierdziła taryfy Polskich Sieci Elektroenergetycznych, pięciu największych dystrybutorów energii elektrycznej: Enea Operator, Energa Operator, PGE Dystrybucja, Stoen Operator i Tauron Dystrybucja, a także taryfy sprzedażowe PGE Obrót i Tauron Sprzedaż."
+        },
+        {
+          "type": "paragraph",
+          "text": "Postępowania dotyczące taryf dwóch pozostałych sprzedawców z urzędu, Enea Sprzedaż i Energa-Obrót, pozostają w toku. Do czasu ich zakończenia obowiązywać będą dotychczasowe taryfy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jak podał regulator, około 90 proc. gospodarstw domowych korzysta z taryfy G11, w której średnie roczne zużycie energii wynosi 1,868 MWh. Dla odbiorców o takim zużyciu łączny rachunek za sprzedaż i dystrybucję energii w 2027 r. powinien spaść o 0,56 proc., czyli o 5,66 zł/MWh."
+        },
+        {
+          "type": "paragraph",
+          "text": "URE poinformował również, że w 2027 r. stawka opłaty OZE spadnie do 6,40 zł/MWh netto, natomiast opłata kogeneracyjna wzrośnie do 3,41 zł/MWh netto."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bez zmian pozostaną stawki opłaty mocowej dla gospodarstw domowych. W zależności od rocznego zużycia energii wyniosą one od 4,29 zł do 24,05 zł miesięcznie netto. Stawka jakościowa dla odbiorców ryczałtowych wyniesie 35,24 zł/MWh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Regulator przypomniał, że w 2026 r. weszło w życie nowe rozporządzenie taryfowe, które przewiduje m.in. likwidację opłaty abonamentowej w dystrybucji i wprowadzenie jej w taryfach sprzedażowych, a także rozwiązania wspierające dużych odbiorców przemysłowych."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Nowe rozporządzenie taryfowe wprowadza (...) istotne zmiany, takie jak zróżnicowanie stawki jakościowej w zależności od pory doby, co premiuje pobór w godzinach największej dostępności energii. Przewiduje również upusty dla dużych zakładów, zużywających ponad 50 GWh rocznie w obiekcie przemysłowym, co bezpośrednio wesprze konkurencyjność krajowego przemysłu” - podała Mroczek."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "map/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "18.12.2026 05:50",
+      "content_sha256": "f0b9e89c91a9d4f339c1c73972a06ee13c15aa476417b81fbc0a744862f43815",
+      "date": "2026-12-18",
+      "saved_at": "2026-12-18T05:58:25+00:00",
+      "content_checked_at": "2026-12-18T05:58:25+00:00",
+      "published_time": "05:50",
+      "published_at": "2026-12-18T05:50+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Średnia cena energii elektrycznej dla gospodarstw domowych objętych taryfami zatwierdzanymi przez URE pozostanie w 2027 r. na poziomie 495,16 zł/MWh netto - podał URE.",
+          "Taryfy dystrybucyjne dla grupy G11 spadną średnio o 2,18 proc., a łączny rachunek za energię elektryczną dla typowego gospodarstwa domowego powinien obniżyć się o 0,56 proc.",
+          "Prezes URE Renata Mroczek zatwierdziła taryfy Polskich Sieci Elektroenergetycznych, pięciu największych dystrybutorów energii elektrycznej: Enea Operator, Energa Operator, PGE Dystrybucja, Stoen Operator i Tauron Dystrybucja, a także taryfy sprzedażowe PGE Obrót i Tauron Sprzedaż."
+        ],
+        "interest_score": 47,
+        "impact_score": 36,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "Prezes URE Renata Mroczek zatwierdziła taryfy Polskich Sieci Elektroenergetycznych, pięciu największych dystrybutorów energii elektrycznej: Enea Operator, Energa Operator, PGE Dystrybucja, Stoen Operator i Tauron Dystrybucja, a także taryfy sprzedażowe PGE Obrót i Tauron Sprzedaż."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "Orlen",
+            "sections": [
+              "energia"
+            ],
+            "terms": [
+              "ropa",
+              "ropy",
+              "paliw*",
+              "gaz",
+              "gazu",
+              "energi*",
+              "offshore",
+              "wiatrow*"
+            ],
+            "reason": "Paliwa, gaz i energetyka, w tym morska energetyka wiatrowa.",
+            "source": "https://raportroczny.orlen.pl/sprawozdanie-z-dzialalnosci/nasza-dzialalnosc-w-2025-r/energy/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "energi*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "f0b9e89c91a9d4f339c1c73972a06ee13c15aa476417b81fbc0a744862f43815"
+      }
+    },
     {
       "id": "6a71b156e0b13709",
       "title": "Cyberatak na Orlen: zamknięte stacje na Litwie i Słowacji, problemy z płatnościami w Polsce",
@@ -600,7 +1417,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-12-18T00:37:11+00:00",
+      "discovered_at": "2026-12-18T05:58:25+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -1131,7 +1948,7 @@
       "published_display": "17.12.2026 21:05",
       "content_sha256": "c6678965e1ca4781bf02b84bcb486814cf13ea1d97354bb091ad0551f756719a",
       "saved_at": "2026-12-17T20:50:31+00:00",
-      "content_checked_at": "2026-12-18T00:37:11+00:00",
+      "content_checked_at": "2026-12-18T05:58:25+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -6367,7 +7184,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-12-18T00:37:11+00:00",
+      "discovered_at": "2026-12-18T05:58:25+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -6874,7 +7691,7 @@
       "published_display": "17.12.2026 17:04",
       "content_sha256": "4cb20ea1c3c4f9ff67ce0b54682e288f420eb61ee22a555b9453af2f2de616a1",
       "saved_at": "2026-12-17T16:37:20+00:00",
-      "content_checked_at": "2026-12-18T00:37:11+00:00",
+      "content_checked_at": "2026-12-18T05:58:25+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -838623,7 +839440,7 @@
           "Temat: walut"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838641,7 +839458,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838660,7 +839477,7 @@
           "Temat: surowc"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838678,7 +839495,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838696,7 +839513,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838714,7 +839531,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838732,7 +839549,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838750,7 +839567,7 @@
           "Temat: energety"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838768,7 +839585,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838786,7 +839603,7 @@
           "Temat: przemysł"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838804,7 +839621,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838822,7 +839639,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838840,7 +839657,7 @@
           "Temat: infrastruktur"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838858,7 +839675,7 @@
           "Temat: OZE"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838876,7 +839693,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838896,7 +839713,7 @@
           "Firma: OT Logistics"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838916,7 +839733,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838934,7 +839751,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838952,7 +839769,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838970,7 +839787,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -838988,7 +839805,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839006,7 +839823,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839026,7 +839843,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839044,7 +839861,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839062,7 +839879,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839080,7 +839897,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839098,7 +839915,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839118,7 +839935,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839136,7 +839953,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839154,7 +839971,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839172,7 +839989,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839192,7 +840009,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839210,7 +840027,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839228,7 +840045,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839246,7 +840063,7 @@
           "Temat: gaming"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839266,7 +840083,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839284,7 +840101,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839302,7 +840119,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839320,7 +840137,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839338,7 +840155,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839358,7 +840175,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839376,7 +840193,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839394,7 +840211,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839412,7 +840229,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839433,7 +840250,7 @@
           "Temat: paliw"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839451,7 +840268,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839469,7 +840286,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839490,7 +840307,7 @@
           "Temat: bank"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839508,7 +840325,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -839526,7 +840343,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 180,
+      "attempts": 181,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839692,7 +840509,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839710,7 +840527,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839728,7 +840545,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839748,7 +840565,7 @@
           "Firma: Trans Polonia"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839766,7 +840583,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839784,7 +840601,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839802,7 +840619,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839822,7 +840639,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839840,7 +840657,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839858,7 +840675,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839876,7 +840693,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839894,7 +840711,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839914,7 +840731,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839932,7 +840749,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839950,7 +840767,7 @@
           "Temat: gra"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839968,7 +840785,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 179,
+      "attempts": 180,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -839986,7 +840803,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 180,
+      "attempts": 181,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -840004,7 +840821,7 @@
           "Temat: obligacj"
         ]
       },
-      "attempts": 180,
+      "attempts": 181,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -840022,7 +840839,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 180,
+      "attempts": 181,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -840040,7 +840857,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 180,
+      "attempts": 181,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -840058,7 +840875,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 180,
+      "attempts": 181,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -840076,13 +840893,41 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 9,
+      "attempts": 10,
       "discovered_at": "2026-12-15T08:02:42+00:00"
     }
   ],
   "warnings": [
     {
       "url": "https://strefainwestorow.pl/wiadomosci/20261214/zamkniecia-na-gieldach-w-europie-tabela",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/20251114/wyniki-finansowe-lug-3q2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-06/wyniki-finansowe-grupy-ambra",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-10-20/strategia-i-plany-rozwoju-baked-games",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-10-03/trans-polonia-wyniki-za-i-polrocze-i-perspektywy-rozwoju",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-09-17/wideokonferencja-ambra-wyniki-finansowe",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-09-12/enea-wyniki-finansowe-1h2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-09-11/wyniki-finansowe-benefit-systems-za-2-kwartal-2025",
       "error": "ValueError"
     },
     {
@@ -840339,38 +841184,6 @@
     },
     {
       "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-28/wyniki-finansowe-mex-polska-iii-kwartal-2025-plany-rozwoju",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-12-02/emisja-akcji-ipo-newconnect-plany-rozwoju-do-rzeczy",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-26/wyniki-finansowe-pcc-rokita-3q25",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-25/wyniki-finansowe-benefit-systems-za-iii-kwartal-2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-21/wyniki-finansowe-neuca-3-kwartal-2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-20/wyniki-finansowe-grupa-sniezka-iii-kwartal-3q-2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-19/wyniki-unimot-za-iii-kwartal-2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-19/wyniki-finansowe-pcc-exol-3q2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/20251117/wyniki-finansowe-kghm-3q2025",
       "error": "ValueError"
     }
   ],
