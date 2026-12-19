@@ -1,8 +1,246 @@
 {
   "schema_version": 4,
-  "last_checked": "2026-12-19T07:01:16+00:00",
+  "last_checked": "2026-12-19T13:16:44+00:00",
   "mode": "full_text",
   "articles": [
+    {
+      "id": "a4e6e4cb6e561af6",
+      "title": "W poszukiwaniu sygnałów - 19 grudnia 2026 - Dzień zmiany serii z dużymi obrotami i odbiciem, SWIG80 bliski wejścia w tygodniowy trend wzrostowy",
+      "url": "https://strefainwestorow.pl/blog/w-poszukiwaniu-sygnalow/w-poszukiwaniu-sygnalow-19-grudnia-2026-dzien-zmiany-serii-z-duzymi",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-19T13:16:44+00:00",
+      "body": [
+        {
+          "type": "heading",
+          "text": "Pełna treść dostępna jest tylko dla płatnych abonentów StrefaInwestorow.pl."
+        },
+        {
+          "type": "heading",
+          "text": "Zarejestruj się Zaloguj się"
+        },
+        {
+          "type": "heading",
+          "text": "Trwa nabór do Strefy Inwestorów"
+        },
+        {
+          "type": "heading",
+          "text": "Rejestracja w serwisie Strefa Inwestorów odbywa się w ramach naborów. Ostatni przed wakacjami nabór do społeczności inwestorów trwać będzie tylko do niedzieli, 22 czerwca 2025 roku. Sprawdź szczegóły i dołącz już teraz."
+        },
+        {
+          "type": "heading",
+          "text": "Oto, co zyskujesz dołączając teraz do Strefy Inwestorów:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Komentarze giełdowe - omówienie sesji giełdowej - indeksy i wybrane spółki"
+        },
+        {
+          "type": "paragraph",
+          "text": "Podsumowanie tygodnia - komentarz weekendowy - zobacz przykładowy wpis"
+        },
+        {
+          "type": "paragraph",
+          "text": "Edukacyjny portfel inwestycyjny Strefy Inwestorów – praktyczne przykłady inwestowania w akcje, głównie z GPW w oparciu o analizę wykresów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Edukacyjny portfel \"Petard\" – praktyczne przykłady inwestowania w akcje spółek z GPW w oparciu o analizę fundamentalną."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Ewy Walkowiak \"W poszukiwaniu sygnałów\" - techniki DiNapoli'ego na GPW."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Tomasza Krynickiego \"Impuls i korekta\" - w poszukiwaniu okazji inwestycyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Rafała Irzyńskiego \"Fundamenty i Spekulacja\" - w poszukiwaniu okazji inwestycyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Podcast \"21% Rocznie EXTRA | Jak inwestować\" - cotygodniowe omówienie sytuacji wybranych spółek z polskiej giełdy w przystępnej formie audio."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pakiet Środy z Siłą Relatywną (SzSR) , a w nim:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wykład wideo \"Jak inwestować siłą relatywną?\""
+        },
+        {
+          "type": "paragraph",
+          "text": "21 stronicowy Raport PDF na temat strategii inwestowania siłą relatywną oraz jej skuteczności, zatytułowany \"Siła Relatywna – Prawda czy Złudzenie\" ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Co tydzień w środę komentarz w blogu opisujący sytuację rynkową okiem Siły Relatywnej, pozwalający prowadzić portfel z użyciem tej strategii inwestowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Artykuły edukacyjne - praktyczna wiedza w przystępnej formie, gotowa do zastosowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dostęp do bieżących dyskusji w gronie innych inwestorów giełdowych."
+        },
+        {
+          "type": "heading",
+          "text": "Bonusy:"
+        },
+        {
+          "type": "paragraph",
+          "text": "BONUS SPECJALNY ①: Miesięczny abonament w Sindicator.net - całkowicie bezpłatny dostęp do skanera rynku giełdowego na 1 miesiąc."
+        }
+      ],
+      "author": "Ewa Walkowiak",
+      "published_display": "19.12.2026 13:27",
+      "content_sha256": "179c98fe28a36ec176e55e02b484ae6f88097c981a920bfe7285150c945a4bf1",
+      "date": "2026-12-19",
+      "saved_at": "2026-12-19T13:16:44+00:00",
+      "content_checked_at": "2026-12-19T13:16:44+00:00",
+      "published_time": "13:27",
+      "published_at": "2026-12-19T13:27+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Wpisy w blogu inwestorskim Ewy Walkowiak \"W poszukiwaniu sygnałów\" - techniki DiNapoli'ego na GPW.",
+          "21 stronicowy Raport PDF na temat strategii inwestowania siłą relatywną oraz jej skuteczności, zatytułowany \"Siła Relatywna – Prawda czy Złudzenie\" .",
+          "Co tydzień w środę komentarz w blogu opisujący sytuację rynkową okiem Siły Relatywnej, pozwalający prowadzić portfel z użyciem tej strategii inwestowania."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "179c98fe28a36ec176e55e02b484ae6f88097c981a920bfe7285150c945a4bf1"
+      }
+    },
+    {
+      "id": "190aad319ab05eb6",
+      "title": "Top picks Trigon DM w sektorze biotech to Ryvu Therapeutics i Medinice",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261219/top-picks-trigon-dm-w-sektorze-biotech-ryvu-therapeutics-i-medinice",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-19T13:16:44+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Analitycy Trigon DM, w raporcie z 11 grudnia, jako swoje top picks w sektorze biotech wskazali Ryvu i Medinice, zakładając przeważanie akcji Bioceltix i Captor, neutralne podejście do Molecure i Scope Fluidics, a niedoważanie akcji PolTREG."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zdaniem analityków, polska branża biotechnologiczna wkracza w okres, który może być decydujący."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Ożywienie na globalnym rynku transakcji farmaceutycznych oraz popyt na innowacje zewnętrzne tworzą bardziej sprzyjające warunki, jednak inwestorzy coraz częściej odróżniają postęp naukowy od kamieni milowych, co poprawia perspektywy komercyjne\" - napisano w raporcie."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Preferujemy spółkę Ryvu ze względu na liczne czynniki sprzyjające ożywieniu, a spółkę Medinice – ze względu na potencjalną monetyzację aktywów w najbliższej przyszłości\" - dodano."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dla Ryvu Therapeutics, którego rekomendacja to \"kupuj\", a cena docelowa 27 zł, w ocenie analityków pojawia się kilka sprzyjających czynników w 2027 r., w tym kamienie milowe BioNTech/Exelixis, partnerstwa dotyczące RVU305/RVU602 oraz nowe dane z kohorty rozszerzonej badania RVU120. Z kolei rosnące zainteresowanie payloads ADC wspiera możliwość licencjonowania na wczesnym etapie, podczas gdy monetyzacja RVU120 nadal przewidywana jest na 2028 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "W przypadku Medinice - zdaniem analityków - pierwsze przychody mogłyby potwierdzić słuszność modelu biznesowego. CoolCryo i PacePress zbliżają się do potencjalnej monetyzacji w 2027 r., a szacowana wartość płatności upfront to łącznie 70 mln euro. Zawarcie wiążącej transakcji mogłoby potwierdzić opłacalność projektów w fazie rozwoju i zmniejszyć zapotrzebowanie na finansowanie. Rekomendacja dla spółki to \"kupuj\", z ceną docelową 67,2 zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "Drogę do komercjalizacji dla Bioceltix może - w ocenie Trigon DM - otworzyć zgoda organów regulacyjnych, a BCX-CM-J ma szansę na potencjalne zatwierdzenie przez CVMP w czerwcu 2027 r. oraz wydanie zezwolenia przez Komisję Europejską w III kwartale 2027 r. Obecne moce produkcyjne powinny zapewnić wsparcie dla początkowej sprzedaży, ale o wynikach finansowych decydować będą czynniki ekonomiczne związane z dystrybucją i produkcją. Rekomendacja dla spółki to \"kupuj\", z ceną docelową 105 zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dla Captor Therapeutics czynnikami wspierającymi w 2027 r. mogą być dane dotyczące CT-01, pierwsze podanie CT-03 u ludzi oraz potencjalny partnering, jednak przewidywalność finansowania sięga jedynie do około III kwartału 2027 r. Rekomendacja dla spółki to \"kupuj\", z ceną docelową 85 zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trigon DM ocenia, że dla Molecure wyniki interim mogłyby poprawić perspektywy dla OATD-01 i obniżyć koszty rozwoju. Proponowane finansowanie w wysokości 50 mln zł mogłoby przedłużyć runway, jednak udział inwestorów w przyszłych wpływach ogranicza potencjał ekonomiczny projektu. Rekomendacja dla spółki to \"trzymaj\", z ceną docelową 6,3 zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "W przypadku Scope Fluidics, postępy BACTEROMIC w zakresie regulacji oraz sieć dystrybucji wskazują na możliwość sprzedaży najwcześniej w IV kwartale 2027 r., przy zakładanej wartości transakcji 100 mln euro, jednak początkowa sprzedaż urządzeń pozostaje ograniczona. Ocena pozostaje więc neutralna w oczekiwaniu na silniejszą walidację komercyjną. Rekomendacja dla spółki to \"trzymaj\", z ceną docelową 146 zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "Postępy PolTREG - zdaniem analityków - w procesie rejestracyjnym napotykają na ograniczenia finansowe. Planowane na 2027 r. jest złożenie wniosku do EMA dotyczące PTG-007, jednak uzyskanie zatwierdzenia pozostaje niepewne. Program preTREG dodaje potencjału klinicznego, ale dodatkowe finansowanie w wysokości 20–40 mln zł może spowodować rozwodnienie udziałów akcjonariuszy. Rekomendacja dla spółki to \"kupuj\", z ceną docelową 24 zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "Depesza jest skrótem rekomendacji Trigon DM. Autorem raportu jest Katarzyna Kosiorek."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zastrzeżenia prawne są dostępne w załączniku PDF do depeszy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pierwsze rozpowszechnienie raportu nastąpiło 11 grudnia, o godzinie 8.30."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "doa/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "19.12.2026 11:26",
+      "content_sha256": "24060141eb45d55382b479d8a5dfb49432be364dce67556ed1d80d9b161b7d52",
+      "date": "2026-12-19",
+      "saved_at": "2026-12-19T13:16:44+00:00",
+      "content_checked_at": "2026-12-19T13:16:44+00:00",
+      "published_time": "11:26",
+      "published_at": "2026-12-19T11:26+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Analitycy Trigon DM, w raporcie z 11 grudnia, jako swoje top picks w sektorze biotech wskazali Ryvu i Medinice, zakładając przeważanie akcji Bioceltix i Captor, neutralne podejście do Molecure i Scope Fluidics, a niedoważanie akcji PolTREG.",
+          "Dla Ryvu Therapeutics, którego rekomendacja to \"kupuj\", a cena docelowa 27 zł, w ocenie analityków pojawia się kilka sprzyjających czynników w 2027 r., w tym kamienie milowe BioNTech/Exelixis, partnerstwa dotyczące RVU305/RVU602 oraz nowe dane z kohorty rozszerzonej badania RVU120.",
+          "Drogę do komercjalizacji dla Bioceltix może - w ocenie Trigon DM - otworzyć zgoda organów regulacyjnych, a BCX-CM-J ma szansę na potencjalne zatwierdzenie przez CVMP w czerwcu 2027 r. oraz wydanie zezwolenia przez Komisję Europejską w III kwartale 2027 r. Obecne moce produkcyjne powinny zapewnić wsparcie dla początkowej sprzedaży, ale o wynikach finansowych decydować będą czynniki ekonomiczne związane z dystrybucją i produkcją."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "24060141eb45d55382b479d8a5dfb49432be364dce67556ed1d80d9b161b7d52"
+      }
+    },
     {
       "id": "d973b6f4be65de6a",
       "title": "Dzień na rynkach: Wall Street kończy piątek i cały tydzień zwyżkami",
@@ -150,7 +388,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-12-19T07:01:16+00:00",
+      "discovered_at": "2026-12-19T13:16:44+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -669,7 +907,7 @@
       "published_display": "18.12.2026 21:04",
       "content_sha256": "73b7efcd75ce6b984c61c4ef34410ac631e6a176731c18c345e8a2b9f9c96285",
       "saved_at": "2026-12-18T22:01:57+00:00",
-      "content_checked_at": "2026-12-19T07:01:16+00:00",
+      "content_checked_at": "2026-12-19T13:16:44+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -3030,7 +3268,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-12-19T07:01:16+00:00",
+      "discovered_at": "2026-12-19T13:16:44+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -3501,7 +3739,7 @@
       "published_display": "18.12.2026 17:04",
       "content_sha256": "0bbce69c88372ad1e12175f0be2f1df0fd2be9efaf99a41cc5285178b23c063d",
       "saved_at": "2026-12-18T17:56:43+00:00",
-      "content_checked_at": "2026-12-19T07:01:16+00:00",
+      "content_checked_at": "2026-12-19T13:16:44+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -853716,7 +853954,7 @@
           "Temat: walut"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -853734,7 +853972,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -853753,7 +853991,7 @@
           "Temat: surowc"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -853771,7 +854009,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -853789,7 +854027,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -853807,7 +854045,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -853825,7 +854063,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -853843,7 +854081,7 @@
           "Temat: energety"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -853861,7 +854099,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -853879,7 +854117,7 @@
           "Temat: przemysł"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -853897,7 +854135,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -853915,7 +854153,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -853933,7 +854171,7 @@
           "Temat: infrastruktur"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -853951,7 +854189,7 @@
           "Temat: OZE"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -853969,7 +854207,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -853989,7 +854227,7 @@
           "Firma: OT Logistics"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854009,7 +854247,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854027,7 +854265,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854045,7 +854283,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854137,7 +854375,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854155,7 +854393,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854173,7 +854411,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854191,7 +854429,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854211,7 +854449,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854229,7 +854467,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854247,7 +854485,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854265,7 +854503,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854285,7 +854523,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854303,7 +854541,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854321,7 +854559,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854339,7 +854577,7 @@
           "Temat: gaming"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854359,7 +854597,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854377,7 +854615,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854395,7 +854633,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854413,7 +854651,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854431,7 +854669,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854451,7 +854689,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854469,7 +854707,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854487,7 +854725,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854505,7 +854743,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854526,7 +854764,7 @@
           "Temat: paliw"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854544,7 +854782,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854562,7 +854800,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854583,7 +854821,7 @@
           "Temat: bank"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854601,7 +854839,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 183,
+      "attempts": 184,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -854619,7 +854857,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -854637,7 +854875,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -854655,7 +854893,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -854673,7 +854911,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -854691,7 +854929,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -854709,7 +854947,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -854729,7 +854967,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -854747,7 +854985,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -854767,7 +855005,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -854785,7 +855023,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -854803,7 +855041,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -854821,7 +855059,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -854841,7 +855079,7 @@
           "Firma: Trans Polonia"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -854859,7 +855097,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -854877,7 +855115,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -854895,7 +855133,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -854915,7 +855153,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -854933,7 +855171,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -854951,7 +855189,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -854969,7 +855207,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -854987,7 +855225,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -855007,7 +855245,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -855025,7 +855263,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -855043,7 +855281,7 @@
           "Temat: gra"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -855061,7 +855299,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -855079,7 +855317,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -855097,7 +855335,7 @@
           "Temat: obligacj"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -855115,7 +855353,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -855133,7 +855371,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -855151,7 +855389,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 184,
+      "attempts": 185,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -855169,13 +855407,21 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 15,
+      "attempts": 16,
       "discovered_at": "2026-12-15T08:02:42+00:00"
     }
   ],
   "warnings": [
     {
       "url": "https://strefainwestorow.pl/wiadomosci/20261214/zamkniecia-na-gieldach-w-europie-tabela",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-08-20/wyniki-finansowe-pcc-rokita-1h26",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-07-01/wyniki-finansowe-rex-concepts-1q26",
       "error": "ValueError"
     },
     {
@@ -855468,22 +855714,6 @@
     },
     {
       "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-08/wyniki-finansowe-gpw-1h26",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-08/wyniki-finansowe-benefit-systems-1h26",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-08-28/wyniki-finansowe-grupy-neuca-za-i-polrocze-2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-08-28/wyniki-finansowe-pcc-exol-1h26",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-08-21/wyniki-finansowe-grupy-kghm-za-i-polrocze-2026",
       "error": "ValueError"
     }
   ],
