@@ -1,8 +1,3013 @@
 {
   "schema_version": 4,
-  "last_checked": "2026-12-22T01:27:17+00:00",
+  "last_checked": "2026-12-22T08:00:40+00:00",
   "mode": "full_text",
   "articles": [
+    {
+      "id": "79572b57658fec3e",
+      "title": "Dzień na GPW: wtorkowa sesja może rozpocząć się od niewielkich wzrostów",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/dzien-na-gpw-wtorkowa-sesja-moze-rozpoczac-sie-od-niewielkich-wzrostow",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "konsumpcja"
+      ],
+      "companies": [
+        "Echo Investment",
+        "Grupa Azoty",
+        "Orlen"
+      ],
+      "match_reasons": {
+        "konsumpcja": [
+          "Temat: detaliczn",
+          "Temat: sprzedaży detalicznej"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-22T08:00:40+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "We wtorek europejskie kontrakty terminowe sugerują pozytywne otwarcie sesji na GPW - ocenili analitycy. GUS poda we wtorek m.in. dane o listopadowej sprzedaży detalicznej."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"W momencie pisania komentarza na rynkach azjatyckich przeceniane są spółki półprzewodnikowe. W poniedziałek wieczorem ustawę ograniczającą Chinom dostęp do chipów AI przyjęła jednogłośnie, stosunkiem głosów 331 do 0, Izba Reprezentantów USA, dzień po Senacie. Teraz trafi ona do prezydenta Trumpa\" - napisał w porannym komentarzu Mateusz Janczak, analityk DI Xelion."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Indeks MSCI azjatyckich spółek półprzewodnikowych tracił w trakcie sesji (...). Kontrakty terminowe na Euro Stoxx 50 rosną (...), co pomimo przeceny azjatyckich spółek chipowych zapowiada niewielkie wzrosty na otwarciu w Europie\" - dodał."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wskazał, że dziś o 9:30 GUS poda dane o listopadowej sprzedaży detalicznej, która według prognoz wzrosła o 4,2 proc. rdr w cenach stałych. Opublikuje też grudniowe wskaźniki koniunktury. Wcześniej poznamy finalny odczyt brytyjskiego PKB za III kwartał."
+        },
+        {
+          "type": "paragraph",
+          "text": "ZWRÓĆ UWAGĘ (informacje opublikowane po zamknięciu notowań na GPW):"
+        },
+        {
+          "type": "paragraph",
+          "text": "• BioMaxima - w drugim etapie procesu nabywania akcji BioMaximy w drodze zaproszenia do składania ofert sprzedaży złożone zostały oferty sprzedaży na 30.660 sztuk akcji."
+        },
+        {
+          "type": "paragraph",
+          "text": "• Comp - spółka otrzymała od Centrum Zasobów Cyberprzestrzeni Sił Zbrojnych informację o skorzystaniu z prawa opcji w zawartych w maju umowach. Łączna wartość zamówień to ok. 415 mln zł. Spółka podwyższyła cel strategii na 2027 rok w zakresie zysku EBITDA z 165 mln zł do 200 mln zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "• Best - spółka przydzieliła inwestorowi do 399.362 obligacji serii AF5 o łącznej wartości nominalnej do 39,9 mln zł. Best nie dokonał redukcji zapisów. Obligacje były obejmowane po cenie emisyjnej wynoszącej 98,93 zł. Wartość przeprowadzonej subskrypcji w cenie emisyjnej wyniosła 39,5 mln zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "• Ghelamco Poland Holding - spółka rozpoczęła negocjacje z Echo Investment mające na celu zbycie na rzecz Echo większości udziałów w spółce Ghelamco HQ, która jest stroną umowy inwestycyjnej dotyczącej realizacji inwestycji w zakresie komercyjnego zagospodarowania nieruchomości położonych przy dworcu Warszawa Gdańska."
+        },
+        {
+          "type": "paragraph",
+          "text": "• Grupa Azoty Police - NWZ Grupy Azoty Zakłady Chemiczne \"Police\" odstąpiło od głosowania nad uchwałą w sprawie podwyższenia kapitału zakładowego spółki poprzez emisję nowych akcji serii D."
+        },
+        {
+          "type": "paragraph",
+          "text": "• Highlander Enterprise - spółka rozpoczyna przegląd opcji strategicznych. Zarząd poinformował, że u podstaw decyzji o rozpoczęciu przeglądu opcji strategicznych leżą w szczególności potrzeby kapitałowe spółki, związane z dalszym rozwojem jej działalności, zwłaszcza w segmencie kosmetycznym, wydłużający się okres dochodzenia do rentowności tego segmentu, a także obserwowane w ostatnim czasie sygnały pogorszenia koniunktury w branży kosmetycznej oraz związana z tym rosnąca niepewność co do dalszych perspektyw rynkowych."
+        },
+        {
+          "type": "paragraph",
+          "text": "• Orlen - jak poinformowało w poniedziałek PAP biuro prasowe koncernu, problemy wywołane w ubiegłym tygodniu cyberatakiem na infrastrukturę informatyczną Orlenu zostały usunięte, przy czym klienci na Słowacji mogą jeszcze odczuwać skutki zdarzenia."
+        },
+        {
+          "type": "heading",
+          "text": "POLITYKA I WYDARZENIA Z ZAGRANICY:"
+        },
+        {
+          "type": "paragraph",
+          "text": "• Jak poinformował w RMF FM, wiceminister energii Piotr Masłowski, program CPN potrwa do stycznia/lutego. Rząd przywrócił od początku października do końca 2026 r. pakiet \"Ceny Paliwa Niżej\", tj. obniżył stawki VAT na paliwa z 23 proc. do 8 proc. oraz akcyzę do najniższego dopuszczalnego poziomu w UE, a także przywrócił ogłaszane przez ministra energii ceny maksymalne paliw na stacjach."
+        },
+        {
+          "type": "paragraph",
+          "text": "• Minister aktywów państwowych Wojciech Balczun uważa, że Poczta Polska musi wrócić na rynek paczek. Liczy on to, że Poczta Polska sfinalizuje transakcję, która pozwoli jej zbudować biznesową nogę, która zagwarantuje jej rozwój."
+        },
+        {
+          "type": "paragraph",
+          "text": "• Norweska telewizja publiczna NRK ujawniła w poniedziałek, że w ataku hakerskim na dostawcę sieci handlowej IKEA skradzione zostały dane uczestników jej programu lojalnościowego. Globalny atak został odkryty w zeszłym tygodniu."
+        },
+        {
+          "type": "paragraph",
+          "text": "• Jak poinformował w poniedziałek serwis Politico, wysłannik Donalda Trumpa Jared Kushner postawił Europie ultimatum: albo porozumiecie się z Rosją w sprawie nowego ładu bezpieczeństwa na kontynencie, albo USA nie będą rozważać udziału w gwarancjach bezpieczeństwa dla Ukrainy po zakończeniu wojny."
+        },
+        {
+          "type": "paragraph",
+          "text": "• Prezydent USA Donald Trump podpisał w poniedziałek proklamację wprowadzającą 100-procentowe cło na import węgla antracytowego, powołując się na zagrożenia dla bezpieczeństwa narodowego."
+        },
+        {
+          "type": "paragraph",
+          "text": "• Rząd Donalda Trumpa pospiesznie przejmuje udziały w prywatnych firmach, płacąc pieniędzmi podatników. Osiem z 42 takich przedsiębiorstw ma powiązania z obecnymi lub byłymi członkami administracji. Finansowanie jest nieprzejrzyste, nie ma też podstaw prawnych - poinformował w poniedziałek „Washington Post”."
+        },
+        {
+          "type": "paragraph",
+          "text": "• Do szeregu hiszpańskich firm i instytucji zaatakowanych przez hakerów w ostatnich tygodniach dołączyła w poniedziałek Dyrekcja Generalna ds. Ruchu Drogowego (DGT). Jak poinformowała na platformie X, jej usługi zostały tymczasowo zakłócone przez cyberatak."
+        },
+        {
+          "type": "paragraph",
+          "text": "• Statek kosmiczny Starship firmy SpaceX wyruszył w poniedziałek z Teksasu w swój 16. lot próbny i po raz trzeci udanie wszedł na orbitę okołoziemską. SpaceX liczy, że po raz pierwszy uda się jej „podwójne złapanie\", zarówno rakiety Super Heavy, jak i samego Starshipa."
+        },
+        {
+          "type": "heading",
+          "text": "RYNKI AKCJI:"
+        },
+        {
+          "type": "paragraph",
+          "text": "• Na giełdach w Azji indeksy się wahają - z przewagą spadków. Tracą spółki produkujące układy scalone, a inwestorzy przenoszą kapitał z sektora półprzewodników do innych branż. Na rynku walutowym USD jest stabilny do JPY. Bitcoin jest po ok. 45.000 USD. Złoto traci 0,6 proc. - informują maklerzy."
+        },
+        {
+          "type": "paragraph",
+          "text": "• W Europie kontrakty na Stoxx 50 rosną 0,15 proc., na FTSE 100 zwyżkują o 0,54 proc., na CAC 40 idą wyżej o 0,34 proc., a na DAX rosną o 0,26 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "• Kontrakty na indeksy w USA są w przedziale od -0,84 proc. do +0,07 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "• Indeksy w Europie wzrosły na koniec sesji w poniedziałek, na początku krótszego tygodnia handlu z powodu Świąt Bożego Narodzenia. Inwestorzy oceniają perspektywy dla sektora technologicznego przed zakończeniem roku."
+        },
+        {
+          "type": "paragraph",
+          "text": "• Na zamknięciu sesji indeks Euro Stoxx 50 zyskał 0,66 proc., niemiecki DAX zwyżkował o 1,26 proc., francuski CAC 40 poszedł w górę o 0,82 proc., a brytyjski FTSE wzrósł o 0,64 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "• Skrócony świąteczny tydzień na Wall Street rozpoczął się czwartą z kolei sesją ze wzrostami głównych indeksów. Poniedziałek to kolejny dzień zwyżki notowań spółek technologicznych."
+        },
+        {
+          "type": "paragraph",
+          "text": "• Dow Jones Industrial na zamknięciu wzrósł o 0,45 proc. i wyniósł 49.799,83 pkt. S&P 500 na koniec dnia zyskał 0,66 proc. i wyniósł 7.349,16 pkt. Nasdaq Composite zwyżkował o 0,52 proc. do 25.017,284 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "• Indeks WIG20 na zamknięciu poprzedniej sesji wzrósł o 0,77 proc. do 4.072,96 pkt., WIG poszedł w górę o 0,82 proc. i wyniósł 155.798,62 pkt., mWIG40 zwyżkował o 1,17 proc. i wyniósł 10.871,75 pkt., natomiast sWIG80 spadł o 0,41 proc. do 29.718,39 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "alk/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 08:44",
+      "content_sha256": "a857b116bbfe3a4f841f6de468a46217aad4da50c655ff29a7aa7c5959da6875",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-22T08:00:40+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
+      "published_time": "08:44",
+      "published_at": "2026-12-22T08:44+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "We wtorek europejskie kontrakty terminowe sugerują pozytywne otwarcie sesji na GPW - ocenili analitycy.",
+          "W poniedziałek wieczorem ustawę ograniczającą Chinom dostęp do chipów AI przyjęła jednogłośnie, stosunkiem głosów 331 do 0, Izba Reprezentantów USA, dzień po Senacie.",
+          "Wskazał, że dziś o 9:30 GUS poda dane o listopadowej sprzedaży detalicznej, która według prognoz wzrosła o 4,2 proc. rdr w cenach stałych."
+        ],
+        "interest_score": 61,
+        "impact_score": 54,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "We wtorek europejskie kontrakty terminowe sugerują pozytywne otwarcie sesji na GPW - ocenili analitycy."
+          },
+          {
+            "factor": "Stopy procentowe lub regulacje",
+            "excerpt": "W poniedziałek wieczorem ustawę ograniczającą Chinom dostęp do chipów AI przyjęła jednogłośnie, stosunkiem głosów 331 do 0, Izba Reprezentantów USA, dzień po Senacie."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "Orlen",
+            "sections": [
+              "energia"
+            ],
+            "terms": [
+              "ropa",
+              "ropy",
+              "paliw*",
+              "gaz",
+              "gazu",
+              "energi*",
+              "offshore",
+              "wiatrow*"
+            ],
+            "reason": "Paliwa, gaz i energetyka, w tym morska energetyka wiatrowa.",
+            "source": "https://raportroczny.orlen.pl/sprawozdanie-z-dzialalnosci/nasza-dzialalnosc-w-2025-r/energy/",
+            "relation": "Wymieniona w tekście",
+            "matched_topics": [],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "a857b116bbfe3a4f841f6de468a46217aad4da50c655ff29a7aa7c5959da6875"
+      }
+    },
+    {
+      "id": "148226942d2ef6a2",
+      "title": "Murapol wprowadza do oferty 88 mieszkań w Wieliczce",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/murapol-wprowadza-do-oferty-88-mieszkan-w-wieliczce-0",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-22T08:00:40+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Grupa Murapol wprowadza do oferty 88 mieszkań w inwestycji przy ul. Jaworowej w Wieliczce - podała spółka w komunikacie prasowym."
+        },
+        {
+          "type": "paragraph",
+          "text": "W czterech budynkach inwestycji Murapol DuoPark powstaną mieszkania o powierzchniach od 27 do 75 mkw."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prace budowlane rozpoczną się w I kwartale 2027 roku, natomiast ich zakończenie planowane jest na II kwartał 2028 roku."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "pel/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 08:33",
+      "content_sha256": "d9d0775b1ac9889b501e3c883f9f1e0ca827e291fa52f97cd4c4032173de95c8",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-22T08:00:40+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
+      "published_time": "08:33",
+      "published_at": "2026-12-22T08:33+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Grupa Murapol wprowadza do oferty 88 mieszkań w inwestycji przy ul.",
+          "Jaworowej w Wieliczce - podała spółka w komunikacie prasowym.",
+          "W czterech budynkach inwestycji Murapol DuoPark powstaną mieszkania o powierzchniach od 27 do 75 mkw."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "d9d0775b1ac9889b501e3c883f9f1e0ca827e291fa52f97cd4c4032173de95c8"
+      }
+    },
+    {
+      "id": "e3230687fdb3dd77",
+      "title": "Murapol wprowadza do oferty 88 mieszkań w Wieliczce",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/murapol-wprowadza-do-oferty-88-mieszkan-w-wieliczce",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-22T08:00:40+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Grupa Murapol wprowadza do oferty 88 mieszkań w inwestycji przy ul. Jaworowej w Wieliczce - podała spółka w komunikacie prasowym."
+        },
+        {
+          "type": "paragraph",
+          "text": "W czterech budynkach inwestycji Murapol DuoPark powstaną mieszkania o powierzchniach od 27 do 75 mkw."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prace budowlane rozpoczną się w I kwartale 2027 roku, natomiast ich zakończenie planowane jest na II kwartał 2028 roku."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "pel/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 08:33",
+      "content_sha256": "d9d0775b1ac9889b501e3c883f9f1e0ca827e291fa52f97cd4c4032173de95c8",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-22T08:00:40+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
+      "published_time": "08:33",
+      "published_at": "2026-12-22T08:33+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Grupa Murapol wprowadza do oferty 88 mieszkań w inwestycji przy ul.",
+          "Jaworowej w Wieliczce - podała spółka w komunikacie prasowym.",
+          "W czterech budynkach inwestycji Murapol DuoPark powstaną mieszkania o powierzchniach od 27 do 75 mkw."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "d9d0775b1ac9889b501e3c883f9f1e0ca827e291fa52f97cd4c4032173de95c8"
+      }
+    },
+    {
+      "id": "bbdc79bb25932dd5",
+      "title": "Akcje CI Games przechodzą do ofensywy. Milion wishlisty \"Lords of the Fallen II\" i bliska data premiery pobudzają wyobraźnię inwestorów",
+      "url": "https://strefainwestorow.pl/gaming/cigames-lordsofthefallenii-premiera-thegameawards-preorder-0",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "technologie",
+        "nieruchomosci"
+      ],
+      "companies": [
+        "CD PROJEKT"
+      ],
+      "match_reasons": {
+        "technologie": [
+          "Temat: gry",
+          "Temat: gier",
+          "Dział źródłowy"
+        ],
+        "nieruchomosci": [
+          "Temat: deweloper"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-22T08:00:40+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "CI Games nie musiał zostać gwiazdą The Game Awards, aby wygrać swoje na tej imprezie. Milion zapisów na wishlistach „Lords of the Fallen II”, dwukrotnie wyższa przedsprzedaż względem poprzedniej odsłony i dominacja najdroższej edycji gry w zamówieniach przedpremierowych (według pierwszych danych) rozbudzają nadzieje na premierę. Na horyzoncie kursu dewelopera gier pojawia się szansa na wybicie w górę z blisko dwuletniej konsolidacji."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giełdowy deweloper gier kończy rok z grudniowym przytupem. Od listopadowego materiału Strefy Inwestorów o pozyskaniu przez spółkę finansowania, gdzie wskazywaliśmy, że kurs jest w bardzo istotnym miejscu notowania dewelopera gier wzrosły o ponad 30%. Wzrost kursu przyspieszył po The Game Awards (TGA). Rosną nadzieję wokół premiery “Lords of the Fallen II” (LotF II) po tym jak CI Games dobrze rozegrał aktywność marketingową na tym kluczowym dla branży gamingowej wydarzeniu."
+        },
+        {
+          "type": "paragraph",
+          "text": "CI Games zdobywa środki na refinansowanie i premierę Lords of the Fallen II. Kurs akcji w ważnym miejscu"
+        },
+        {
+          "type": "heading",
+          "text": "Rozpoczęcie kampanii sprzedażowej LotF II na TGA"
+        },
+        {
+          "type": "paragraph",
+          "text": "Podczas TGA spółka przedstawiła kilka istotnych z punktu widzenia komercjalizacji projektu informacji: - Premiera Lords of the Fallen II odbędzie się 29 kwietnia 2027 r. - Gra trafi na PC, PS5, Xbox Series X/S oraz Nintendo Switch 2. - Dystrybucja PC obejmie zarówno Steam, jak i Epic Games Store. - Cena podstawowej edycji wynosi 59,99 USD, a Ultimate Edition 79,99 USD. - Uruchomiono przedsprzedaż na PC, PS5 oraz Xbox. - Zapowiedziano płatne rozszerzenie na 2028 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Lords of the Fallen II” nie stało się wielkim objawieniem tegorocznego TGA. Siłą rzeczy tytuł musiał chociażby ustąpić rozgłosowi wokół franszyz CD Projekt RED. Niemniej odbiór aktywności marketingowej CI Games podczas wydarzenia oraz opublikowanych w kolejnych dniach materiałów z rozgrywki LotF II wydaje się ogólnie pozytywny. Z dyskusji graczy wyłania się wyraźnie pozytywne nastawienie do ewolucji systemu walki i rosnące kompetencje deweloperskie. Z kolei wciąż istotnym obciążeniem pozostają pamiętane przez społeczność doświadczenia związane ze stanem technicznym poprzedniej odsłony w momencie premiery."
+        },
+        {
+          "type": "paragraph",
+          "text": "Z perspektywy giełdowej najważniejsze jest jednak to, że CI Games nie ograniczyło się do efektownego zwiastuna podczas największego grudniowego wydarzenia branżowego. Spółka wykorzystała TGA jako punkt wyjścia do właściwej kampanii sprzedażowej ujawniając wymienione wyżej szczegóły oraz kontynuując publikację materiałów gameplayowych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wsyzstko wskazuje na to, że CI Games coraz wyraźniej pozycjonuje swoją produkcję wokół agresywnego systemu walki, a nie jak dotychczas mrocznej stylistyki fantasy. Jest to zdecydowanie pozytywnym krokiem z dużym potencjałem na dalsze działania marketingowe w social mediach. Co istotne, wydaje się że spółce udało się narzucić tor dyskusji społeczności w kierunku własnych mechanik gry, zamiast ponownej koncentracji na podobieństwach do konkurencyjnych tytułów."
+        },
+        {
+          "type": "paragraph",
+          "text": "CI Games pokazał, że dysponuje produktem zdolnym do konkurowania o uwagę globalnego odbiorcy i prowadzenia wieloetapowej, międzynarodowej kampanii marketingowej. Wygląda więc na to, że na kilka miesięcy przed zapowiedzianą premierą CI Games odbudowało znacząco reputację deweloperską wśród komentujących, ale o reputację wydawniczą musi jeszcze powalczyć solidną premierą."
+        },
+        {
+          "type": "paragraph",
+          "text": "Z perspektywy inwestorskiej pozytywnie wygląda również zapowiedź wydania rozszerzenia do gry na 2028 r. CI Games zasygnalizował w ten sposób ambicje rozszerzenia cyklu monetyzacji produktu, a także zwiększenia przychodów poprzez sprzedaż droższych edycji. Póki co, zadaniem na okres do premiery jest przełożenie atrakcyjności gameplay do chęci nabycia gry w tym kluczowym okresie. Jeżeli to się uda osiągnąć spółka powalczy o lepsze otwarcie sprzedażowe niż w przypadku poprzednika z 2023 r."
+        },
+        {
+          "type": "heading",
+          "text": "Twarde KPI CI Games po TGA"
+        },
+        {
+          "type": "paragraph",
+          "text": "To wszystko powyżej spółka “podlała” ogłoszeniem 1 mln zapisów na wishlistach (poziom ten uzbierała w ok. pół roku) oraz twardymi liczbami z początkowej fazy preorderów. Prezes CI Games Marek Tymiński opublikował informacje, że przedsprzedaż globalna wobec LOTF 2023 jest 2x wyższa. W komentarzu do swojego posta uściślił, że chodzi zarówno o przychody i ilość, przy “nieco wyższym poziomie” dynamiki przychodów. Co ciekawe, w samych Chinach jest 6x wyższa. Udział najdroższej edycji Ultimate w preorder to 82%. Ponadto pozycja gry w rankingu wishlist na Steam na 20 grudnia to 66 miejsce. Milion na wishlistach na ponad cztery miesiące przed premierą to już solidna baza potencjalnych nabywców. Dwukrotnie wyższa przedsprzedaż wskazuje, że zainteresowanie zaczyna przekładać się na realne decyzje zakupowe, a 82% udziału edycji Ultimate sugeruje wysokie zaangażowanie fanów. Z kolei wynik w Chinach sygnalizuje potencjał ekspansji geograficznej marki."
+        },
+        {
+          "type": "paragraph",
+          "text": "Należy odnotować, że Trigon DM za kluczowe czynniki ryzyka uznaje konwersję na gotówkę (cash conversion) oraz spłatę zadłużenia. Przypomnijmy, że umowa z bankami zakłada bulletową spłatę kredytu na 31 sierpnia 2027. CI Games wziął ok. 122 mln zł finansowania z terminem zapadalności przypadającym zaledwie kilka miesięcy po premierze. Spółka mówi wprost, że spłata ma nastąpić przede wszystkim z przychodów ze sprzedaży LotF II. To bardzo mocno zwiększa znaczenie pierwszych miesięcy sprzedaży."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurs akcji CI Games"
+        },
+        {
+          "type": "paragraph",
+          "text": "Aktualny komfort finansowy oraz dobry marketing otworzyły przed kursem szansę pokonania pierwszego ważniejszego oporu na 2,8 zł. To zadanie zostało zrealizowane i obecnie kurs zbiera siły na atak na poziom 3 zł, którego skutecznie pokonanie otworzyłoby przestrzeń do zaatakowania ważnych szczytów konsolidacji (strefa 3,5 zł) z ostatnich dwóch lat."
+        },
+        {
+          "type": "paragraph",
+          "text": "Znana jest już data debiutu Lords of the Fallen II"
+        }
+      ],
+      "author": "Seb Seb",
+      "published_display": "22.12.2026 08:31",
+      "content_sha256": "b5362f20588186459997a4609c2ac3a67747c1cf2b8ffe1d677134f023a4fa7c",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-22T08:00:40+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
+      "published_time": "08:31",
+      "published_at": "2026-12-22T08:31+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Milion zapisów na wishlistach „Lords of the Fallen II”, dwukrotnie wyższa przedsprzedaż względem poprzedniej odsłony i dominacja najdroższej edycji gry w zamówieniach przedpremierowych (według pierwszych danych) rozbudzają nadzieje na premierę.",
+          "Rosną nadzieję wokół premiery “Lords of the Fallen II” (LotF II) po tym jak CI Games dobrze rozegrał aktywność marketingową na tym kluczowym dla branży gamingowej wydarzeniu.",
+          "Podczas TGA spółka przedstawiła kilka istotnych z punktu widzenia komercjalizacji projektu informacji: - Premiera Lords of the Fallen II odbędzie się 29 kwietnia 2027 r. - Gra trafi na PC, PS5, Xbox Series X/S oraz Nintendo Switch 2. - Dystrybucja PC obejmie zarówno Steam, jak i Epic Games Store. - Cena podstawowej edycji wynosi 59,99 USD, a Ultimate Edition 79,99 USD. - Uruchomiono przedsprzedaż na PC, PS5 oraz Xbox. - Zapowiedziano płatne rozszerzenie na 2028 r."
+        ],
+        "interest_score": 47,
+        "impact_score": 36,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "Milion zapisów na wishlistach „Lords of the Fallen II”, dwukrotnie wyższa przedsprzedaż względem poprzedniej odsłony i dominacja najdroższej edycji gry w zamówieniach przedpremierowych (według pierwszych danych) rozbudzają nadzieje na premierę."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "CD PROJEKT",
+            "sections": [
+              "technologie"
+            ],
+            "terms": [
+              "gaming*",
+              "gry",
+              "gier",
+              "premier*",
+              "Wiedźmin",
+              "Cyberpunk",
+              "Steam"
+            ],
+            "reason": "Produkcja i sprzedaż gier — związek z premierami, sprzedażą i warunkami rynku gamingowego.",
+            "source": "https://www.cdprojekt.com/pl/grupa-kapitalowa/",
+            "relation": "Wymieniona w tekście",
+            "matched_topics": [
+              "gaming*",
+              "gry",
+              "gier"
+            ],
+            "checked_at": "2026-10-07"
+          },
+          {
+            "name": "Dom Development",
+            "sections": [
+              "nieruchomosci",
+              "makro"
+            ],
+            "terms": [
+              "mieszkani*",
+              "deweloper*",
+              "kredyt*",
+              "stop* procentow*",
+              "nieruchomoś*"
+            ],
+            "reason": "Deweloper mieszkaniowy; temat może dotyczyć popytu, finansowania zakupu i podaży mieszkań.",
+            "source": "https://www.domd.pl/pl-pl/krakow/o-nas",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "deweloper*"
+            ],
+            "checked_at": "2026-10-07"
+          },
+          {
+            "name": "Develia",
+            "sections": [
+              "nieruchomosci"
+            ],
+            "terms": [
+              "mieszkani*",
+              "deweloper*",
+              "najem",
+              "najmu",
+              "nieruchomoś*"
+            ],
+            "reason": "Deweloper mieszkaniowy; możliwy związek z warunkami sprzedaży i rynku mieszkań.",
+            "source": "https://develia.pl/pl/o-nas/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "deweloper*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "b5362f20588186459997a4609c2ac3a67747c1cf2b8ffe1d677134f023a4fa7c"
+      }
+    },
+    {
+      "id": "d8e2c39f65c10db2",
+      "title": "POLSTR zastąpi WIBOR od 1 stycznia 2027 r. Rynek obligacji wciąż ma wiele pytań",
+      "url": "https://strefainwestorow.pl/gospodarka/polstr-zastepuje-wibor",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro",
+        "finanse"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: obligacj"
+        ],
+        "finanse": [
+          "Temat: kredyt"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-22T08:00:40+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Od 1 stycznia 2027 r. nowe umowy kredytowe i emisje obligacji nie mogą już opierać się na WIBOR. Zastąpi go POLSTR. Umowy zawarte wcześniej, w tym już wyemitowane obligacje, będą rozliczane według WIBOR, który GPW Benchmark będzie publikować do końca 2036 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Od nowego roku szykuje się duża zmiana, czyli koniec stosowania wskaźnika WIBOR w nowych umowach finansowych. Od 1 stycznia 2027 r. banki mają zawierać umowy kredytowe i przeprowadzać emisje obligacji zmiennoprocentowych w oparciu o POLSTR."
+        },
+        {
+          "type": "paragraph",
+          "text": "Podwyżka stóp procentowych jest możliwa. Prognozy na 2027 rok"
+        },
+        {
+          "type": "heading",
+          "text": "Czym jest POLSTR"
+        },
+        {
+          "type": "paragraph",
+          "text": "POLSTR (Polish Short Term Rate) to wskaźnik referencyjny oparty na rzeczywistych transakcjach depozytowych w złotych o terminie overnight (O/N) na hurtowym rynku pieniężnym. Jego administratorem jest GPW Benchmark SA. Oprócz stawki jednodniowej spółka publikuje indeksy składane POLSTR dla okresów 1M, 3M i 6M."
+        },
+        {
+          "type": "paragraph",
+          "text": "Różnicę między nowym a dotychczasowym wskaźnikiem tłumaczy Emil Szweda, Główny Analityk w Michael / Ström Dom Maklerski:"
+        },
+        {
+          "type": "paragraph",
+          "text": "W uproszczeniu – WIBOR to rynkowa wycena kosztu pieniądza w przyszłości. Z kolei POLSTR jest stawką „tu i teraz”, ustalaną na podstawie jednodniowych transakcji O/N. Trzymiesięczny POLSTR obejmuje stawki O/N z minionych trzech miesięcy wraz z kapitalizowanymi odsetkami. POLSTR 3M, jako stopa składana, odzwierciedla historyczne stawki O/N, podczas gdy WIBOR wypatruje przyszłości. To najważniejsza różnica między tymi wskaźnikami."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dla jasności, wskaźnik POLSTR jest już w użyciu. Od 1 października br. zastąpił WIBID O/N i WIBOR O/N w części produktów depozytowych dla firm. Od 1 stycznia 2027 r. stanie się obowiązkowy dla wszystkich nowo zakładanych produktów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Konto OKI dostępne od stycznia 2027 r. Jakie oferty przygotowały banki i biura maklerskie?"
+        },
+        {
+          "type": "heading",
+          "text": "POLSTR na rynku obligacji"
+        },
+        {
+          "type": "paragraph",
+          "text": "Spółki planujące finansowanie dłużne na Catalyst muszą od 2027 r. dostosować warunki emisji do stóp składanych POLSTR. Oznacza to, że nowe emisje obligacji o zmiennym kuponie będę oparte o wskaźnik POLSTR powiększony o marżę. Dla rynku kluczowy będzie koszt finansowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Przejście rynku pierwotnego obligacji korporacyjnych na POLSTR wciąż budzi wiele pytań. Prawno-finansowe aspekty – a jest ich sporo – stosowania nowej stawki to jedno. Źródłem niepewności będzie też koszt finansowania. Poziomy stawek POLSTR i WIBOR różnią się: POLSTR jako stopa jednodniowa z natury rzeczy będzie kształtować się poniżej terminowych stawek WIBOR, o ile rynek terminowy nie zacznie dyskontować obniżek stóp procentowych. Inwestorzy mogą więc oczekiwać wyższych marż związanych z tranzycją, na co z kolei emitenci obligacji mogą kręcić nosem (zwłaszcza, że ostatnie lata przyzwyczaiły ich do spadku marż)."
+        },
+        {
+          "type": "paragraph",
+          "text": "– wyjaśnia Emil Szweda."
+        },
+        {
+          "type": "paragraph",
+          "text": "Z informacji zamieszczonych na portalu obligacje.pl wynika, że w IV kw. br. przeprowadzono 7 emisji obligacji korporacyjnych oprocentowanych na podstawie zmiennego wskaźnika WIBOR. Właśnie z powodu nadchodzącej zmiany część emitentów, która mogła sobie na to pozwolić, zdecydowała się przeprowadzić oferty przed końcem roku."
+        },
+        {
+          "type": "paragraph",
+          "text": "Emitenci, którzy mieli w planach pozyskanie środków z emisji obligacji w najbliższych miesiącach, mogli przyspieszyć swoje decyzje i przeprowadzić emisje przed końcem roku. Jednak wpływ tranzycji na aktywność emitentów w końcówce 2026 r. nie jest oczywisty ani łatwy do zmierzenia. IV kwartał historycznie jest okresem największej aktywności emitentów na tym rynku, a tegoroczny IV kwartał ustępuje nieco ubiegłorocznemu pod względem łącznej wartości emisji. Wpłynęły na to również czynniki niezwiązane z tranzycją."
+        },
+        {
+          "type": "paragraph",
+          "text": "– zaznacza Szweda."
+        },
+        {
+          "type": "paragraph",
+          "text": "Analityk przewiduje, że w nadchodzącym roku emitenci mogą odkładać w czasie decyzje o nowych ofertach."
+        },
+        {
+          "type": "paragraph",
+          "text": "Można natomiast oczekiwać, że pierwsze miesiące nowego roku przyniosą – także zgodnie ze wzorcem sezonowym – spadek aktywności na rynku pierwotnym. Emitenci mogą też zwlekać z decyzjami o nowych emisjach do czasu wykształcenia się nowej praktyki rynkowej, a w szczególności w zakresie wysokości marż doliczanych do POLSTR."
+        }
+      ],
+      "author": "Wiola Hass",
+      "published_display": "22.12.2026 08:30",
+      "content_sha256": "655b9777f2b891cd316be5f79e44d66545082a111b725ff44c5a185739d3d837",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-22T08:00:40+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
+      "published_time": "08:30",
+      "published_at": "2026-12-22T08:30+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Od 1 stycznia 2027 r. nowe umowy kredytowe i emisje obligacji nie mogą już opierać się na WIBOR.",
+          "Od 1 stycznia 2027 r. banki mają zawierać umowy kredytowe i przeprowadzać emisje obligacji zmiennoprocentowych w oparciu o POLSTR.",
+          "Przejście rynku pierwotnego obligacji korporacyjnych na POLSTR wciąż budzi wiele pytań."
+        ],
+        "interest_score": 87,
+        "impact_score": 76,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Prognozy lub oczekiwania",
+            "excerpt": "POLSTR zastąpi WIBOR od 1 stycznia 2027 r. Rynek obligacji wciąż ma wiele pytań"
+          },
+          {
+            "factor": "Zmiana kapitału lub wypłaty",
+            "excerpt": "Od 1 stycznia 2027 r. nowe umowy kredytowe i emisje obligacji nie mogą już opierać się na WIBOR."
+          },
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "Od 1 stycznia 2027 r. nowe umowy kredytowe i emisje obligacji nie mogą już opierać się na WIBOR."
+          },
+          {
+            "factor": "Stopy procentowe lub regulacje",
+            "excerpt": "Podwyżka stóp procentowych jest możliwa."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "PKO BP",
+            "sections": [
+              "finanse",
+              "makro"
+            ],
+            "terms": [
+              "stop* procentow*",
+              "RPP",
+              "kredyt*",
+              "bank*",
+              "NBP"
+            ],
+            "reason": "Działalność bankowa; temat może dotyczyć kosztu finansowania, popytu na kredyt lub wyniku odsetkowego.",
+            "source": "https://www.pkobp.pl/o-banku",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "stop* procentow*",
+              "kredyt*",
+              "bank*"
+            ],
+            "checked_at": "2026-10-07"
+          },
+          {
+            "name": "Dom Development",
+            "sections": [
+              "nieruchomosci",
+              "makro"
+            ],
+            "terms": [
+              "mieszkani*",
+              "deweloper*",
+              "kredyt*",
+              "stop* procentow*",
+              "nieruchomoś*"
+            ],
+            "reason": "Deweloper mieszkaniowy; temat może dotyczyć popytu, finansowania zakupu i podaży mieszkań.",
+            "source": "https://www.domd.pl/pl-pl/krakow/o-nas",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "kredyt*",
+              "stop* procentow*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "655b9777f2b891cd316be5f79e44d66545082a111b725ff44c5a185739d3d837"
+      }
+    },
+    {
+      "id": "851f3e637eea179b",
+      "title": "BioMaxima: złożono oferty sprzedaży na 30 660 akcji w etapie II, alokacja 100%",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/biomaxima-zlozono-oferty-sprzedazy-na-30-660-akcji-w-etapie-ii-alokacja-100",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-22T08:00:40+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "W drugim etapie procesu nabywania akcji BioMaximy w drodze zaproszenia do składania ofert sprzedaży złożone zostały oferty sprzedaży na 30.660 sztuk akcji - poinformowała BioMaxima w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Alokacja wyniosła 100 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na początku grudnia Asakura zaprosiła do składania ofert sprzedaży do 764.708 sztuk akcji BioMaximy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Oferowana cena zakupu akcji w ramach zaproszenia wynosiła 13 zł w etapie I i 11,5 zł w etapie II."
+        },
+        {
+          "type": "paragraph",
+          "text": "Podmiotem pośredniczącym w przeprowadzeniu i rozliczeniu transakcji zawieranych w wyniku zaproszenia jest Dom Maklerski Banku Ochrony Środowiska."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "pel/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 08:29",
+      "content_sha256": "f99d4c51bb80d213da607fcd717876302854c4206fcce67ca8443f3ca695e71b",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-22T08:00:40+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
+      "published_time": "08:29",
+      "published_at": "2026-12-22T08:29+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "W drugim etapie procesu nabywania akcji BioMaximy w drodze zaproszenia do składania ofert sprzedaży złożone zostały oferty sprzedaży na 30.660 sztuk akcji - poinformowała BioMaxima w komunikacie.",
+          "Na początku grudnia Asakura zaprosiła do składania ofert sprzedaży do 764.708 sztuk akcji BioMaximy.",
+          "Oferowana cena zakupu akcji w ramach zaproszenia wynosiła 13 zł w etapie I i 11,5 zł w etapie II."
+        ],
+        "interest_score": 47,
+        "impact_score": 26,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "W drugim etapie procesu nabywania akcji BioMaximy w drodze zaproszenia do składania ofert sprzedaży złożone zostały oferty sprzedaży na 30.660 sztuk akcji - poinformowała BioMaxima w komunikacie."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "f99d4c51bb80d213da607fcd717876302854c4206fcce67ca8443f3ca695e71b"
+      }
+    },
+    {
+      "id": "39cf467a94e827d0",
+      "title": "Dzień na rynkach: w Azji przeważają spadki, tracą spółki półprzewodnikowe",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/dzien-na-rynkach-w-azji-przewazaja-spadki-traca-spolki-polprzewodnikowe",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: walut"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-22T08:00:40+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Na giełdach w Azji indeksy się wahają - z przewagą spadków. Tracą spółki produkujące układy scalone, a inwestorzy przenoszą kapitał z sektora półprzewodników do innych branż. Na rynku walutowym USD jest stabilny do JPY. Bitcoin jest po ok. 45.000 USD. Złoto traci 0,6 proc. - informują maklerzy."
+        },
+        {
+          "type": "paragraph",
+          "text": "W Japonii Nikkei 225 zniżkował o 0,69 proc. Topix był wyżej o 0,30 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "W Chinach SCI stracił 0,59 proc., a CSI 300 spadł o 0,78 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "W Hongkongu Hang Seng jest wyżej o 0,05 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "W Korei Południowej KOSPI spadł o 2,21 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na Tajwanie TAIEX zniżkował o 2,16 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "W Indiach Sensex 30 traci 1,11 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wskaźnik SE Thai wzrósł 0,08 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Indeks PSEi na Filipinach poszedł w górę o 1,22 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "W Dżakarcie wskaźnik Jakarta Comp zniżkuje o 0,46 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "W Nowej Zelandii NZX50 wzrósł o 0,72 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Regionalny indeks MSCI dla Azji i Pacyfiku stracił 0,9 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na giełdach w Azji indeksy się wahają, ale przeważają spadki."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tracą spółki produkujące układy scalone, a inwestorzy przenoszą kapitał z sektora półprzewodników do innych branż."
+        },
+        {
+          "type": "paragraph",
+          "text": "Po ponad 2 proc. zniżkowały kursy akcji takich spółek, jak Samsung Electronics Co., SK Hynix Inc. i Taiwan Semiconductor Manufacturing Co."
+        },
+        {
+          "type": "paragraph",
+          "text": "Analitycy wskazują, że niepewność na rynkach wzrosła po tym, jak Kongres USA uchwalił surowsze ograniczenia dot. możliwości dostępu Chin do układów scalonych AI."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Rynek jest zaniepokojony co do stabilności zysków związanych ze sztuczną inteligencją\" - powiedział Vey-Sern Ling, dyrektor zarządzający w Union Bancaire Privee Ubp SA."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Widoczne są prognozy na 2027 r., ale na 2028 już nie\" - dodał."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ocenił, że w takiej sytuacji posiadanie zdywersyfikowanego, dobrze zbilansowanego portfela akcji może mieć większy sens."
+        },
+        {
+          "type": "paragraph",
+          "text": "W ostatnich dniach tego roku uwagę inwestorów zwrócą dane makro z USA, w tym finalny odczyt PKB za III kw., czy deflator PCE za listopad."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fed przedstawi protokół z grudniowego posiedzenia, na którym podwyższono stopy procentowe."
+        },
+        {
+          "type": "paragraph",
+          "text": "W środę 23 grudnia z USA napłyną ostatnie istotne w 2026 r. dane makro, w tym III odczyt PKB za III kw."
+        },
+        {
+          "type": "paragraph",
+          "text": "Drugi odczyt mocno zaskoczył rewizją w górę - do 4,3 proc. w ujęciu zanualizowanym (SAAR) kdk wobec 3,4 proc. w I odczycie i oczekiwanych 3,5 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Było to najszybsze tempo wzrostu PKB w USA od 3 lat, wobec 2,2 proc. w II kw. br. i 2,1 proc. w I kw."
+        },
+        {
+          "type": "paragraph",
+          "text": "Również w najbliższą środę napłyną listopadowe dane o dochodach i wydatkach Amerykanów, które zawierają wskazania preferowanej przez Fed miary inflacji - deflatora PCE."
+        },
+        {
+          "type": "paragraph",
+          "text": "W okresie świąteczno-noworocznym wiele giełd działać będzie w skróconych godzinach lub będzie zamkniętych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na rynku walutowym japoński jen kosztuje 161,59 za 1 USD, bez zmian."
+        },
+        {
+          "type": "paragraph",
+          "text": "Euro jest po 1,0688 USD, niżej o 0,1 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bitcoin kosztuje 44.966 USD za token, wyżej o 0,2 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rentowność 10-letnich UST wynosi 5,01 proc., bez zmian."
+        },
+        {
+          "type": "paragraph",
+          "text": "Złoto jest wyceniane w transakcjach spot po 3.599 USD za uncję, niżej o 0,6 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "W Europie kontrakty na Stoxx 50 rosną 0,15 proc., na FTSE 100 zwyżkują o 0,54 proc., na CAC 40 idą wyżej o 0,34 proc., a na DAX rosną o 0,26 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Indeksy w Europie wzrosły na koniec sesji w poniedziałek, na początku krótszego tygodnia handlu z powodu Świąt Bożego Narodzenia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na zamknięciu sesji indeks Euro Stoxx 50 zyskał 0,66 proc., niemiecki DAX zwyżkował o 1,26 proc., francuski CAC 40 poszedł w górę o 0,82 proc., a brytyjski FTSE wzrósł o 0,64 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Benchmarkowy indeks Stoxx Europe 600 zwyżkował o 0,52 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kontrakty na indeksy w USA są w przedziale od -0,84 proc. do +0,07 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Skrócony świąteczny tydzień na Wall Street rozpoczął się czwartą z kolei sesją ze wzrostami głównych indeksów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dow Jones Industrial na zamknięciu wzrósł o 0,45 proc. i wyniósł 49.799,83 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "S&P 500 na koniec dnia zyskał 0,66 proc. i wyniósł 7.349,16 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nasdaq Composite zwyżkował o 0,52 proc. do 25.017,284 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "aj/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 08:28",
+      "content_sha256": "ebca31b1d73c54ed3d66db74b544cad304bf538d0ccfc29d6168b690b9db90fb",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-22T08:00:40+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
+      "published_time": "08:28",
+      "published_at": "2026-12-22T08:28+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Na giełdach w Azji indeksy się wahają - z przewagą spadków.",
+          "Tracą spółki produkujące układy scalone, a inwestorzy przenoszą kapitał z sektora półprzewodników do innych branż.",
+          "Na giełdach w Azji indeksy się wahają, ale przeważają spadki."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "ebca31b1d73c54ed3d66db74b544cad304bf538d0ccfc29d6168b690b9db90fb"
+      }
+    },
+    {
+      "id": "f099ef5ab4db1082",
+      "title": "PKB Polski zwolni w 2027 r. do 2,7%, RPP podniesie stopy trzy razy do 4,50% – Grant Thornton",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/pkb-polski-zwolni-w-2027-r-do-27-rpp-podniesie-stopy-trzy-razy-do-450-grant",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: inflacj",
+          "Temat: PKB",
+          "Temat: RPP"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-22T08:00:40+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Dynamika PKB Polski spowolni w 2027 r. do 2,7 proc. z 3,8 proc. w br., a rząd przez napięty budżet nie będzie w stanie utrzymać programu CPN przez cały rok, co skutkować może 4-5 proc. inflacją, na co RPP zareaguje podwyżkami stóp o 75 pb. ze stopą referencyjną 4,50 proc. na koniec roku - ocenia główny ekonomista Grant Thornton Marcin Mrowiec."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Dziś pytanie brzmi: czy w 2027 r. wzrost będzie bliższy 3 proc. czy 2 proc.? Jak duże jest ryzyko, że wyniesie mniej niż 2 proc.? Konsensus rynkowy zakłada wzrost PKB o ok. 3 proc. rdr w 2027 r., a prognoza Grant Thornton wskazuje na 2,7 proc. Niewielka różnica między tymi liczbami przesłania istotne różnice w założeniach dotyczących struktury wzrostu gospodarczego\" - napisał w raporcie główny ekonomista Grant Thornton Marcin Mrowiec."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Względem rynkowego konsensusu, w drugiej połowie roku spodziewamy się silniejszego hamowania inwestycji, włącznie ze spadkiem ich dynamiki rdr do poziomów ujemnych. Sądzimy też, że wyższa inflacja mocniej wyhamuje realną konsumpcję gospodarstw domowych. Trwale słabszy złoty będzie natomiast wspierał eksport i ograniczał atrakcyjność importu, dzięki czemu eksport netto wniesie dodatni wkład we wzrost PKB\" - dodał."
+        },
+        {
+          "type": "paragraph",
+          "text": "Po silnym wzroście inwestycji w 2026 r., kiedy ich dynamika sięgnie 7,5 proc. rdr, w 2027 r. nastąpi w ocenie Mrowca ich wyhamowanie, a w drugiej połowie roku wręcz spadek w ujęciu rdr."
+        },
+        {
+          "type": "paragraph",
+          "text": "Do spowolnienia przyczynią się zakończenie finansowania z części dotacyjnej KPO, wysoka baza z 2026 r. i wygasanie impulsu z projektów z unijnych funduszy spójności."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Przedsiębiorstwa prywatne pozostaną ostrożne w podejmowaniu decyzji inwestycyjnych. Po zakończeniu obecnej fali projektów samorządy będą mniej skłonne rozpoczynać kolejne, a część z nich będzie miała ograniczone możliwości ich współfinansowania. Inwestycjom nie będzie też sprzyjać osłabienie koniunktury na rynku nieruchomości. Spowolnienie mogą częściowo złagodzić środki z części pożyczkowej KPO, funduszy polityki spójności i programu SAFE\" - napisano w raporcie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wsparciem dla inwestycję będą jednak nakłady na modernizację energetyki i transportu, przy czym nie wiadomo, jak szybko środki w tym obszarze zostaną uruchomione i w jakim stopniu wypełnią lukę inwestycyjną już w 2027 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prognoza inwestycji Grant Thornont na 2027 r. to: 5,6 proc. rdr w I kw., 3 proc. w II kw., -2 proc. w III kwartale i -4 proc. w IV kw., a średniorocznie +0,7 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "W 2027 r. konsumpcja prywatna pozostanie w ocenie Mrowca ważnym stabilizatorem koniunktury, choć dochody gospodarstw domowych będą rosły wolniej. Przyczynią się do tego wolniejszy wzrost wynagrodzeń w sektorze prywatnym, niewielkie podwyżki płac w sektorze publicznym oraz niska waloryzacja rent, emerytur i innych świadczeń społecznych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Przy dużej niepewności i słabnącym wzroście gospodarczym zatrudnienie w sektorze prywatnym będzie nadal spadać, a fundusz płac spowolni."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Konsumpcję będzie wspierać historycznie niskie bezrobocie, choć wobec niepewności i słabej koniunktury prawdopodobnie nieco wzrośnie. Gospodarstwa domowe odbudowały też oszczędności, które mogą pomóc utrzymać wydatki mimo wolniejszego wzrostu dochodów. W praktyce wiele zależy od nastrojów konsumentów, którym nie będą sprzyjały spowolnienie gospodarcze i rosnąca inflacja\" - napisano."
+        },
+        {
+          "type": "paragraph",
+          "text": "Główny ekonomista Grant Thornton prognozuje inflację na koniec 2027 r. na poziomie 5 proc., co skłonni na przestrzeni roku Radę Polityki Pieniężnej, razem ze słabszym złoty, do trzech podwyżek stóp proc. w 2027 r., po jednej na kwartał, począwszy od II kw., do 4,50 proc. na koniec orku."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prognoza CPI na 2027 r. zależy od tego, które ceny obejmie „mrożenie” przez regulatora."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Wiadomo już, że ceny gazu dla odbiorców detalicznych nie zmienią się, choć hurtowe ceny gazu w UE (TTF) wzrosły w 2026 r. o ponad 100 proc. Prawdopodobne jest też zamrożenie cen prądu. Nie wiadomo, jak długo potrwa program CPN. Przy obecnych cenach paliw oznacza on ponad 5 mld zł utraconych wpływów budżetowych na kwartał, czyli ponad 20 mld zł w skali roku. Wysokie deficyty oraz obniżki ratingów lub pogorszenie ich perspektyw utrudniają utrzymanie programu przez cały rok\" - ocenia Mrowiec."
+        },
+        {
+          "type": "paragraph",
+          "text": "W scenariuszu bazowym Mrowca program CPN potrwa do końca I kw. 2027, choć może zostać przedłużony do końca II kw. Po jego wygaśnięciu inflacja wróci do poziomu wynikającego z warunków gospodarczych."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"W październiku 2026 r. dynamika cen producentów (PPI) w Polsce zbliżyła się do 10 proc. rdr, a średnia dla UE przekroczyła ten poziom. Niska baza sprzyja dalszemu wzrostowi wskaźnika co najmniej do końca I kwartału 2027 r. Złoty wyraźnie osłabił się, zwłaszcza wobec chińskiego juana. Naszym zdaniem to osłabienie jest w dużej mierze trwałe, więc import z Chin będzie słabiej hamował wzrost cen niż w 2026\" - napisano w raporcie."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"W drugiej połowie roku ceny żywności będą rosły w tempie ponad 5 proc. rdr z przyczyn fundamentalnych i ze względu na niską bazę sprzed roku. Napięcia wokół Iranu i w dużej mierze skuteczna blokada cieśniny Ormuz nadal będą sprzyjać wysokim cenom energii i surowców. Prognozujemy, że inflacja CPI wyniesie ok. 4 proc. w pierwszej połowie roku i przekroczy 5 proc. na koniec 2027 r.\" - dodano."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zdaniem eksperta Grant Thornton prawdopodobnie trwałe osłabienie złotego będzie dodatkowym argumentem za podwyżkami stóp procentowych przez RPP."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Znaczenie będą miały także podnoszone stopy głównych banków centralnych, w tym EBC i Fedu. Podwyżki w Polsce prawdopodobnie rozpoczną się w II kwartale, a do końca 2027 r. stopa referencyjna NBP wzrośnie do 4,50 proc. (z 3,75 proc. obecnie - PAP)\" - napisano."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na osłabienie złotego mogą wpływać oceny agencji ratingowych i gołębia RPP."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Jesienią 2026 r. doszło do pierwszej obniżki ratingu Polski od wielu lat. Jeśli kolejny rząd nie podejmie działań na rzecz konsolidacji fiskalnej, inne agencje mogą również obniżyć rating. Zapewne dadzą nowemu rządowi trochę czasu i nie obniżą ratingów w 2027, to rynki będą to wyceniać na bieżąco (w tym w kursie PLN) i jeśli nowa konstelacja rządząca, która wyłoni się po wyborach w 2027, nie będzie rokowała jako ta, która na poważnie zajmie się finansami publicznymi – złoty będzie pod presją\" - ocenia Mrowiec."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dodaje, że RPP wydaje się niechętna podwyżkom stóp, a rosnąca różnica między poziomem stóp w Polsce a poziomem stóp na głównych rynkach będzie dodatkowo sprzyjać osłabieniu PLN."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zdaniem głównego ekonomisty Grant Thornton w 2027 r. kurs euro będzie się wahał w przedziale 4,50–4,80 zł, a w razie eskalacji sytuacji w Iranie lub na Ukrainie kurs może ponownie zbliżyć się do dotychczasowych szczytów, czyli ok. 4,90 zł za euro."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "tus/ gor/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 08:03",
+      "content_sha256": "e6e93e38842755ed2bf6ee338af6631865a72124b3a286a43653b62281801006",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-22T08:00:40+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
+      "published_time": "08:03",
+      "published_at": "2026-12-22T08:03+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Dynamika PKB Polski spowolni w 2027 r. do 2,7 proc. z 3,8 proc. w br., a rząd przez napięty budżet nie będzie w stanie utrzymać programu CPN przez cały rok, co skutkować może 4-5 proc. inflacją, na co RPP zareaguje podwyżkami stóp o 75 pb. ze stopą referencyjną 4,50 proc. na koniec roku - ocenia główny ekonomista Grant Thornton Marcin Mrowiec.",
+          "3 proc. rdr w 2027 r., a prognoza Grant Thornton wskazuje na 2,7 proc. Niewielka różnica między tymi liczbami przesłania istotne różnice w założeniach dotyczących struktury wzrostu gospodarczego\" - napisał w raporcie główny ekonomista Grant Thornton Marcin Mrowiec.",
+          "Główny ekonomista Grant Thornton prognozuje inflację na koniec 2027 r. na poziomie 5 proc., co skłonni na przestrzeni roku Radę Polityki Pieniężnej, razem ze słabszym złoty, do trzech podwyżek stóp proc. w 2027 r., po jednej na kwartał, począwszy od II kw., do 4,50 proc. na koniec orku."
+        ],
+        "interest_score": 57,
+        "impact_score": 40,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Prognozy lub oczekiwania",
+            "excerpt": "3 proc. rdr w 2027 r., a prognoza Grant Thornton wskazuje na 2,7 proc. Niewielka różnica między tymi liczbami przesłania istotne różnice w założeniach dotyczących struktury wzrostu gospodarczego\" - napisał w raporcie główny ekonomista Grant Thornton Marcin Mrowiec."
+          },
+          {
+            "factor": "Stopy procentowe lub regulacje",
+            "excerpt": "Dynamika PKB Polski spowolni w 2027 r. do 2,7 proc. z 3,8 proc. w br., a rząd przez napięty budżet nie będzie w stanie utrzymać programu CPN przez cały rok, co skutkować może 4-5 proc. inflacją, na co RPP zareaguje podwyżkami stóp o 75 pb. ze stopą referencyjną 4,50 proc. na koniec roku - ocenia główny ekonomista Grant Thornton Marcin Mrowiec."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "PKO BP",
+            "sections": [
+              "finanse",
+              "makro"
+            ],
+            "terms": [
+              "stop* procentow*",
+              "RPP",
+              "kredyt*",
+              "bank*",
+              "NBP"
+            ],
+            "reason": "Działalność bankowa; temat może dotyczyć kosztu finansowania, popytu na kredyt lub wyniku odsetkowego.",
+            "source": "https://www.pkobp.pl/o-banku",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "RPP"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "e6e93e38842755ed2bf6ee338af6631865a72124b3a286a43653b62281801006"
+      }
+    },
+    {
+      "id": "32b237430319197f",
+      "title": "Ceny miedzi w Londynie spadają – problemy z dostawami z Chile i Konga",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/ceny-miedzi-w-londynie-spadaja-problemy-z-dostawami-z-chile-i-konga",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "energia"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "energia": [
+          "Temat: miedzi"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-22T08:00:40+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Notowania miedzi na giełdzie metali LME w Londynie są blisko 12.000 USD za tonę. Inwestorzy oceniają problemy z dostawami metalu z Chile i Kongo - informują maklerzy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miedź w dostawach 3-miesięcznych na LME jest wyceniana niżej o 0,1 proc. - po 11.990,00 USD za tonę."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na Comex w Nowym Jorku miedź kosztuje 5,4810 USD za funt, niżej o 0,03 proc. Metal stracił w tym roku na Comex 4,4 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na giełdzie metali SFE w Szanghaju miedź jest wyceniana po 91.770 juanów za tonę, po zwyżce o 0,01 proc. i spadku od początku roku o 4,5 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inwestorzy oceniają sytuację w związku z problemami w dostawach miedzi na globalne rynki."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zamknięcie kopalni miedzi Los Bronces w Chile, która należy do koncernu Anglo American, spotęgowało na rynkach obawy dotyczące globalnej podaży metalu."
+        },
+        {
+          "type": "paragraph",
+          "text": "W weekend na 10 dni zamknięto Los Bronces - po problemach z wyciekami do ujęć wody pitnej w stolicy Chile - Santiago."
+        },
+        {
+          "type": "paragraph",
+          "text": "W innej kopalni miedzi w Chile - Andina - należącej do koncernu Codelco, również wstrzymano operacje, aby powstrzymać wyciek wody."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inwestorzy monitorują też sytuację w Demokratycznej Republice Konga, gdzie władze celne tymczasowo ograniczyły eksport miedzi przez 45 producentów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Analitycy wskazują, że wieloletni boom inwestycyjny sprawił, że Kongo stało się drugim co do wielkości producentem miedzi na świecie, ustępując jedynie Chile."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kraj ten jest też głównym producentem kobaltu - materiału do produkcji baterii, a miedź i kobalt są często wydobywane razem w kongijskich kopalniach."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na zakończenie poprzedniej sesji miedź na LME kosztowała 12.002,00 USD za tonę, wyżej o 46 USD."
+        },
+        {
+          "type": "paragraph",
+          "text": "15 grudnia miedź na LME na koniec notowań była wyceniana po 11.601,50 USD za tonę, najniżej od roku."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rekord z września na LME to 14.875,00 USD za tonę miedzi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Od początku 2026 r. cena miedzi na LME spadła o 3,4 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "aj/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 07:59",
+      "content_sha256": "7c367417dffdc4f18f101a685beae70285e0674fbc0dbc2111d6165e7e293656",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-22T08:00:40+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
+      "published_time": "07:59",
+      "published_at": "2026-12-22T07:59+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Notowania miedzi na giełdzie metali LME w Londynie są blisko 12.000 USD za tonę.",
+          "Inwestorzy oceniają problemy z dostawami metalu z Chile i Kongo - informują maklerzy.",
+          "W innej kopalni miedzi w Chile - Andina - należącej do koncernu Codelco, również wstrzymano operacje, aby powstrzymać wyciek wody."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "7c367417dffdc4f18f101a685beae70285e0674fbc0dbc2111d6165e7e293656"
+      }
+    },
+    {
+      "id": "7fc763925d9aa756",
+      "title": "Najważniejsze indeksy giełdowe w Azji",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/najwazniejsze-indeksy-gieldowe-w-azji",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-22T08:00:40+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Poniżej aktualne indeksy wybranych giełd w Azji:"
+        },
+        {
+          "type": "paragraph",
+          "text": "| | Kraj | Wartość (pkt.) | 1D (%) | 1W (%) | 1M (%) | 1Y (%) | YTD (%)"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Nikkei 225 | Japonia | 61013,60 | -0,69 | 4,84 | 8,11 | 21,05 | 21,20"
+        },
+        {
+          "type": "paragraph",
+          "text": "| SCI | Chiny | 3598,82 | -0,70 | -0,79 | 1,84 | -8,13 | -9,32"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Hang Seng | Hongkong | 22237,92 | 0,10 | 0,50 | -0,77 | -13,81 | -13,24"
+        },
+        {
+          "type": "paragraph",
+          "text": "| KOSPI | Korea Płd. | 5173,41 | -2,21 | 3,26 | 6,23 | 26,00 | 22,76"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Sensex | Indie | 82515,57 | -0,92 | -2,30 | -1,67 | -3,57 | -3,17"
+        },
+        {
+          "type": "paragraph",
+          "text": "Indeks Nikkei 225 zamyka się o 7.30 czasu polskiego, KOSPI o 7.05, Shanghai Composite Index o 8.00, Hang Seng o 09.00, a Sensex o 11.45."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "aj/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 07:57",
+      "content_sha256": "b18c47ad9671b9170253aa3330f1b1eaa9aa7fc5e22cabb6a52e44d20e073ae4",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-22T08:00:40+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
+      "published_time": "07:57",
+      "published_at": "2026-12-22T07:57+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Indeks Nikkei 225 zamyka się o 7.30 czasu polskiego, KOSPI o 7.05, Shanghai Composite Index o 8.00, Hang Seng o 09.00, a Sensex o 11.45.",
+          "To krótka informacja rynkowa; szczegóły i źródło danych sprawdzisz w pełnym tekście."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "b18c47ad9671b9170253aa3330f1b1eaa9aa7fc5e22cabb6a52e44d20e073ae4"
+      }
+    },
+    {
+      "id": "b94559e32509c12b",
+      "title": "Program CPN potrwa do stycznia/lutego 2027 r. – Masłowski, wiceminister energii",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/program-cpn-potrwa-do-stycznialutego-2027-r-maslowski-wiceminister-energii",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "energia"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "energia": [
+          "Temat: energi"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-22T08:00:40+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Program CPN potrwa do stycznia/lutego - poinformował w RMF FM, wiceminister energii Piotr Masłowski."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Jesteśmy za tym, by przedłużać CPN, chociażby po to, żeby nie wywoływać paniki na stacjach, chociażby do Trzech Króli. Myślę, że CPN potrwa do stycznia/lutego\" - powiedział."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rząd przywrócił od początku października do końca 2026 r. pakiet \"Ceny Paliwa Niżej\", tj. obniżył stawki VAT na paliwa z 23 proc. do 8 proc. oraz akcyzę do najniższego dopuszczalnego poziomu w UE, a także przywrócił ogłaszane przez ministra energii ceny maksymalne paliw na stacjach."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "map/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 07:56",
+      "content_sha256": "df9249be35d077e4186f2f38e27fcd570b242746abd33af3d2b36c79c683132f",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-22T08:00:40+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
+      "published_time": "07:56",
+      "published_at": "2026-12-22T07:56+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Program CPN potrwa do stycznia/lutego - poinformował w RMF FM, wiceminister energii Piotr Masłowski.",
+          "Myślę, że CPN potrwa do stycznia/lutego\" - powiedział.",
+          "Rząd przywrócił od początku października do końca 2026 r. pakiet \"Ceny Paliwa Niżej\", tj. obniżył stawki VAT na paliwa z 23 proc. do 8 proc. oraz akcyzę do najniższego dopuszczalnego poziomu w UE, a także przywrócił ogłaszane przez ministra energii ceny maksymalne paliw na stacjach."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [
+          {
+            "name": "Orlen",
+            "sections": [
+              "energia"
+            ],
+            "terms": [
+              "ropa",
+              "ropy",
+              "paliw*",
+              "gaz",
+              "gazu",
+              "energi*",
+              "offshore",
+              "wiatrow*"
+            ],
+            "reason": "Paliwa, gaz i energetyka, w tym morska energetyka wiatrowa.",
+            "source": "https://raportroczny.orlen.pl/sprawozdanie-z-dzialalnosci/nasza-dzialalnosc-w-2025-r/energy/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "paliw*",
+              "energi*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "df9249be35d077e4186f2f38e27fcd570b242746abd33af3d2b36c79c683132f"
+      }
+    },
+    {
+      "id": "bb9df19a22d4b496",
+      "title": "mWIG40 zbliża się do rekordów (nowa pozycja portfelowa)",
+      "url": "https://strefainwestorow.pl/blog/podsumowanie-sesji/mwig40-zbliza-sie-do-rekordow-nowa-pozycja-portfelowa",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-22T08:00:40+00:00",
+      "body": [
+        {
+          "type": "heading",
+          "text": "Pełna treść dostępna jest tylko dla płatnych abonentów StrefaInwestorow.pl."
+        },
+        {
+          "type": "heading",
+          "text": "Zarejestruj się Zaloguj się"
+        },
+        {
+          "type": "heading",
+          "text": "Trwa nabór do Strefy Inwestorów"
+        },
+        {
+          "type": "heading",
+          "text": "Rejestracja w serwisie Strefa Inwestorów odbywa się w ramach naborów. Ostatni przed wakacjami nabór do społeczności inwestorów trwać będzie tylko do niedzieli, 22 czerwca 2025 roku. Sprawdź szczegóły i dołącz już teraz."
+        },
+        {
+          "type": "heading",
+          "text": "Oto, co zyskujesz dołączając teraz do Strefy Inwestorów:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Komentarze giełdowe - omówienie sesji giełdowej - indeksy i wybrane spółki"
+        },
+        {
+          "type": "paragraph",
+          "text": "Podsumowanie tygodnia - komentarz weekendowy - zobacz przykładowy wpis"
+        },
+        {
+          "type": "paragraph",
+          "text": "Edukacyjny portfel inwestycyjny Strefy Inwestorów – praktyczne przykłady inwestowania w akcje, głównie z GPW w oparciu o analizę wykresów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Edukacyjny portfel \"Petard\" – praktyczne przykłady inwestowania w akcje spółek z GPW w oparciu o analizę fundamentalną."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Ewy Walkowiak \"W poszukiwaniu sygnałów\" - techniki DiNapoli'ego na GPW."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Tomasza Krynickiego \"Impuls i korekta\" - w poszukiwaniu okazji inwestycyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wpisy w blogu inwestorskim Rafała Irzyńskiego \"Fundamenty i Spekulacja\" - w poszukiwaniu okazji inwestycyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Podcast \"21% Rocznie EXTRA | Jak inwestować\" - cotygodniowe omówienie sytuacji wybranych spółek z polskiej giełdy w przystępnej formie audio."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pakiet Środy z Siłą Relatywną (SzSR) , a w nim:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wykład wideo \"Jak inwestować siłą relatywną?\""
+        },
+        {
+          "type": "paragraph",
+          "text": "21 stronicowy Raport PDF na temat strategii inwestowania siłą relatywną oraz jej skuteczności, zatytułowany \"Siła Relatywna – Prawda czy Złudzenie\" ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Co tydzień w środę komentarz w blogu opisujący sytuację rynkową okiem Siły Relatywnej, pozwalający prowadzić portfel z użyciem tej strategii inwestowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Artykuły edukacyjne - praktyczna wiedza w przystępnej formie, gotowa do zastosowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dostęp do bieżących dyskusji w gronie innych inwestorów giełdowych."
+        },
+        {
+          "type": "heading",
+          "text": "Bonusy:"
+        },
+        {
+          "type": "paragraph",
+          "text": "BONUS SPECJALNY ①: Miesięczny abonament w Sindicator.net - całkowicie bezpłatny dostęp do skanera rynku giełdowego na 1 miesiąc."
+        }
+      ],
+      "author": "Paweł Biedrzycki",
+      "published_display": "22.12.2026 07:56",
+      "content_sha256": "179c98fe28a36ec176e55e02b484ae6f88097c981a920bfe7285150c945a4bf1",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-22T08:00:40+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
+      "published_time": "07:56",
+      "published_at": "2026-12-22T07:56+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Edukacyjny portfel inwestycyjny Strefy Inwestorów – praktyczne przykłady inwestowania w akcje, głównie z GPW w oparciu o analizę wykresów.",
+          "Edukacyjny portfel \"Petard\" – praktyczne przykłady inwestowania w akcje spółek z GPW w oparciu o analizę fundamentalną.",
+          "21 stronicowy Raport PDF na temat strategii inwestowania siłą relatywną oraz jej skuteczności, zatytułowany \"Siła Relatywna – Prawda czy Złudzenie\" ."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "179c98fe28a36ec176e55e02b484ae6f88097c981a920bfe7285150c945a4bf1"
+      }
+    },
+    {
+      "id": "d0ba7e6084c4120b",
+      "title": "W 2060 r. osoby w wieku 60 lat i więcej będą stanowić 38,3% ludności Polski – GUS",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/w-2060-r-osoby-w-wieku-60-lat-i-wiecej-beda-stanowic-383-ludnosci-polski-gus",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-22T08:00:40+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Liczba osób w wieku 60 lat i więcej wzrośnie z 10,1 mln w 2025 r. do 11,9 mln w 2060 r., czyli o 18 proc. W 2060 r. seniorzy będą stanowić 38,3 proc. ogółu ludności Polski - wynika z prognozy Głównego Urzędu Statystycznego (GUS)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Według prognozy GUS w 2030 r. liczba osób starszych wyniesie 10,3 mln, czyli o 2,3 proc. więcej niż w 2025 r. W 2040 r. wzrośnie do 11,4 mln, a w 2050 r. osiągnie 12,4 mln, co oznacza wzrost o 23,4 proc. względem 2025 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Po 2050 r. liczba seniorów zacznie spadać i w 2060 r. wyniesie 11,9 mln."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zmieni się również struktura wiekowa populacji seniorów. W 2060 r. osoby w wieku 85 lat i więcej będą stanowiły 15,7 proc. osób starszych, co oznacza wzrost ich udziału o 7,3 pkt. proc. w porównaniu z 2025 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Z kolei udział osób w wieku 60–64 lata zmniejszy się do 15,1 proc., a osób w wieku 65–69 lat do 17,3 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na koniec 2025 r. liczba osób w wieku 60 lat i więcej wyniosła 10,1 mln i była o 0,8 proc. wyższa niż rok wcześniej."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "map/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 07:49",
+      "content_sha256": "91644909475beb381afbc940dc9b364d775dbb6760666de1c9e1551c63ea6072",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-22T08:00:40+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
+      "published_time": "07:49",
+      "published_at": "2026-12-22T07:49+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Liczba osób w wieku 60 lat i więcej wzrośnie z 10,1 mln w 2025 r. do 11,9 mln w 2060 r., czyli o 18 proc. W 2060 r. seniorzy będą stanowić 38,3 proc. ogółu ludności Polski - wynika z prognozy Głównego Urzędu Statystycznego (GUS).",
+          "Według prognozy GUS w 2030 r. liczba osób starszych wyniesie 10,3 mln, czyli o 2,3 proc. więcej niż w 2025 r. W 2040 r. wzrośnie do 11,4 mln, a w 2050 r. osiągnie 12,4 mln, co oznacza wzrost o 23,4 proc. względem 2025 r.",
+          "W 2060 r. osoby w wieku 85 lat i więcej będą stanowiły 15,7 proc. osób starszych, co oznacza wzrost ich udziału o 7,3 pkt. proc. w porównaniu z 2025 r."
+        ],
+        "interest_score": 61,
+        "impact_score": 44,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "Liczba osób w wieku 60 lat i więcej wzrośnie z 10,1 mln w 2025 r. do 11,9 mln w 2060 r., czyli o 18 proc. W 2060 r. seniorzy będą stanowić 38,3 proc. ogółu ludności Polski - wynika z prognozy Głównego Urzędu Statystycznego (GUS)."
+          },
+          {
+            "factor": "Prognozy lub oczekiwania",
+            "excerpt": "Liczba osób w wieku 60 lat i więcej wzrośnie z 10,1 mln w 2025 r. do 11,9 mln w 2060 r., czyli o 18 proc. W 2060 r. seniorzy będą stanowić 38,3 proc. ogółu ludności Polski - wynika z prognozy Głównego Urzędu Statystycznego (GUS)."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "91644909475beb381afbc940dc9b364d775dbb6760666de1c9e1551c63ea6072"
+      }
+    },
+    {
+      "id": "767bbf394e2b9917",
+      "title": "Ropa tanieje po 4 sesjach wzrostów – w centrum uwagi spotkanie USA-Izrael i cieśnina Ormuz",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/ropa-tanieje-po-4-sesjach-wzrostow-w-centrum-uwagi-spotkanie-usa-izrael-i",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "energia"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "energia": [
+          "Temat: ropa",
+          "Temat: ropy"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-22T08:00:40+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Ceny ropy na świecie spadają po dużym wzroście w czasie czterech poprzednich sesji. W centrum uwagi inwestorów jest ważne spotkanie na linii USA-Izrael oraz sytuacja w cieśninie Ormuz - podają maklerzy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Baryłka ropy West Texas Intermediate w dostawach na I jest na NYMEX w Nowym Jorku po 81,34 USD - niżej o 0,40 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Brent na ICE na II jest wyceniana po 90,21 USD za baryłkę, w dół o 0,44 proc. i po wzroście w ciągu poprzednich 4 sesji o prawie 9 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "W centrum uwagi inwestorów jest ważne spotkanie na linii USA-Izrael oraz sytuacja w cieśninie Ormuz, gdzie dochodzi do ataków na statki."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nowy premier Izraela Gadi Ajzenkot we wtorek spotka się na Florydzie z prezydentem USA Donaldem Trumpem i chce wypracować z nim wspólną strategię, określającą, czym jest zwycięstwo nad Iranem i w jaki sposób można je osiągnąć."
+        },
+        {
+          "type": "paragraph",
+          "text": "We wtorek Donald Trump przyjmie nowego izraelskiego premiera w swojej posiadłości Mar-a-Lago na Florydzie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Będzie to ich pierwsze osobiste spotkanie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent Trump zapewnił, że ma bardzo dobre stosunki z Ajzenkotem i będzie się z nim świetnie dogadywał."
+        },
+        {
+          "type": "paragraph",
+          "text": "Według izraelskich mediów Waszyngton wiąże ze zmianą rządu w Izraelu nadzieje na postęp w rozwiązywaniu konfliktów na Bliskim Wschodzie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Doradcy Donalda Trumpa upatrują w zmianie władzy w Izraelu szansy na przełom w kilku kluczowych kwestiach."
+        },
+        {
+          "type": "paragraph",
+          "text": "Skomplikowaną kwestią w rozmowach Donalda Trumpa z Ajzenkotem będzie prawdopodobnie Iran."
+        },
+        {
+          "type": "paragraph",
+          "text": "Obaj przywódcy chcą zapobiec zdobyciu przez Iran broni jądrowej, nie wiadomo jednak, czy obaj popierają kolejne ataki na ten kraj."
+        },
+        {
+          "type": "paragraph",
+          "text": "Według źródeł Kanału 12 w administracji amerykańskiej Donald Trump chce poznać stanowisko Ajzenkota, ponieważ jego poprzednik Benjamin Netanjahu podczas niemal każdej rozmowy z prezydentem opowiadał się za atakowaniem Iranu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jak zauważył z kolei dziennik \"Haarec\", Ajzenkot nie wydaje się spieszyć z rozpoczęciem kolejnej ofensywy przeciwko Iranowi i nie wyraża zainteresowania obaleniem tamtejszego reżimu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tymczasem prezydent USA Donald Trump oskarżył w poniedziałek Demokratów o danie \"certyfikatu nadziei\" Iranowi w związku z zablokowaniem corocznej ustawy obronnej NDAA."
+        },
+        {
+          "type": "paragraph",
+          "text": "Demokraci żądali zawarcia w ustawie blokady użycia środków na operacje ofensywne przeciwko Iranowi."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Iran sromotnie przegrywa i jest zdesperowany, by się poddać lub pójść na układ, a Demokraci dali mu właśnie +certyfikat nadziei+, blokując coroczną ustawę o autoryzacji środków na obronność\" - napisał Trump na własnej platformie społecznościowej Truth Social."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent USA ponownie zapewnił jednak, że Stany Zjednoczone wygrają wojnę, a Iran nie posiądzie broni jądrowej."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gracze z uwagą śledzą tymczasem sytuację w cieśninie Ormuz, gdzie dochodzi do ataków na statki."
+        },
+        {
+          "type": "paragraph",
+          "text": "Irańska państwowa agencja informacyjna IRNA podała, że 2 tankowce natknęły się na miny w cieśninie Ormuz, płynąc \"niezgodnie z przepisami\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wcześniej brytyjskie Biuro Operacji Handlowych na Morzu (UK Marine Trade Operations - UKMTO) zgłosiło atak na tankowiec 8 mil morskich na północ od Sohar w Omanie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Obszar ten wykorzystywany jest do przeładunku ropy pomiędzy statkami."
+        },
+        {
+          "type": "paragraph",
+          "text": "UKMTO podało, że pełny zakres szkód i wpływu ataku na tankowiec na środowisko na razie pozostaje nieznany."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ropa WTI od początku tego roku zyskała 41,7 proc., a Brent zdrożała o 48,3 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "aj/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 07:47",
+      "content_sha256": "6b322503dd7d678c22f5fe12b7b9d9e033e674718903e5810ff713f4d1070af2",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-22T08:00:40+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
+      "published_time": "07:47",
+      "published_at": "2026-12-22T07:47+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "W centrum uwagi inwestorów jest ważne spotkanie na linii USA-Izrael oraz sytuacja w cieśninie Ormuz - podają maklerzy.",
+          "Nowy premier Izraela Gadi Ajzenkot we wtorek spotka się na Florydzie z prezydentem USA Donaldem Trumpem i chce wypracować z nim wspólną strategię, określającą, czym jest zwycięstwo nad Iranem i w jaki sposób można je osiągnąć.",
+          "Ropa WTI od początku tego roku zyskała 41,7 proc., a Brent zdrożała o 48,3 proc."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [
+          {
+            "name": "Orlen",
+            "sections": [
+              "energia"
+            ],
+            "terms": [
+              "ropa",
+              "ropy",
+              "paliw*",
+              "gaz",
+              "gazu",
+              "energi*",
+              "offshore",
+              "wiatrow*"
+            ],
+            "reason": "Paliwa, gaz i energetyka, w tym morska energetyka wiatrowa.",
+            "source": "https://raportroczny.orlen.pl/sprawozdanie-z-dzialalnosci/nasza-dzialalnosc-w-2025-r/energy/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "ropa",
+              "ropy"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "6b322503dd7d678c22f5fe12b7b9d9e033e674718903e5810ff713f4d1070af2"
+      }
+    },
+    {
+      "id": "3161b400c52af95d",
+      "title": "Październik rekordowym miesiącem Cloud Technologies pod względem wartości sprzedanych danych",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/pazdziernik-rekordowym-miesiacem-cloud-technologies-pod-wzgledem-wartosci",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "technologie"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "technologie": [
+          "Temat: technologi"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-22T08:00:40+00:00",
+      "body": [
+        {
+          "type": "heading",
+          "text": "Komunikat od Cloud Technologies SA"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cloud Technologies, notowana na głównym rynku GPW spółka technologiczna działająca na globalnym rynku danych dla reklamy internetowej, zwiększyła w październiku 2026 r. sprzedaż danych do kluczowych klientów o 41% r/r. Październik był jednocześnie rekordowym miesiącem w historii Spółki pod względem wartości sprzedaży danych. Około 80% przychodów Cloud Technologies pochodzi z rynku USA."
+        },
+        {
+          "type": "paragraph",
+          "text": "- “W tym roku konsekwentnie notujemy wysokie, dwucyfrowe dynamiki miesięcznej sprzedaży danych. Październik potwierdza ten trend, a jednocześnie był najlepszym miesiącem w naszej historii pod względem wartości sprzedanych danych. Jestem przekonany, że szczyt sezonu, przypadający na końcówkę roku, będzie równie mocny, co pozwoli nam pochwalić się bardzo dobrymi wynikami za 4Q i cały 2026 rok. Wyższe niż pierwotnie zakładaliśmy tempo wzrostu naszego biznesu to jeden z istotnych czynników, jakie bierzemy pod uwagę podczas trwających obecnie prac nad aktualizacją Strategii 2026+” - mówi Piotr Prajsnar, prezes zarządu Cloud Technologies."
+        },
+        {
+          "type": "paragraph",
+          "text": "Przyjęta w lutym Strategia 2026+ Cloud Technologies zakłada dalszy rozwój sprzedaży danych przy utrzymaniu wysokiej rentowności biznesu. Jednym z kluczowych elementów strategii jest odejście od modelu white-label na rzecz sprzedaży danych pod własnymi markami, co ma zwiększać skalę biznesu, poprawiać ekonomię sprzedaży i rozszerzać rynek adresowalny."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na początku października Spółka poinformowała o przejęciu amerykańskiej marki TrueData. Cloud Technologies zamierza dalej przyspieszać wzrost zarówno poprzez partnerstwa i akwizycje, jaki organicznie poprzez rozwijanie kanałów sprzedaży. Jednym z nowych motorów wzrostu jest także produkt Data Curation, który łączy sprzedaż danych ze sprzedażą mediów, otwierając Spółce dostęp do nowej kategorii klientów, w tym globalnych agencji reklamowych. Produkt Data Curation stanowi nowy obszar sprzedaży rozwijany w ramach Strategii 2026+, a jego wzrost jest niezależny od pozostałej działalności Spółki."
+        },
+        {
+          "type": "paragraph",
+          "text": "Realizacja Strategii 2026+ może przyczynić się do wzrostu sprzedaży danych* przez Cloud Technologies do poziomu 16 - 18 mln USD w 2026 roku oraz 18 - 24 mln USD w 2027 roku przy utrzymaniu wysokiej rentowności biznesu. Wyniki finansowe osiągnięte przez Spółkę w pierwszych trzech kwartałach 2026 roku wskazują na szybszą trajektorię wzrostu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Strategia zakłada także kontynuację redystrybucji kapitału do akcjonariuszy poprzez politykę dywidendową (ok. 20% oczyszczonego wyniku EBITDA za dany rok) oraz skup akcji własnych (250.000 sztuk akcji własnych)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dodatkowo, przyjęty w czerwcu br. program motywacyjny dla wybranych kluczowych członków zespołu zakłada możliwość objęcia akcji Spółki pod warunkiem osiągnięcia przez Cloud Technologies skonsolidowanych przychodów ze sprzedaży za lata 2026–2028 w łącznej wysokości co najmniej 60 mln USD."
+        },
+        {
+          "type": "paragraph",
+          "text": "Raportowany przez Spółkę co miesiąc wskaźnik dynamiki sprzedaży danych obejmuje sprzedaż danych do kluczowych klientów Cloud Technologies i jest wyrażony w USD. Natomiast w raportach okresowych Spółka prezentuje dane w PLN, a zatem na raportowane dynamiki wpływ mają różnice kursowe. Zaraportowana wartość miesięcznej sprzedaży danych ma charakter szacunkowy i może ulec zmianie po otrzymaniu kompletu raportów sprzedażowych oraz zakończeniu procesu zamknięcia danych sprzedażowych za październik 2026 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "*Przedstawione w niniejszym dokumencie wartości przychodów stanowią cel postawiony przez Zarząd Spółki w związku z wdrożeniem i realizacją zaprezentowanych planów rozwoju. Założenia te nie stanowią prognozy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Grupa Cloud Technologies jest jednym z największych dostawców danych do targetowania reklamy internetowej na świecie, a jej dane zasilają kampanie największych globalnych marek. Firma została założona w 2011 roku, ma siedzibę w Warszawie, a centrum operacyjne znajduje się w Londynie, gdzie działa spółka zależna OnAudience. W marcu 2024 r. OnAudience dołączyła do programu partnerskiego amerykańskiego giganta finansowo-technologicznego Mastercard, a w marcu 2025 wprowadziła na rynek narzędzie Audience Intelligence, które w kilka sekund przekształca briefy w ultra-precyzyjne grupy odbiorców. Wykorzystując modele językowe oparte na sztucznej inteligencji (LLMs) innowacyjne rozwiązanie tworzy niestandardowe segmenty z precyzją i jakością niedostępną dla człowieka, skracając czas potrzebny na budowanie grup odbiorców z dni lub godzin do zaledwie kilku sekund."
+        },
+        {
+          "type": "paragraph",
+          "text": "Notowana na głównym parkiecie GPW Cloud Technologies wykorzystując własną technologię stworzyła chmurę danych, która zawiera informacje o 5 mld użytkowników z ponad 200 rynków na całym świecie. Grupa Cloud Technologies dystrybuuje dane na platformach do emisji reklam internetowych, z których korzystają domy mediowe i agencje reklamowe na całym świecie, przy czym największy udział w przychodach ma rynek USA."
+        },
+        {
+          "type": "paragraph",
+          "text": "Grupa Cloud Technologies pozyskuje surowe dane, przetwarza je i monetyzuje w oparciu o własną technologię. Kontrola nad całym tym procesem sprawia, że model biznesowy spółki cechuje się wysoką rentownością i skalowalnością."
+        },
+        {
+          "type": "paragraph",
+          "text": "Źródło: Cloud Technologies SA"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 07:39",
+      "content_sha256": "eaaac91613678b808e636fe09340d020b43335d8689c4db2c95459ae16589857",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-22T08:00:40+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
+      "published_time": "07:39",
+      "published_at": "2026-12-22T07:39+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Cloud Technologies, notowana na głównym rynku GPW spółka technologiczna działająca na globalnym rynku danych dla reklamy internetowej, zwiększyła w październiku 2026 r. sprzedaż danych do kluczowych klientów o 41% r/r. Październik był jednocześnie rekordowym miesiącem w historii Spółki pod względem wartości sprzedaży danych.",
+          "Październik potwierdza ten trend, a jednocześnie był najlepszym miesiącem w naszej historii pod względem wartości sprzedanych danych.",
+          "Przyjęta w lutym Strategia 2026+ Cloud Technologies zakłada dalszy rozwój sprzedaży danych przy utrzymaniu wysokiej rentowności biznesu."
+        ],
+        "interest_score": 65,
+        "impact_score": 48,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "Około 80% przychodów Cloud Technologies pochodzi z rynku USA."
+          },
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "Cloud Technologies, notowana na głównym rynku GPW spółka technologiczna działająca na globalnym rynku danych dla reklamy internetowej, zwiększyła w październiku 2026 r. sprzedaż danych do kluczowych klientów o 41% r/r. Październik był jednocześnie rekordowym miesiącem w historii Spółki pod względem wartości sprzedaży danych."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "eaaac91613678b808e636fe09340d020b43335d8689c4db2c95459ae16589857"
+      }
+    },
+    {
+      "id": "1ea981cda2611c02",
+      "title": "Liczba nowo zarejestrowanych w Polsce samochodów w XI wzrosła o 14,1% rdr - ACEA",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/liczba-nowo-zarejestrowanych-w-polsce-samochodow-w-xi-wzrosla-o-141-rdr-acea",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-22T08:00:40+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Liczba nowo zarejestrowanych samochodów osobowych w listopadzie w Polsce wyniosła 55.955 sztuk, tj. wzrosła o 14,1 proc. rdr - wynika z szacunków europejskiego stowarzyszenia producentów motoryzacyjnych ACEA."
+        },
+        {
+          "type": "paragraph",
+          "text": "ACEA w swoich statystykach dotyczących polskiego rynku uwzględnia samochody osobowe oraz minibusy. Od stycznia 2023 r. w statystykach ACEA podawane są pojazdy na baterie, hybrydowe, benzynowe i diesle."
+        },
+        {
+          "type": "paragraph",
+          "text": "Od początku roku w Polsce zarejestrowano 582.370 pojazdów, o 10,0 proc. więcej rdr."
+        },
+        {
+          "type": "paragraph",
+          "text": "W całej UE liczba rejestracji w listopadzie wzrosła o 7,8 proc. rdr do 956.606 sztuk, a od początku roku wzrosła o 5,6 proc. do 10.411.358."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "map/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 07:37",
+      "content_sha256": "98c4dd6ae5cdf0c36458bd7fdafbbea0185dd1f5c436946fe32ecdb7df933708",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-22T08:00:40+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
+      "published_time": "07:37",
+      "published_at": "2026-12-22T07:37+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Liczba nowo zarejestrowanych samochodów osobowych w listopadzie w Polsce wyniosła 55.955 sztuk, tj. wzrosła o 14,1 proc. rdr - wynika z szacunków europejskiego stowarzyszenia producentów motoryzacyjnych ACEA.",
+          "Od stycznia 2023 r. w statystykach ACEA podawane są pojazdy na baterie, hybrydowe, benzynowe i diesle.",
+          "W całej UE liczba rejestracji w listopadzie wzrosła o 7,8 proc. rdr do 956.606 sztuk, a od początku roku wzrosła o 5,6 proc. do 10.411.358."
+        ],
+        "interest_score": 61,
+        "impact_score": 44,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "Liczba nowo zarejestrowanych samochodów osobowych w listopadzie w Polsce wyniosła 55.955 sztuk, tj. wzrosła o 14,1 proc. rdr - wynika z szacunków europejskiego stowarzyszenia producentów motoryzacyjnych ACEA."
+          },
+          {
+            "factor": "Prognozy lub oczekiwania",
+            "excerpt": "Liczba nowo zarejestrowanych samochodów osobowych w listopadzie w Polsce wyniosła 55.955 sztuk, tj. wzrosła o 14,1 proc. rdr - wynika z szacunków europejskiego stowarzyszenia producentów motoryzacyjnych ACEA."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "98c4dd6ae5cdf0c36458bd7fdafbbea0185dd1f5c436946fe32ecdb7df933708"
+      }
+    },
+    {
+      "id": "56460a3db1009c46",
+      "title": "Ceny uprawnień do emisji CO2 spadły w listopadzie o 5,5% – KOBiZE",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/ceny-uprawnien-do-emisji-co2-spadly-w-listopadzie-o-55-kobize",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-22T08:00:40+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Ceny uprawnień do emisji CO2 (EUA) na rynku wtórnym ICE/EEX spadły w listopadzie 2026 r. o 5,5 proc., do 83,97 euro z 88,86 euro na koniec października – wynika z raportu Krajowego Ośrodka Bilansowania i Zarządzania Emisjami (KOBiZE)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Listopad charakteryzował się dużą zmiennością notowań uprawnień EUA. W trakcie miesiąca ich ceny spadły z około 90 euro do 81 euro, po czym odrobiły część strat, osiągając pod koniec miesiąca około 85 euro."
+        },
+        {
+          "type": "paragraph",
+          "text": "Według KOBiZE do spadków cen mogło przyczynić się m.in. porozumienie Rady UE i Parlamentu Europejskiego dotyczące zwiększenia puli bezpłatnych uprawnień dla przemysłu o około 121 mln do 2030 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Presję na ceny wywierały również spadki cen gazu ziemnego i energii elektrycznej, ograniczające opłacalność produkcji energii z węgla, a także pogorszenie nastrojów na światowych rynkach finansowych, skłaniające inwestorów spekulacyjnych do zamykania pozycji."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wśród czynników sprzyjających wzrostowi cen KOBiZE wymienił postępy w negocjacjach dotyczących połączenia unijnego systemu handlu emisjami EU ETS z brytyjskim UK ETS, zmiany zasad funkcjonowania rezerwy stabilności rynkowej (MSR) oraz prognozy ochłodzenia w Europie, mogącego zwiększyć zapotrzebowanie na energię."
+        },
+        {
+          "type": "paragraph",
+          "text": "Średnia ważona cena uprawnień EUA w listopadzie wyniosła 86,15 euro. Łączny wolumen obrotów na rynku wtórnym ICE i EEX osiągnął około 61 mln uprawnień. Różnica między najwyższą a najniższą ceną w miesiącu wyniosła 9,1 euro, a wskaźnik zmienności cen, mierzony odchyleniem standardowym, sięgnął 3,54 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "map/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 07:30",
+      "content_sha256": "66d7d8e09728083ab49b8a23231b6054fb49065026db536aa9ccd405e8a39b96",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-22T08:00:40+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
+      "published_time": "07:30",
+      "published_at": "2026-12-22T07:30+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Ceny uprawnień do emisji CO2 (EUA) na rynku wtórnym ICE/EEX spadły w listopadzie 2026 r. o 5,5 proc., do 83,97 euro z 88,86 euro na koniec października – wynika z raportu Krajowego Ośrodka Bilansowania i Zarządzania Emisjami (KOBiZE).",
+          "W trakcie miesiąca ich ceny spadły z około 90 euro do 81 euro, po czym odrobiły część strat, osiągając pod koniec miesiąca około 85 euro.",
+          "Wśród czynników sprzyjających wzrostowi cen KOBiZE wymienił postępy w negocjacjach dotyczących połączenia unijnego systemu handlu emisjami EU ETS z brytyjskim UK ETS, zmiany zasad funkcjonowania rezerwy stabilności rynkowej (MSR) oraz prognozy ochłodzenia w Europie, mogącego zwiększyć zapotrzebowanie na energię."
+        ],
+        "interest_score": 67,
+        "impact_score": 52,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "Ceny uprawnień do emisji CO2 (EUA) na rynku wtórnym ICE/EEX spadły w listopadzie 2026 r. o 5,5 proc., do 83,97 euro z 88,86 euro na koniec października – wynika z raportu Krajowego Ośrodka Bilansowania i Zarządzania Emisjami (KOBiZE)."
+          },
+          {
+            "factor": "Zmiana kapitału lub wypłaty",
+            "excerpt": "Ceny uprawnień do emisji CO2 (EUA) na rynku wtórnym ICE/EEX spadły w listopadzie 2026 r. o 5,5 proc., do 83,97 euro z 88,86 euro na koniec października – wynika z raportu Krajowego Ośrodka Bilansowania i Zarządzania Emisjami (KOBiZE)."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "66d7d8e09728083ab49b8a23231b6054fb49065026db536aa9ccd405e8a39b96"
+      }
+    },
+    {
+      "id": "0f4f4e3ba047b0c9",
+      "title": "Krajowe banki zwiększyły zaangażowanie w dług Skarbu Państwa o 135,7 mld zł od początku 2026 r. - MF",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/krajowe-banki-zwiekszyly-zaangazowanie-w-dlug-skarbu-panstwa-o-1357-mld-zl-od",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro",
+        "finanse"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: NBP"
+        ],
+        "finanse": [
+          "Temat: bank"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-22T08:00:40+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Zadłużenie krajowe Skarbu Państwa w posiadaniu krajowego sektora bankowego wzrosło od początku 2026 r. o 135,7 mld zł, w tym w posiadaniu NBP spadło o 11,6 mld zł - wynika z danych Ministerstwa Finansów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Według stanu na koniec października krajowe banki komercyjne były w posiadaniu 46,0 proc. zadłużenia, a NBP 2,3 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "W tym samym okresie zadłużenie krajowe SP w posiadaniu krajowego sektora pozabankowego wzrosło o 112,5 mld zł, a w posiadaniu inwestorów zagranicznych o 47,3 mld zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "Krajowy sektor pozabankowy skupia 39,7 proc. zadłużenia, a nierezydenci 12,0 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "map/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 07:25",
+      "content_sha256": "7ca9ebc79cb74454f8da4ec63e7b1347491869eeb8c8782e9898ee7f3e8f3a6f",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-22T08:00:40+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
+      "published_time": "07:25",
+      "published_at": "2026-12-22T07:25+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Zadłużenie krajowe Skarbu Państwa w posiadaniu krajowego sektora bankowego wzrosło od początku 2026 r. o 135,7 mld zł, w tym w posiadaniu NBP spadło o 11,6 mld zł - wynika z danych Ministerstwa Finansów.",
+          "Według stanu na koniec października krajowe banki komercyjne były w posiadaniu 46,0 proc. zadłużenia, a NBP 2,3 proc.",
+          "W tym samym okresie zadłużenie krajowe SP w posiadaniu krajowego sektora pozabankowego wzrosło o 112,5 mld zł, a w posiadaniu inwestorów zagranicznych o 47,3 mld zł."
+        ],
+        "interest_score": 69,
+        "impact_score": 54,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "Zadłużenie krajowe Skarbu Państwa w posiadaniu krajowego sektora bankowego wzrosło od początku 2026 r. o 135,7 mld zł, w tym w posiadaniu NBP spadło o 11,6 mld zł - wynika z danych Ministerstwa Finansów."
+          },
+          {
+            "factor": "Ryzyko operacyjne lub finansowe",
+            "excerpt": "Zadłużenie krajowe Skarbu Państwa w posiadaniu krajowego sektora bankowego wzrosło od początku 2026 r. o 135,7 mld zł, w tym w posiadaniu NBP spadło o 11,6 mld zł - wynika z danych Ministerstwa Finansów."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "PKO BP",
+            "sections": [
+              "finanse",
+              "makro"
+            ],
+            "terms": [
+              "stop* procentow*",
+              "RPP",
+              "kredyt*",
+              "bank*",
+              "NBP"
+            ],
+            "reason": "Działalność bankowa; temat może dotyczyć kosztu finansowania, popytu na kredyt lub wyniku odsetkowego.",
+            "source": "https://www.pkobp.pl/o-banku",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "bank*",
+              "NBP"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "7ca9ebc79cb74454f8da4ec63e7b1347491869eeb8c8782e9898ee7f3e8f3a6f"
+      }
+    },
+    {
+      "id": "d2d08ec84349b244",
+      "title": "Zadłużenie Skarbu Państwa z tytułu pożyczek z UE wzrosło w październiku o 3,84 mld euro do 33,386 mld euro – MF",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/zadluzenie-skarbu-panstwa-z-tytulu-pozyczek-z-ue-wzroslo-w-pazdzierniku-o-384",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-22T08:00:40+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Zadłużenie SP z tytułu pożyczek z UE wzrosło w październiku o 3,84 mld euro do 33,386 mld euro - podał resort finansów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pożyczki z UE dotyczą instrumentu SURE oraz KPO."
+        },
+        {
+          "type": "paragraph",
+          "text": "Instrument SURE zakończony został w grudniu 2022 roku, a Polska zaciągnęła z tego tytułu 11,236 mld euro."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "map/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 07:20",
+      "content_sha256": "354868c5270abd239653a136384b0036b3ad6751126dc1751d7a02aa25507192",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-22T08:00:40+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
+      "published_time": "07:20",
+      "published_at": "2026-12-22T07:20+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Zadłużenie SP z tytułu pożyczek z UE wzrosło w październiku o 3,84 mld euro do 33,386 mld euro - podał resort finansów.",
+          "Pożyczki z UE dotyczą instrumentu SURE oraz KPO.",
+          "Instrument SURE zakończony został w grudniu 2022 roku, a Polska zaciągnęła z tego tytułu 11,236 mld euro."
+        ],
+        "interest_score": 51,
+        "impact_score": 32,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Ryzyko operacyjne lub finansowe",
+            "excerpt": "Zadłużenie SP z tytułu pożyczek z UE wzrosło w październiku o 3,84 mld euro do 33,386 mld euro - podał resort finansów."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "354868c5270abd239653a136384b0036b3ad6751126dc1751d7a02aa25507192"
+      }
+    },
+    {
+      "id": "dc05305a5b323537",
+      "title": "Przewidywane najważniejsze wydarzenia gospodarcze 2026-12-22",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/przewidywane-najwazniejsze-wydarzenia-gospodarcze-2026-12-22",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [
+        "Orlen"
+      ],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-22T08:00:40+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Przewidywane najważniejsze wydarzenia gospodarcze 2026-12-22"
+        },
+        {
+          "type": "heading",
+          "text": "WTOREK, 22 GRUDNIA"
+        },
+        {
+          "type": "paragraph",
+          "text": "10:00 - MAP - Konferencja prasowa"
+        },
+        {
+          "type": "paragraph",
+          "text": "Briefing prasowy z udziałem ministra aktywów państwowych Wojciecha Balczuna, prezes zarządu Poczty Polskiej S.A. Magdaleny Gaj oraz prezesa zarządu ORLEN S.A. Ireneusza Fąfary."
+        },
+        {
+          "type": "paragraph",
+          "text": "UWAGA: Przedstawione zapowiedzi odzwierciedlają stan wiedzy na dzień ich publikacji i są codziennie aktualizowane. Zapowiedzi powstają na podstawie oficjalnych informacji przesłanych do PAP przez zainteresowane instytucje lub publicznych wypowiedzi ich przedstawicieli. Zapowiedzi nie należy traktować, jako zaproszenia."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 07:03",
+      "content_sha256": "721c1ad048d7408b6f0db337fdd268202266fd333f9507419392117605348c50",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-22T08:00:40+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
+      "published_time": "07:03",
+      "published_at": "2026-12-22T07:03+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Briefing prasowy z udziałem ministra aktywów państwowych Wojciecha Balczuna, prezes zarządu Poczty Polskiej S.A. Magdaleny Gaj oraz prezesa zarządu ORLEN S.A. Ireneusza Fąfary.",
+          "UWAGA: Przedstawione zapowiedzi odzwierciedlają stan wiedzy na dzień ich publikacji i są codziennie aktualizowane.",
+          "Zapowiedzi powstają na podstawie oficjalnych informacji przesłanych do PAP przez zainteresowane instytucje lub publicznych wypowiedzi ich przedstawicieli."
+        ],
+        "interest_score": 33,
+        "impact_score": 20,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [
+          {
+            "name": "Orlen",
+            "sections": [
+              "energia"
+            ],
+            "terms": [
+              "ropa",
+              "ropy",
+              "paliw*",
+              "gaz",
+              "gazu",
+              "energi*",
+              "offshore",
+              "wiatrow*"
+            ],
+            "reason": "Paliwa, gaz i energetyka, w tym morska energetyka wiatrowa.",
+            "source": "https://raportroczny.orlen.pl/sprawozdanie-z-dzialalnosci/nasza-dzialalnosc-w-2025-r/energy/",
+            "relation": "Wymieniona w tekście",
+            "matched_topics": [],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "721c1ad048d7408b6f0db337fdd268202266fd333f9507419392117605348c50"
+      }
+    },
+    {
+      "id": "c9d9431a93f52325",
+      "title": "Kalendarium rynku kapitałowego GPW 2026-12-22",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/kalendarium-rynku-kapitalowego-gpw-2026-12-22",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [
+        "AmRest",
+        "CD PROJEKT",
+        "Grupa Azoty"
+      ],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-22T08:00:40+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Kalendarium rynku kapitałowego GPW 2026-12-22"
+        },
+        {
+          "type": "heading",
+          "text": "WTOREK, 22 GRUDNIA"
+        },
+        {
+          "type": "paragraph",
+          "text": "11:00 - ASSECOPOL - Nadzwyczajne walne zgromadzenie"
+        },
+        {
+          "type": "paragraph",
+          "text": "W sprawie utworzenia programu motywacyjnego, przyjęcia polityki równowagi płci."
+        },
+        {
+          "type": "paragraph",
+          "text": "11:00 - ELKOP - Nadzwyczajne walne zgromadzenie"
+        },
+        {
+          "type": "paragraph",
+          "text": "W sprawie umorzenia części akcji, zmian w statucie."
+        },
+        {
+          "type": "paragraph",
+          "text": "11:00 - GRUPAAZOTY - Nadzwyczajne walne zgromadzenie"
+        },
+        {
+          "type": "paragraph",
+          "text": "W sprawie zgody na objęcie akcji spółki Grupa Azoty Zakłady Chemiczne POLICE SA."
+        },
+        {
+          "type": "paragraph",
+          "text": "15:00 - DBENERGY - Zwyczajne walne zgromadzenie"
+        },
+        {
+          "type": "paragraph",
+          "text": "- AMREST - Dzień wypłaty dywidendy"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dywidenda w wysokości 0,07 euro brutto na akcję."
+        },
+        {
+          "type": "paragraph",
+          "text": "- CDPROJEKT - Dzień dywidendy"
+        },
+        {
+          "type": "paragraph",
+          "text": "Zaliczka dywidendy w wysokości 1,20 PLN na akcję."
+        },
+        {
+          "type": "paragraph",
+          "text": "- HELIO - Dzień wypłaty dywidendy"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dywidenda w wysokości 2,50 PLN na akcję."
+        },
+        {
+          "type": "heading",
+          "text": "ŚRODA, 23 GRUDNIA"
+        },
+        {
+          "type": "paragraph",
+          "text": "09:00 - MOSTALPLC - Nadzwyczajne walne zgromadzenie"
+        },
+        {
+          "type": "paragraph",
+          "text": "W sprawie zmiany statutu."
+        },
+        {
+          "type": "paragraph",
+          "text": "12:00 - COMPERIA - Nadzwyczajne walne zgromadzenie"
+        },
+        {
+          "type": "paragraph",
+          "text": "W sprawie wyboru członków rady nadzorczej."
+        },
+        {
+          "type": "paragraph",
+          "text": "- VOTUM - Dzień wypłaty dywidendy"
+        },
+        {
+          "type": "paragraph",
+          "text": "Druga zaliczka na poczet dywidendy w wysokości 1,50 PLN na akcję."
+        },
+        {
+          "type": "heading",
+          "text": "PONIEDZIAŁEK, 28 GRUDNIA"
+        },
+        {
+          "type": "paragraph",
+          "text": "- TEXT - Dzień dywidendy"
+        },
+        {
+          "type": "paragraph",
+          "text": "Zaliczka na poczet dywidendy w wysokości 1,21 PLN na akcję."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 07:03",
+      "content_sha256": "63a3a3d01cb3963b068316766bfdff5dc87bb63e110378d2b3bca8a2c311d647",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-22T08:00:40+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
+      "published_time": "07:03",
+      "published_at": "2026-12-22T07:03+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "W sprawie zgody na objęcie akcji spółki Grupa Azoty Zakłady Chemiczne POLICE SA.",
+          "Dywidenda w wysokości 0,07 euro brutto na akcję.",
+          "Druga zaliczka na poczet dywidendy w wysokości 1,50 PLN na akcję."
+        ],
+        "interest_score": 33,
+        "impact_score": 20,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [
+          {
+            "name": "CD PROJEKT",
+            "sections": [
+              "technologie"
+            ],
+            "terms": [
+              "gaming*",
+              "gry",
+              "gier",
+              "premier*",
+              "Wiedźmin",
+              "Cyberpunk",
+              "Steam"
+            ],
+            "reason": "Produkcja i sprzedaż gier — związek z premierami, sprzedażą i warunkami rynku gamingowego.",
+            "source": "https://www.cdprojekt.com/pl/grupa-kapitalowa/",
+            "relation": "Wymieniona w tekście",
+            "matched_topics": [],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "63a3a3d01cb3963b068316766bfdff5dc87bb63e110378d2b3bca8a2c311d647"
+      }
+    },
+    {
+      "id": "436e8c305372c6dc",
+      "title": "Rentowności obligacji wybranych państw (tabela)",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/rentownosci-obligacji-wybranych-panstw-tabela",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro",
+        "przemysl"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: rentowności",
+          "Temat: obligacj"
+        ],
+        "przemysl": [
+          "Temat: kolej"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-22T08:00:40+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Poniżej zestawienie rentowności obligacji wybranych państw. W tabeli kolejno rentowność aktualna, rentowność dzień wcześniej, pięć dni wcześniej, miesiąc wcześniej, trzy miesiące wcześniej i dwanaście miesięcy wcześniej (w proc.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "| | Obligacje | Rentowności | | | | |"
+        },
+        {
+          "type": "heading",
+          "text": "| | | 22.12.2026 | 1D | 5D | 1M | 3M | 12M"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Polska | 2-letnie | 4,58 | 4,62 | 4,47 | 4,82 | 4,70 | 3,93"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Polska | 5-letnie | 5,40 | 5,41 | 5,33 | 5,72 | 5,78 | 4,65"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Polska | 10-letnie | 6,02 | 6,04 | 5,95 | 6,25 | 6,19 | 5,21"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Węgry | 3-letnie | 5,45 | 5,45 | 5,39 | 5,48 | 5,71 | 6,23"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Węgry | 5-letnie | 5,36 | 5,36 | 5,28 | 5,52 | 5,79 | 6,40"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Węgry | 10-letnie | 5,33 | 5,33 | 5,25 | 5,50 | 5,71 | 6,80"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Czechy | 2-letnie | 4,33 | 4,34 | 4,32 | 4,32 | 4,16 | 3,77"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Czechy | 5-letnie | 4,62 | 4,63 | 4,60 | 4,72 | 4,59 | 4,17"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Czechy | 10-letnie | 5,23 | 5,23 | 5,18 | 5,28 | 5,30 | 4,67"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Turcja | 2-letnie | 38,23 | 38,17 | 38,03 | 36,36 | 36,57 | 34,54"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Turcja | 5-letnie | 36,30 | 36,25 | 36,26 | 36,09 | 35,46 | 31,52"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Turcja | 10-letnie | 34,57 | 34,59 | 34,47 | 33,49 | 32,37 | 28,21"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Irlandia | 2-letnie | 3,03 | 3,00 | 2,97 | 3,06 | 3,12 | 2,10"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Irlandia | 5-letnie | 3,02 | 2,99 | 2,93 | 3,14 | 3,28 | 2,54"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Irlandia | 10-letnie | 3,32 | 3,29 | 3,20 | 3,43 | 3,55 | 3,07"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Włochy | 2-letnie | 3,34 | 3,31 | 3,27 | 3,48 | 3,43 | 2,27"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Włochy | 5-letnie | 3,71 | 3,68 | 3,63 | 3,93 | 3,83 | 2,89"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Włochy | 10-letnie | 4,21 | 4,19 | 4,12 | 4,40 | 4,34 | 3,59"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Portugalia | 2-letnie | 3,01 | 3,00 | 2,96 | 3,10 | 3,23 | 2,11"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Portugalia | 5-letnie | 3,20 | 3,18 | 3,13 | 3,37 | 3,44 | 2,53"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Portugalia | 10-letnie | 3,61 | 3,59 | 3,52 | 3,77 | 3,82 | 3,19"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Hiszpania | 2-letnie | 3,14 | 3,11 | 3,06 | 3,16 | 3,25 | 2,32"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Hiszpania | 5-letnie | 3,28 | 3,25 | 3,20 | 3,43 | 3,48 | 2,68"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Hiszpania | 10-letnie | 3,75 | 3,72 | 3,65 | 3,91 | 3,91 | 3,33"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Niemcy | 2-letnie | 3,02 | 3,01 | 2,96 | 3,06 | 3,21 | 2,15"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Niemcy | 5-letnie | 3,03 | 3,00 | 2,94 | 3,13 | 3,29 | 2,49"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Niemcy | 10-letnie | 3,20 | 3,18 | 3,09 | 3,30 | 3,46 | 2,90"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Francja | 2-letnie | 3,45 | 3,43 | 3,40 | 3,58 | 3,47 | 2,35"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Francja | 5-letnie | 3,96 | 3,92 | 3,86 | 4,30 | 3,93 | 2,90"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Francja | 10-letnie | 4,57 | 4,52 | 4,41 | 4,88 | 4,47 | 3,61"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Wielka Brytania | 2-letnie | 4,66 | 4,66 | 4,70 | 4,86 | 4,75 | 3,75"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Wielka Brytania | 5-letnie | 4,67 | 4,66 | 4,68 | 4,89 | 4,82 | 3,97"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Wielka Brytania | 10-letnie | 5,03 | 5,01 | 4,99 | 5,24 | 5,21 | 4,52"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Japonia | 2-letnie | 1,87 | 1,88 | 1,82 | 1,84 | 1,86 | 1,12"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Japonia | 5-letnie | 2,14 | 2,14 | 2,05 | 2,19 | 2,29 | 1,54"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Japonia | 10-letnie | 2,73 | 2,72 | 2,57 | 2,80 | 2,99 | 2,09"
+        },
+        {
+          "type": "paragraph",
+          "text": "| USA | 2-letnie | 4,85 | 4,85 | 4,68 | 4,65 | 4,75 | 3,51"
+        },
+        {
+          "type": "paragraph",
+          "text": "| USA | 5-letnie | 4,86 | 4,86 | 4,67 | 4,74 | 4,84 | 3,71"
+        },
+        {
+          "type": "paragraph",
+          "text": "| USA | 10-letnie | 5,01 | 5,01 | 4,83 | 4,94 | 4,96 | 4,16"
+        },
+        {
+          "type": "paragraph",
+          "text": "Rentowności dla typowych obligacji, podane za agencją Bloomberg."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "aj/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 06:39",
+      "content_sha256": "5ebbe35be91eb38fee155155b48022f25ee1ff1f71d72facca2c619311eb689f",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-22T08:00:40+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
+      "published_time": "06:39",
+      "published_at": "2026-12-22T06:39+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Poniżej zestawienie rentowności obligacji wybranych państw.",
+          "Rentowności dla typowych obligacji, podane za agencją Bloomberg."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [
+          {
+            "name": "Budimex",
+            "sections": [
+              "przemysl"
+            ],
+            "terms": [
+              "budownictw*",
+              "infrastruktur*",
+              "kolej*",
+              "drog*",
+              "kontrakt*"
+            ],
+            "reason": "Budownictwo infrastrukturalne i kolejowe; możliwy związek z popytem na inwestycje i kontrakty.",
+            "source": "https://budimex.pl/o-nas/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "kolej*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "5ebbe35be91eb38fee155155b48022f25ee1ff1f71d72facca2c619311eb689f"
+      }
+    },
+    {
+      "id": "0a84d1241bb61354",
+      "title": "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela)",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-22T08:00:40+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Poniżej zamknięcia i zmiany indeksów w USA, Kanadzie, Meksyku, Brazylii i Kolumbii:"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Indeks | Kraj | Wartość (pkt.) | 1D (%) | 1W (%) | 1M (%) | 1Y (%) | YTD (%)"
+        },
+        {
+          "type": "heading",
+          "text": "| S&P 500 | USA | 7349,16 | 0,66 | 5,22 | 6,35 | 6,84 | 7,36"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Dow Jones Industrial | USA | 49799,83 | 0,45 | 2,68 | 3,43 | 2,97 | 3,61"
+        },
+        {
+          "type": "paragraph",
+          "text": "| NASDAQ Comp. | USA | 25017,28 | 0,52 | 7,33 | 10,61 | 6,78 | 7,64"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Russell 2000 | USA | 2695,659 | 0,32 | 2,87 | 4,41 | 5,35 | 8,61"
+        },
+        {
+          "type": "paragraph",
+          "text": "| S&P/TSX Comp. | Kanada | 34956,56 | 0,51 | 1,64 | 5,32 | 9,24 | 10,23"
+        },
+        {
+          "type": "paragraph",
+          "text": "| IPC | Meksyk | 69650,22 | -0,27 | 1,89 | 1,49 | 7,52 | 8,31"
+        },
+        {
+          "type": "paragraph",
+          "text": "| IBOVESPA | Brazylia | 167388,4 | 1,41 | 2,35 | 0,61 | 5,85 | 3,89"
+        },
+        {
+          "type": "paragraph",
+          "text": "| COLCAP | Kolumbia | 2314,63 | 0,83 | -1,02 | 0,66 | 12,54 | 11,93"
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "aj/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 06:37",
+      "content_sha256": "eda4b3a8f7367cfa176eb5c5e8d8374fbea05e5cab30b00915685f3dec678d55",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-22T08:00:40+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
+      "published_time": "06:37",
+      "published_at": "2026-12-22T06:37+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela).",
+          "Szczegóły i dane źródłowe sprawdzisz w pełnej treści artykułu."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "eda4b3a8f7367cfa176eb5c5e8d8374fbea05e5cab30b00915685f3dec678d55"
+      }
+    },
+    {
+      "id": "aefa01f9a41c0374",
+      "title": "Trump ogłosił cło w wysokości 100% na antracyt",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/trump-oglosil-clo-w-wysokosci-100-na-antracyt",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "energia"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "energia": [
+          "Temat: węgl"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-22T08:00:40+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Prezydent USA Donald Trump podpisał w poniedziałek proklamację wprowadzającą 100-procentowe cło na import węgla antracytowego, powołując się na zagrożenia dla bezpieczeństwa narodowego - poinformował Biały Dom."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nowe cło wejdzie w życie 11 stycznia 2027 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trump podkreślił w proklamacji, że podjął decyzję o wprowadzeniu tego cła na podstawie wyników dochodzenia przeprowadzonego przez sekretarza handlu Howarda Lutnicka w sprawie wpływu importu antracytu na bezpieczeństwo narodowe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lutnick doszedł do wniosku, że antracyt jest importowany w takich ilościach i w takich okolicznościach, że zagraża to bezpieczeństwu narodowemu. Zaznaczono, że antracyt odgrywa kluczową rolę w zapewnianiu bezpieczeństwa narodowego przede wszystkim ze względu na swoje znaczenie w hutnictwie stali."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Stany Zjednoczone dysponują obfitymi zasobami wysokiej jakości antracytu, jednak import z zagranicy po nieuczciwie zaniżonych cenach - których przewaga cenowa wynika z niskich kosztów pracy, subsydiów zagranicznych rządów i łagodnych przepisów - wyraźnie wzrósł w ostatnich latach i nadal zdobywa coraz większą część rynku amerykańskiego\" - czytamy w proklamacji Trumpa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Głównym dostawcą antracytu do USA jest Peru, a w dalszej kolejności znajdują się Wielka Brytania i Chiny."
+        },
+        {
+          "type": "paragraph",
+          "text": "W przypadku importu z Japonii, Korei Płd., Tajwanu, Szwajcarii, Liechtensteinu lub państwa członkowskiego UE łączna stawka celna nie przekroczy 15 procent, a Wielkiej Brytanii - 10 procent."
+        },
+        {
+          "type": "paragraph",
+          "text": "To kolejne kroki Trumpa, mające wspierać sektor - jak sam to określa - „pięknego, czystego węgla\". Wcześniej podpisał m.in. rozporządzenie nakazujące Pentagonowi zakup energii elektrycznej z elektrowni węglowych. Uznał też węgiel za minerał krytyczny, a także ogłosił szereg innych działań, mających znieść regulacje środowiskowe, zwiększyć wydobycie węgla i zablokować zamykanie kopalń. Organizacje ekologiczne potępiają działania mające na celu wsparcie sektora węglowego."
+        },
+        {
+          "type": "paragraph",
+          "text": "Z Waszyngtonu Natalia Dziurdzińska (PAP)"
+        },
+        {
+          "type": "paragraph",
+          "text": "ndz/ jm/ pel/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 06:29",
+      "content_sha256": "0b39bdca86a0440860e81eea1e44ba620b3805330cd051104f4ada29bd4c4f93",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-22T08:00:40+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
+      "published_time": "06:29",
+      "published_at": "2026-12-22T06:29+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Prezydent USA Donald Trump podpisał w poniedziałek proklamację wprowadzającą 100-procentowe cło na import węgla antracytowego, powołując się na zagrożenia dla bezpieczeństwa narodowego - poinformował Biały Dom.",
+          "Trump podkreślił w proklamacji, że podjął decyzję o wprowadzeniu tego cła na podstawie wyników dochodzenia przeprowadzonego przez sekretarza handlu Howarda Lutnicka w sprawie wpływu importu antracytu na bezpieczeństwo narodowe.",
+          "„Stany Zjednoczone dysponują obfitymi zasobami wysokiej jakości antracytu, jednak import z zagranicy po nieuczciwie zaniżonych cenach - których przewaga cenowa wynika z niskich kosztów pracy, subsydiów zagranicznych rządów i łagodnych przepisów - wyraźnie wzrósł w ostatnich latach i nadal zdobywa coraz większą część rynku amerykańskiego\" - czytamy w proklamacji Trumpa."
+        ],
+        "interest_score": 51,
+        "impact_score": 32,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "Trump podkreślił w proklamacji, że podjął decyzję o wprowadzeniu tego cła na podstawie wyników dochodzenia przeprowadzonego przez sekretarza handlu Howarda Lutnicka w sprawie wpływu importu antracytu na bezpieczeństwo narodowe."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "0b39bdca86a0440860e81eea1e44ba620b3805330cd051104f4ada29bd4c4f93"
+      }
+    },
     {
       "id": "cbfb584d53d4b68e",
       "title": "Dzień na rynkach: czwarta z rzędu wzrostowa sesja na Wall Street",
@@ -256,7 +3261,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-12-22T01:27:17+00:00",
+      "discovered_at": "2026-12-22T08:00:40+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -671,7 +3676,7 @@
       "published_display": "21.12.2026 21:04",
       "content_sha256": "c5282f65bbe95564c94e9d3e6994c7da7134538820feb348f760421b695747ad",
       "saved_at": "2026-12-22T01:27:17+00:00",
-      "content_checked_at": "2026-12-22T01:27:17+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -2422,7 +5427,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-12-22T01:27:17+00:00",
+      "discovered_at": "2026-12-22T08:00:40+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -2797,7 +5802,7 @@
       "published_display": "21.12.2026 17:04",
       "content_sha256": "7cbef53d56bded330a0af5d8ea89ca42dab72f1255ba9d2d27383e462b54021f",
       "saved_at": "2026-12-21T18:59:36+00:00",
-      "content_checked_at": "2026-12-22T01:27:17+00:00",
+      "content_checked_at": "2026-12-22T08:00:40+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -869760,7 +872765,7 @@
           "Temat: walut"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -869778,7 +872783,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -869797,7 +872802,7 @@
           "Temat: surowc"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -869815,7 +872820,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -869833,7 +872838,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -869851,7 +872856,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -869869,7 +872874,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -869887,7 +872892,7 @@
           "Temat: energety"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -869905,7 +872910,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -869923,7 +872928,7 @@
           "Temat: przemysł"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -869941,7 +872946,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -869959,7 +872964,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -869977,7 +872982,7 @@
           "Temat: infrastruktur"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -869995,7 +873000,7 @@
           "Temat: OZE"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -870013,7 +873018,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -870033,7 +873038,7 @@
           "Firma: OT Logistics"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -870053,7 +873058,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -870071,7 +873076,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -870089,7 +873094,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -870606,7 +873611,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 194,
+      "attempts": 195,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -870627,7 +873632,7 @@
           "Temat: bank"
         ]
       },
-      "attempts": 194,
+      "attempts": 195,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -870645,7 +873650,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 194,
+      "attempts": 195,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -870663,7 +873668,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -870681,7 +873686,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -870699,7 +873704,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -870717,7 +873722,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -870735,7 +873740,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -870753,7 +873758,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -870773,7 +873778,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -870791,7 +873796,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -870811,7 +873816,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -870829,7 +873834,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -870847,7 +873852,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -870865,7 +873870,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -870885,7 +873890,7 @@
           "Firma: Trans Polonia"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -870903,7 +873908,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -870921,7 +873926,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -870939,7 +873944,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -870959,7 +873964,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -870977,7 +873982,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -870995,7 +874000,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -871013,7 +874018,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -871031,7 +874036,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -871051,7 +874056,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -871069,7 +874074,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -871087,7 +874092,7 @@
           "Temat: gra"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -871105,7 +874110,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -871123,7 +874128,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -871141,7 +874146,7 @@
           "Temat: obligacj"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -871159,7 +874164,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -871177,7 +874182,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -871195,7 +874200,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -871213,7 +874218,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 28,
+      "attempts": 29,
       "discovered_at": "2026-12-15T08:02:42+00:00"
     },
     {
@@ -871231,7 +874236,7 @@
           "Temat: obligacj"
         ]
       },
-      "attempts": 1,
+      "attempts": 2,
       "discovered_at": "2026-12-22T01:27:17+00:00"
     }
   ],
@@ -871242,6 +874247,34 @@
     },
     {
       "url": "https://strefainwestorow.pl/wiadomosci/20261214/zamkniecia-na-gieldach-w-europie-tabela",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-02-13/wyniki-finansowe-lug-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-12-16/nowa-strategia-bnp-paribas-bank-polska-na-lata-2026-2030-czat",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/artykuly/swiece_japonskie/swiece_japonskie_formacje_tweezers_jako_sygnal_odwrocenia_trendu",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/artykuly/dywidendy",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/artykuly/obligacje",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/artykuly/debiut-ipo",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/artykuly/rekomendacje",
       "error": "ValueError"
     },
     {
@@ -871422,114 +874455,6 @@
     },
     {
       "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-08/wyniki-finansowe-gpw-1h26",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-08/wyniki-finansowe-benefit-systems-1h26",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-08-28/wyniki-finansowe-grupy-neuca-za-i-polrocze-2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-08-28/wyniki-finansowe-pcc-exol-1h26",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-08-21/wyniki-finansowe-grupy-kghm-za-i-polrocze-2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-08-20/wyniki-finansowe-pcc-rokita-1h26",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-07-01/wyniki-finansowe-rex-concepts-1q26",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-06-12/synektik-wyniki-finansowe-2025-2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-29/wyniki-finansowe-pcc-rokita-i-kwartal-2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-27/wyniki-finansowe-unimot-za-i-kwartal-2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-26/wyniki-finansowe-pcc-exol-za-i-kwartal-2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-22/wyniki-finansowe-grupy-neuca-za-1q2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-20/wyniki-finansowe-benefit-systems-i-kwartal-2026-rok-czat",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-15/wyniki-finansowe-kghm-1q2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-15/wyniki-finansowe-lug-za-i-kwartal-2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-07/wyniki-finansowe-grupy-ambra-za-iii-kwartal-20252026-r-czat",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-23/wyniki-finansowe-gaming-factory-2025-rok-plany-rozwoju",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-23/wyniki-finansowe-unimot-2025-rok",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-16/mex-polska-wyniki-finansowe-2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-08/grupa-pracuj-wyniki-finansowe-2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-27/wyniki-finansowe-grupy-neuca-2025-rok",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-31/wyniki-finansowe-pcc-rokita-za-2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-27/wyniki-finansowe-grupy-kghm-iv-kwartal-2025-rok",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-26/wyniki-finansowe-pcc-exol-2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-26/wyniki-finansowe-benefit-systems-2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-18/synektik-podzial-syn2bio",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-06/unimot-wplyw-konfliktu-na-bliskim-wschodzie-rynek-paliw-w-polsce",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-02-23/wideokonferencja-ambra-wyniki-finansowe-1h20252026",
       "error": "ValueError"
     }
   ],
