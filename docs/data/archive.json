@@ -1,8 +1,2787 @@
 {
   "schema_version": 4,
-  "last_checked": "2026-12-22T15:55:57+00:00",
+  "last_checked": "2026-12-23T01:48:17+00:00",
   "mode": "full_text",
   "articles": [
+    {
+      "id": "77d4d7c61ef930a4",
+      "title": "Dzień na rynkach: na Wall Street spadki, Nasdaq w dół po raz pierwszy od pięciu sesji",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/dzien-na-rynkach-na-wall-street-spadki-nasdaq-w-dol-po-raz-pierwszy-od-pieciu",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro",
+        "technologie"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: Nasdaq"
+        ],
+        "technologie": [
+          "Temat: technologi"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-23T01:48:17+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Wtorkowa sesja na Wall Street przyniosła spadki głównych indeksów, a technologiczny Nasdaq przerwał czterodniową serię wzrostów. Inwestorzy wyprzedawali akcje producentów półprzewodników w związku z obawami dotyczącymi ograniczeń eksportowych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dow Jones Industrial na zamknięciu spadł o 0,04 proc. i wyniósł 49.781,23 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "S&P 500 na koniec dnia stracił 0,42 proc. i wyniósł 7.318,07 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nasdaq Composite zniżkował o 1,08 proc. do 24.745,98 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Po ostatnich wzrostach przeceną objęte były akcje producentów półprzewodników. Akcje Advanced Micro Devices straciły 5,8 proc., a Intela blisko 4 proc. Notowania Broadcomu zniżkowały 2,7 proc., Micron Technology 3,3 proc., a Qualcommu 2 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pod presją znalazły się również akcje Nvidii, które taniały o 4,6 proc. We wtorek agencja S&P Global Ratings obniżyła długoterminowy rating kredytowy producenta chipów do „AA-” z „AA”, wskazując, że potencjalne naruszenia przepisów dotyczących kontroli eksportu oraz toczące się postępowania wyjaśniające stwarzają ryzyko pogorszenia wiarygodności kredytowej spółki. Agencja zwróciła również uwagę na niedociągnięcia w nadzorze."
+        },
+        {
+          "type": "paragraph",
+          "text": "Spadki notowań producentów półprzewodników nastąpiły po tym, jak Senat USA jednogłośnie zatwierdził w weekend przepisy mające ograniczyć dostęp Chin do zaawansowanych amerykańskich technologii sztucznej inteligencji. W poniedziałek Izba Reprezentantów przyjęła pakiet ustaw dotyczących kontroli eksportu chipów, który trafi teraz na biurko prezydenta Donalda Trumpa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Reuters podał, że dokument przyznaje Kongresowi nowe uprawnienia dotyczące eksportu zaawansowanych chipów, nakłada na przedsiębiorstwa nowe wymogi dotyczące śledzenia ich chipów w celu zwalczania przemytu i zobowiązuje sojuszników USA do dalszego ograniczenia sprzedaży sprzętu do produkcji układów scalonych do Chin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zwolennicy ściślejszej kontroli eksportu chipów przekonują, że jest ona niezbędna do utrzymania przewagi technologicznej USA nad Chinami, zwłaszcza w świetle zarzutów, że chińskie podmioty nabywały półprzewodniki produkowane przez Nvidię."
+        },
+        {
+          "type": "paragraph",
+          "text": "Komisja Europejska i szef Rady Europejskiej Antonio Costa wyrazili ubolewanie z powodu przyjęcia przez Kongres USA przepisów zaostrzających kontrolę eksportu technologii produkcji chipów do Chin. Bruksela sprzeciwia się narzucaniu państwom UE ograniczeń eksportowych i wzywa Waszyngton do rozmów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Adama Crisafulli z Vital Knowledge uważa, że nowe regulacje mogą ograniczyć potencjalny rynek zbytu dla amerykańskich dostawców infrastruktury i technologii wykorzystywanych do rozwoju sztucznej inteligencji, doprowadzić do nadpodaży mocy obliczeniowych, ponieważ centra danych będą zmuszone zerwać współpracę z klientami z Chin kontynentalnych, a także zaostrzyć napięcia handlowe między USA a Chinami."
+        },
+        {
+          "type": "paragraph",
+          "text": "Obawy inwestorów dotyczące wycen spółek związanych ze sztuczną inteligencją oraz perspektywy wyższych stóp procentowych stanowią główne czynniki ciążące rynkowi po czterodniowej serii wzrostów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Scott Ladner, dyrektor ds. inwestycji w Horizon Investments, nie wyklucza jeszcze możliwości wystąpienia tzw. rajdu Świętego Mikołaja, obejmującego pięć ostatnich sesji giełdowych tego roku i dwie pierwsze sesje 2027 roku. Zaznaczył jednak, że zdecydowanie nie jest to jego scenariusz bazowy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Z raportu Conference Board wynika, że indeks zaufania amerykańskich konsumentów spadł w grudniu do 92,2 pkt. z 102,4 pkt. miesiąc wcześniej, po korekcie z 103,3 pkt. Analitycy spodziewali się, że indeks wyniesie 101,6 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na rynku ropy kontrakty na WTI na luty zwyżkują o 3,43 proc. do 84,47 USD za baryłkę, a lutowe futures na Brent rosną o 3,6 proc. do 93,9 USD/b."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "pel/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 22:22",
+      "content_sha256": "6a934fd984d4838f1b81ec30cf15c0a804d158aef4cfa211f6777f11148e28f5",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-23T01:48:17+00:00",
+      "content_checked_at": "2026-12-23T01:48:17+00:00",
+      "published_time": "22:22",
+      "published_at": "2026-12-22T22:22+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Wtorkowa sesja na Wall Street przyniosła spadki głównych indeksów, a technologiczny Nasdaq przerwał czterodniową serię wzrostów.",
+          "Dow Jones Industrial na zamknięciu spadł o 0,04 proc. i wyniósł 49.781,23 pkt.",
+          "Scott Ladner, dyrektor ds. inwestycji w Horizon Investments, nie wyklucza jeszcze możliwości wystąpienia tzw. rajdu Świętego Mikołaja, obejmującego pięć ostatnich sesji giełdowych tego roku i dwie pierwsze sesje 2027 roku."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "6a934fd984d4838f1b81ec30cf15c0a804d158aef4cfa211f6777f11148e28f5"
+      }
+    },
+    {
+      "id": "e1770ddea1badfa3",
+      "title": "Skrót wiadomości - wtorek, 22 grudnia, 21.00",
+      "date": "2026-12-22",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/skrot-wiadomosci-wtorek-22-grudnia-2100",
+      "source": "Strefa Inwestorów",
+      "category": "Skróty wiadomości",
+      "kind": "roundup",
+      "attempts": 0,
+      "discovered_at": "2026-12-23T01:48:17+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Przegląd najważniejszych wiadomości gospodarczych, krajowych i ze świata."
+        },
+        {
+          "type": "heading",
+          "text": "MAKROEKONOMIA, WSKAŹNIKI"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sprzedaż detaliczna w cenach stałych w listopadzie 2026 r. wzrosła o 5,4 proc. w ujęciu rocznym, a w ujęciu miesięcznym spadła o 1,8 proc. rdr."
+        },
+        {
+          "type": "paragraph",
+          "text": "W listopadzie 2026 r. wartość sprzedaży detalicznej przez Internet w cenach bieżących wzrosła o 17,0 proc. rdr - podał Główny Urząd Statystyczny."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wartość towarów i usług zakupionych przez cudzoziemców w Polsce wzrosła w III kw. o 13,2 proc. rdr - podał GUS."
+        },
+        {
+          "type": "paragraph",
+          "text": "W listopadzie eceny skupu podstawowych produktów rolnych, tj. pszenicy, żyta, żywca wołowego, żywca wieprzowego, drobiu i mleka krowiego w ujęciu rok do roku spadły o 12,2 proc., po spadku o 11,9 proc. przed miesiącem - podał Główny Urząd Statystyczny."
+        },
+        {
+          "type": "paragraph",
+          "text": "W grudniu 2026 r. wskaźniki w większości prezentowanych sektorów wskazują na pogorszenie lub stabilizację koniunktury w gospodarce w stosunku do listopada. Najbardziej znaczące pogorszenie odnotowano w zakwaterowaniu i gastronomii oraz budownictwie - wynika z badania GUS."
+        },
+        {
+          "type": "paragraph",
+          "text": "Przedsiębiorstwa w większości badanych sektorów gospodarki planują utrzymanie zatrudnienia w najbliższych trzech miesiącach, zarówno w przypadku pracowników łatwych, jak i trudnych do zastąpienia - wynika z badania koniunktury GUS."
+        },
+        {
+          "type": "paragraph",
+          "text": "Liczba osób w wieku 60 lat i więcej wzrośnie z 10,1 mln w 2025 r. do 11,9 mln w 2060 r., czyli o 18 proc. W 2060 r. seniorzy będą stanowić 38,3 proc. ogółu ludności Polski - wynika z prognozy Głównego Urzędu Statystycznego (GUS)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rząd we wtorek przyjął przegląd Pracowniczych Planów Kapitałowych (PPK) - poinformował na konferencji prasowej rzecznik rządu Adam Szłapka. Podstawą PPK pozostaje jego dobrowolność."
+        },
+        {
+          "type": "paragraph",
+          "text": "Podaż pieniądza M3 w listopadzie 2026 r. wzrosła o 12,1 proc. rdr do 3.019.392,5 mln zł - podał Narodowy Bank Polski. W ujęciu miesięcznym podaż pieniądza wzrosła o 0,9 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Produkt Krajowy Brutto Wielkiej Brytanii w III kw. wzrósł o 0,6 proc. kdk, po +0,5 proc. w II kw. - podano w II wyliczeniu urzędu statystycznego. Wstępnie szacowano, że PKB wzrośnie kdk o 0,7 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Indeks zaufania amerykańskich konsumentów spadł w grudniu do 92,2 pkt. z 102,4 pkt. miesiąc wcześniej, po korekcie z 103,3 pkt. - wynika z raportu Conference Board."
+        },
+        {
+          "type": "paragraph",
+          "text": "Amerykański wskaźnik aktywności wytwórczej Richmond Fed w grudniu wzrósł do 4 pkt. z 3 pkt. miesiąc wcześniej - poinformował oddział Fed w Richmond."
+        },
+        {
+          "type": "heading",
+          "text": "BUDŻET, DŁUG"
+        },
+        {
+          "type": "paragraph",
+          "text": "Zadłużenie SP z tytułu pożyczek z UE wzrosło w październiku o 3,84 mld euro do 33,386 mld euro - podał resort finansów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zadłużenie krajowe Skarbu Państwa w posiadaniu krajowego sektora bankowego wzrosło od początku 2026 r. o 135,7 mld zł, w tym w posiadaniu NBP spadło o 11,6 mld zł - wynika z danych Ministerstwa Finansów."
+        },
+        {
+          "type": "paragraph",
+          "text": "ZUS podjął decyzję o rezygnacji z kolejnych 2 mld zł dotacji budżetowej do Funduszu Ubezpieczeń Społecznych - podał prezes Liwiusz Laska."
+        },
+        {
+          "type": "paragraph",
+          "text": "Do Polski ma w środę wpłynąć ok. 12,7 mld euro ostatniej płatności z Krajowego Planu Odbudowy (KPO) - poinformowała we wtorek dziennikarzy szefowa MFiPR Agnieszka Bartol. Dodała, że planowane wykorzystanie KPO to 99,98 proc."
+        },
+        {
+          "type": "heading",
+          "text": "SPÓŁKI"
+        },
+        {
+          "type": "paragraph",
+          "text": "Orlen podpisał z Pocztą Polską warunkową umowę sprzedaży 100 proc. udziałów spółki Orlen Paczka. Cena bazowa transakcji wyniesie 1,2 mld zł - podał Orlen w komunikacie. Zamknięcie transakcji planowane jest najpóźniej w drugim kwartale 2027 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Orlen jest w trakcie powrotu do normalnego funkcjonowania po cyberataku - poinformował prezes Orlenu Ireneusz Fąfara."
+        },
+        {
+          "type": "paragraph",
+          "text": "NWZ Asseco Poland przyjęło uchwały w sprawie utworzenia jednorazowego, długoterminowego programu motywacyjnego na lata 2027–2030 (\"LTIP\") oraz rocznego programu motywacyjnego (\"Asseco Bonus Scheme\") dla członków zarządu Asseco Poland oraz kluczowych menedżerów Asseco Poland i spółek z grupy - wynika z uchwał podjętych na NWZ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Energa zidentyfikowała konieczność utworzenia rezerwy w wysokości około 300 mln zł z tytułu kontraktów rodzących obciążenia, która zostanie ujęta w koszcie własnym sprzedaży IV kwartału 2026 roku - podała spółka w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Enea Nowa Energia - spółka z grupy Enei - sfinalizowała transakcję zakupu Farmy Wiatrowej Jabłonowo Pomorskie o mocy 6,6 MW, ostatniej z portfela farm o łącznej mocy 33,2 MW nabytych od Greenvolt Power na podstawie umowy z 2025 r. - podała we wtorek Enea."
+        },
+        {
+          "type": "paragraph",
+          "text": "NovaLend, fintech, który oferuje finansowanie online dla mikro i małych firm, udzielił 153 mln zł finansowania. Spółka chce dalej zwiększać portfel przede wszystkim dzięki firmom z krótką historią działalności, które banki wciąż rzadko obsługują - poinformował dyrektor operacyjny NovaLend Damian Sapielak. Ocenił, że w 2027 roku zwiększy się konkurencja o finansowanie najmniejszych firm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sprzedaż miedzi przez grupę KGHM wyniosła w XI 64,4 tys. ton i była wyższa o 4 proc. rdr. Produkcja miedzi płatnej KGHM wyniosła w XI 61,8 tys. ton, co oznacza wzrost o 2 proc. rdr - podała grupa w komunikacie dotyczącym wstępnych wyników produkcyjnych i sprzedażowych."
+        },
+        {
+          "type": "paragraph",
+          "text": "W drugim etapie procesu nabywania akcji BioMaximy w drodze zaproszenia do składania ofert sprzedaży złożone zostały oferty sprzedaży na 30.660 sztuk akcji - poinformowała BioMaxima w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Grupa Murapol wprowadza do oferty 88 mieszkań w inwestycji przy ul. Jaworowej w Wieliczce - podała spółka w komunikacie prasowym."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ghelamco Poland Holding rozpoczęło negocjacje ze spółką Echo Investment mające na celu zbycie na rzecz Echo większości udziałów w spółce Ghelamco HQ, która jest stroną umowy inwestycyjnej dotyczącej realizacji inwestycji w zakresie komercyjnego zagospodarowania nieruchomości położonych przy dworcu Warszawa Gdańska - podało Ghelamco w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "NWZ Grupy Azoty Zakłady Chemiczne \"Police\" odstąpiło od głosowania nad uchwałą w sprawie podwyższenia kapitału zakładowego spółki poprzez emisję nowych akcji serii D - wynika z podjętych przez walne zgromadzenie uchwał."
+        },
+        {
+          "type": "paragraph",
+          "text": "Grupa PZU zainwestowała blisko 200 mln zł w trzy fundusze alternatywne zarządzane przez zespoły Avallon MBO, Cogito Capital Partners oraz Innova Capital - podało PZU w komunikacie prasowym. Dzięki nowym inwestycjom łączna wartość kapitału zaangażowanego przez grupę PZU w fundusze alternatywne przekroczyła 1,5 mld zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "Spółki z Grupy Mirbud, Kobylarnia zawarła Generalną Dyrekcję Dróg Krajowych i Autostrad umowę o wartości 452,85 mln zł brutto na zaprojektowanie i wybudowanie drogi krajowej S11 Szczecinek - Piła, odc. II węzeł Podgaje (bez węzła) - węzeł Jastrowie (z węzłem) - poinformowała spółka w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Marek Tymiński, akcjonariusz i prezes CI Games, wnioskuje o przyjęcie nowego programu motywacyjnego skierowanego do kluczowych pracowników i współpracowników grupy, w tym członków zarządu - poinformowała spółka w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rada nadzorcza Polenergii powołała Wojciecha Orzecha na stanowisko prezesa, co poprzedza wybór docelowego kandydata na to stanowisko - poinformowała spółka w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zarząd spółki Wawel podjął uchwałę w sprawie wypłaty zaliczki na poczet przewidywanej dywidendy za rok obrotowy 2026 w wysokości 35,00 zł na jedną akcję, tj. łącznie 45,2 mln zł - podała spółka w komunikacie. Wypłata zaliczki wymaga zgody rady nadzorczej."
+        },
+        {
+          "type": "paragraph",
+          "text": "Po otrzymaniu pierwszej płatności w lipcu 2026 r. MOL spodziewa się drugiej raty odszkodowania w wys. 250 mln USD w grudniu 2026 r. lub w styczniu 2027 r. - podał koncern w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Akcjonariusze spółki Hydrapres zdecydują w sprawie wycofania akcji z obrotu w alternatywnym systemie obrotu na rynku NewConnect - poinformowała spółka w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Spółka zależna Develii kupiła w Krakowie nieruchomość za 41,28 mln zł netto, na której zamierza zrealizować projekt inwestycyjny z szacowaną ilością ok. 197 lokali mieszkalnych - poinformowała spółka w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "W ramach umowy z europejską firmą Vyoma nastąpiło uruchomienie opcji na realizację dodatkowych 10 teleskopów - poinformował Scanway w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "GPM Vindexus wydłużył termin obowiązywania programu emisji obligacji z 31 grudnia 2026 r. do 31 marca 2027 r. oraz zdecydował w sprawie emisji obligacji serii B3 - poinformowała spółka w komunikacie."
+        },
+        {
+          "type": "heading",
+          "text": "WALUTY"
+        },
+        {
+          "type": "paragraph",
+          "text": "1 mln zł na działania, których efektem ma być walka z samotnością, pomoc samotnym w poznawaniu innych ludzi czy łączenia się w pary przeznaczy w budżecie na 2027 r. województwo podlaskie. Ma to być tzw. bon randkowy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Europejski Bank Centralny (EBC) ustalił kurs euro 1,0690 USD i 172,84 JPY - podał bank na swojej stronie internetowej."
+        },
+        {
+          "type": "heading",
+          "text": "ENERGETYKA, PALIWA"
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent Karol Nawrocki podpisał we wtorek ustawę, która zamraża ceny gazu ziemnego dla odbiorców chronionych, w tym gospodarstw domowych, na poziomie 197,29 zł/MWh w 2027 r., czyli takim jak w 2026 r. Według resortu energii z osłon skorzysta 7,5 mln gospodarstw domowych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent Karol Nawrocki podpisał we wtorek m.in. nowelizację ustawy o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym, która uszczelnia system zapasów paliw w Polsce."
+        },
+        {
+          "type": "paragraph",
+          "text": "Decyzja ws. ewentualnego przedłużenia programu \"Ceny Paliwa Niżej\" zapadnie podczas przyszłotygodniowego posiedzenia Rady Ministrów, w kolejny wtorek - poinformował rzecznik rządu Adam Szłapka."
+        },
+        {
+          "type": "paragraph",
+          "text": "W środę 23 grudnia maksymalna cena dla benzyny Pb95 wynosić będzie 5,92 zł/l, dla benzyny Pb98 6,55 zł/l, a dla oleju napędowego 6,91 zł/l - poinformował minister energii w obwieszczeniu ws. maksymalnych cen paliw."
+        },
+        {
+          "type": "paragraph",
+          "text": "Program CPN potrwa do stycznia/lutego - poinformował w RMF FM, wiceminister energii Piotr Masłowski."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ceny uprawnień do emisji CO2 (EUA) na rynku wtórnym ICE/EEX spadły w listopadzie 2026 r. o 5,5 proc., do 83,97 euro z 88,86 euro na koniec października - wynika z raportu Krajowego Ośrodka Bilansowania i Zarządzania Emisjami (KOBiZE)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ceny benzyny w Polsce spadły w listopadzie 2026 r. o 12,1 proc. w porównaniu z październikiem, co było trzecim największym spadkiem wśród państw Unii Europejskiej - wynika z danych Eurostatu. W całej UE ceny benzyny obniżyły się o 7,6 proc. mdm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Moc zainstalowana farm wiatrowych w polskim systemie elektroenergetycznym na dzień 1 grudnia 2026 roku wynosiła 12.279 MW, o 9,9 proc. więcej w ujęciu rok do roku - wynika z danych PSE."
+        },
+        {
+          "type": "paragraph",
+          "text": "Litewski Sejm przyjął we wtorek ustawę wprowadzającą w 2027 r. tymczasowy 36-procentowy podatek od nadzwyczajnych zysków przedsiębiorstw zajmujących się wydobyciem i przetwórstwem ropy naftowej. Największym potencjalnym płatnikiem będzie rafineria Orlen Lietuva."
+        },
+        {
+          "type": "heading",
+          "text": "NIERUCHOMOŚCI"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wolumen transakcji inwestycyjnych w 2027 r. na polskim rynku nieruchomości komercyjnych powinien utrzymać poziom roku 2026. Polski rynek staje się dojrzały i pozytywnie wyróżnia się na tle Europy. Rośnie też zaangażowanie krajowego kapitału w inwestycje - ocenił w rozmowie z PAP Biznes Mateusz Bonca, prezes JLL w Polsce."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rynek magazynowy może zakończyć 2026 r. z wolumenem transakcji najmu zbliżonym do rekordowego wyniku z 2021 r., kiedy wynajęto 7,2 mln m. kw. powierzchni. Ograniczona dostępność dużych modułów magazynowych, utrzymująca się aktywność najemców oraz perspektywa wzrostu czynszów mogą sprzyjać zwiększeniu aktywności deweloperskiej w 2027 r. - wynika z prognoz firmy doradczej AXI IMMO."
+        },
+        {
+          "type": "heading",
+          "text": "OPINIE, PROGNOZY"
+        },
+        {
+          "type": "paragraph",
+          "text": "Po roku deprecjacji, kolejny rok może być trudny dla złotego, a szczególnie pierwsze miesiące 2027 r. - uważają analitycy i ekonomiści. Krajowej walucie mogą ciążyć m.in. utrzymująca się siła dolara i spodziewane dalsze podwyżki stóp przez Fed i EBC. W drugiej połowie roku możliwe jest stopniowe umacnianie PLN, ale pod pewnymi warunkami."
+        },
+        {
+          "type": "paragraph",
+          "text": "Możliwość ponownej eskalacji konfliktu na Bliskim Wschodzie jest głównym czynnikiem ryzyka dla rynku ropy naftowej. Źródłem niepewności pozostają też relacje wewnątrz OPEC+ - ocenia Magdalena Płaczek, analityk w Unimot Energia i Gaz.W styczniu możliwy jest wzrost zapotrzebowania na gaz ziemny i presja wzrostowa na notowania surowca w hubie TTF - ocenia Magdalena Płaczek z Unimot Energia i Gaz."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inflacja CPI w Polsce w kolejnych kwartałach powinna pozostać poniżej górnego pasma odchyleń od celu NBP, przy założeniu kontynuacji działań osłonowych w obszarze cen energii i paliw - oceniają ekonomiści Banku Gospodarstwa Krajowego. Ich zdaniem, stopa referencyjna NBP pozostanie niezmieniona w horyzoncie 2027 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Choć momentum gospodarcze w Polsce osłabło, struktura wzrostu stała się korzystniejsza - oceniają ekonomiści Banku Gospodarstwa Krajowego. W 2027 roku dynamika PKB może spowolnić do 3,0 proc. z obecnych ok. 3,6 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "W 2026 r. rentowności polskich obligacji skarbowych rosły mimo obniżek stóp proc. NBP. Zdaniem ekonomistów, rentowności krajowego długu przejściowo mogą wzrosnąć na początku 2027 r., jednak później powinny zniżkować. Rynek będzie pod wpływem dwóch przeciwstawnych czynników: korzystnego otoczenia z jednej strony i wysokich stawek asset swap z drugiej."
+        },
+        {
+          "type": "paragraph",
+          "text": "Umowa o wolnym handlu między Unią Europejską, a Indiami może zwiększyć wartość polskiego eksportu na ten rynek o 52 proc., do 2,1 mld USD z 1,4 mld USD obecnie - wynika z analizy Polskiego Instytutu Ekonomicznego (PIE)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dynamika PKB Polski spowolni w 2027 r. do 2,7 proc. z 3,8 proc. w br., a rząd przez napięty budżet nie będzie w stanie utrzymać programu CPN przez cały rok, co skutkować może 4-5 proc. inflacją, na co RPP zareaguje podwyżkami stóp o 75 pb. ze stopą referencyjną 4,50 proc. na koniec roku - ocenia główny ekonomista Grant Thornton Marcin Mrowiec."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sprzedaż detaliczna w listopadzie pokazała kolejny miesiąc z rzędu solidne tempo wzrostu wydatków na dobra trwałe, co wskazuje, że programy osłonowe w zw. z szokiem energetycznym wspierają realne dochody w domowych budżetach - oceniają ekonomiści. Ostatnie dane makro sygnalizują wzrost PKB w IV kw. powyżej 3,5 proc. rdr."
+        },
+        {
+          "type": "paragraph",
+          "text": "Szum wokół AI uruchomił instynkt stadny inwestorów, co spowodowało wzrost koncentracji w sektorze technologii i może grozić podejmowaniem nieracjonalnych decyzji - ocenił Joachim Klement, strateg inwestycyjny w firmie Panmure Liberum w tekście dla agencji Reuters."
+        },
+        {
+          "type": "heading",
+          "text": "POZOSTAŁE WIADOMOŚCI GOSPODARCZE"
+        },
+        {
+          "type": "paragraph",
+          "text": "Rzecznik Finansowy zapowiada na 2027 r. kontrolę jak banki realizują wyroki TSUE, w tym dotyczące zwrotu części kosztów kredytu. Wśród priorytetów znajdą się także uruchomienie systemu poradnictwa zadłużeniowego, zwiększenie ochrony przed oszustwami finansowymi oraz zmiany na rynku ubezpieczeń."
+        },
+        {
+          "type": "paragraph",
+          "text": "Liczba nowo zarejestrowanych samochodów osobowych w listopadzie w Polsce wyniosła 55.955 sztuk, tj. wzrosła o 14,1 proc. rdr - wynika z szacunków europejskiego stowarzyszenia producentów motoryzacyjnych ACEA."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rząd przyjął projekt nowelizacji ustawy o funkcjonowaniu górnictwa węgla kamiennego, dzięki której pracownicy prywatnych zakładów górniczych zatrudnieni pod ziemią lub przy przeróbce węgla zyskają ochronę na wypadek upadłości zakładu - poinformował we wtorek rzecznik rządu Adam Szłapka."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent USA Donald Trump podpisał w poniedziałek proklamację wprowadzającą 100-procentowe cło na import węgla antracytowego, powołując się na zagrożenia dla bezpieczeństwa narodowego - poinformował Biały Dom."
+        },
+        {
+          "type": "paragraph",
+          "text": "Grupa Canal+, finansująca większość produkcji filmowej we Francji, grozi zerwaniem kontraktów z branżą z powodu podniesienia z 10 proc. do 20 proc. jej podatku VAT w budżecie na rok 2027. W poniedziałek grupa wszczęła procedurę wypowiedzenia umów łączących ją z sektorem filmowym."
+        },
+        {
+          "type": "paragraph",
+          "text": "W projekcie nowej ustawy o kredycie konsumenckim, wdrażającym unijną dyrektywę CCD2, Ministerstwo Sprawiedliwości proponuje m.in. wymóg wniosku i wyraźnej zgody konsumenta na udzielenie kredytu, nowe obowiązki informacyjne, zaostrzenie procedur oceny zdolności kredytowej i brak prowizji przy rocznej nadpłacie kredytu do 43,8 tys. zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ministerstwo Sprawiedliwości opublikowało projekt nowej ustawy o kredycie konsumenckim, wdrażającej do polskiego porządku prawnego unijną dyrektywę CCD2. Projekt, jego uzasadnienie i ocena skutków regulacji znajdują się w załączniku do depeszy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Polska Grupa Zbrojeniowa (PGZ) przyjęła rekomendacje, które mają m.in. ułatwić polskim firmom wejście do łańcuchów dostaw przemysłu obronnego - podała spółka w komunikacie prasowym. Nowe wytyczne, które mają obowiązywać od 2027 r., wprowadzają m.in. polonizację do celów zarządczych spółek Grupy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Parlament Ukrainy odwołał we wtorek Andrija Pysznego ze stanowiska prezesa Narodowego Banku Ukrainy (NBU). Pyszny sam podał się do dymisji, uzasadniając to brakiem zaufania między instytucjami państwa i brakiem wzajemnego poszanowania ich kompetencji."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent Karol Nawrocki podpisał nowelizację ustawy o rachunkowości, której celem jest ograniczenie obowiązków przedsiębiorstw, związanych ze sprawozdawczością zrównoważonego rozwoju."
+        },
+        {
+          "type": "heading",
+          "text": "WYDARZENIA Z KRAJU"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gdyby wybory parlamentarne odbywały się w najbliższą niedzielę, na Koalicję Obywatelską zagłosowałoby 31,6 proc. ankietowanych; na Prawo i Sprawiedliwość 18,6 proc., a na Konfederację 11,6 proc. - wynika z opublikowanego we wtorek sondażu United Surveys by IBRiS dla Wirtualnej Polski."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent Karol Nawrocki zawetował ustawę o środkach ograniczających, mającą wdrożyć unijne przepisy dotyczące sankcji za ingerencję i manipulację informacjami wymierzonymi w bezpieczeństwo narodowe. Ustawa przewidywała m.in. nowe przesłanki pozwalające na wpis na listę sankcyjną."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent Karol Nawrocki zawetował nowelizację Kodeksu wyborczego dotyczącą corocznego ogłaszania przez PKW liczby posłów wybieranych w danym okręgu. Jak sie wyraził, \"majstrowanie\" przy wyborach to nie jest najlepszy pomysł, szczególnie wtedy, gdy zasady gry próbuje się zmieniać tuż przed jej rozpoczęciem."
+        },
+        {
+          "type": "paragraph",
+          "text": "To był ostatni moment, by poprawić system, który od lat nie był poprawiany, a który powinien być poprawiony, by był zgodny z konstytucją i ludzką przyzwoitością - powiedział premier Donald Tusk o wecie prezydenta do noweli Kodeksu wyborczego. Te weta są nastawione na dewastację Polski - ocenił."
+        },
+        {
+          "type": "paragraph",
+          "text": "Szef MSZ Sikorski, komentując prezydenckie weta, stwierdził, że Karol Nawrocki nie pozwala, aby wybory były równe i nie zgadza się, aby były kary za łamanie sankcji nakładanych na Rosję. Do wet odniósł się też marszałek Sejmu Włodzimierz Czarzasty, oceniając je jako antypaństwowe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wysłałem list do wiceprezesa WOŚP prof. Bohdana Maruszewskiego z rezygnacją z funkcji prezesa zarządu Wielkiej Orkiestry Świątecznej Pomocy – przekazał we wtorek PAP Jerzy Owsiak. Zapowiedział, że wybór nowego szefa fundacji odbędzie się pod koniec stycznia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent Karol Nawrocki powinien w trybie natychmiastowym wszystko objaśnić - ocenił marszałek Sejmu Włodzimierz Czarzasty, komentując ostatnią publikację Onetu dotyczącą m.in. mechanizmu „załatwiania ułaskawień\". Stwierdził też, że decyzje podjęte w tej kwestii przez KPRP „nie zamykają sprawy\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "Spośród badanych uznających za autorytet osobę publiczną najwięcej wskazuje na premiera Donalda Tuska - 12,9 proc. oraz Roberta Lewandowskiego - 11,9 proc.; podium z wynikiem 8,7 proc. zamyka prezydent Karol Nawrocki, a tuż za nim plasuje się papież Jan Paweł II - 8,1 proc. - wynika z sondażu CBOS."
+        },
+        {
+          "type": "paragraph",
+          "text": "Liczba osób korzystających z ochrony czasowej w Polsce wyniosła na koniec listopada 2026 r. 837,76 tys. wobec 848,285 tys. miesiąc wcześniej, co oznacza spadek o 10,5 tys. osób - wynika z danych Eurostatu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Budowa amerykańskiej bazy wojskowej w Polsce to koszt około 12-15 mld złotych - oszacował we wtorek wiceminister obrony narodowej Cezary Tomczyk. Jak dodał to „historia, która jest kosztowna dla budżetu polskiego i amerykańskiego\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "W Polsce działa tylko 27 izb wytrzeźwień, z tego powodu osoby nietrzeźwe trafiają do policyjnych pomieszczeń dla zatrzymanych. Rzecznik Praw Obywatelskich Sylwia Gregorczyk-Abram zwróciła się do Ministerstwa Zdrowia o podjęcie działań chroniących życie i zdrowie tych osób."
+        },
+        {
+          "type": "paragraph",
+          "text": "W 2026 r. z internetu regularnie korzystało 90,7 proc. Polaków w wieku 16-74 lata, a z narzędzi sztucznej inteligencji - 39,8 proc. - wynika z danych GUS. Choć odsetek użytkowników AI wzrósł w Polsce w ciągu roku o 17,1 pkt proc., według Eurostatu niższy wynik w UE odnotowano jedynie we Włoszech."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kopalnia Wujek w Katowicach została wpisana do rejestru zabytków woj. śląskiego - poinformował PAP we wtorek Wojewódzki Urząd Ochrony Zabytków w Katowicach. Konserwator wskazał na architektoniczną i historyczną wartość obiektów, które zdecydował się objąć ochroną."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prokuratura Regionalna w Warszawie skierowała do Sądu Okręgowego w Warszawie trzeci akt oskarżenia w sprawie nieprawidłowości w Narodowym Centrum Badań i Rozwoju (NCBR) - poinformował we wtorek jej rzecznik prok. Mateusz Martyniuk."
+        },
+        {
+          "type": "heading",
+          "text": "WYDARZENIA Z ZAGRANICY"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wysłannik Donalda Trumpa Jared Kushner postawił Europie ultimatum: albo porozumiecie się z Rosją w sprawie nowego ładu bezpieczeństwa na kontynencie, albo USA nie będą rozważać udziału w gwarancjach bezpieczeństwa dla Ukrainy po zakończeniu wojny - poinformował w poniedziałek serwis Politico."
+        },
+        {
+          "type": "paragraph",
+          "text": "Izba Reprezentantów USA zagłosowała w poniedziałek jednogłośnie za przyjęciem ustawy o większej kontroli eksportu układów scalonych. Dzień wcześniej przyjął ją Senat. Dokument trafi teraz na biurko prezydenta Donalda Trumpa. Nie wiadomo, czy głowa państwa złoży pod nim podpis."
+        },
+        {
+          "type": "paragraph",
+          "text": "Komisja Europejska i szef Rady Europejskiej Antonio Costa wyrazili ubolewanie z powodu przyjęcia przez Kongres USA przepisów zaostrzających kontrolę eksportu technologii produkcji chipów do Chin. Bruksela sprzeciwia się narzucaniu państwom UE ograniczeń eksportowych i wzywa Waszyngton do rozmów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kanclerz Niemiec Friedrich Merz ocenił, że seria eksplozji w fabryce materiałów wybuchowych pod Belgradem najprawdopodobniej ma związek z wojną Rosji przeciwko Ukrainie. Podkreślił, że wojna ta jest wymierzona w porządek polityczny całej Europy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kanclerz Niemiec Friedrich Merz sprzeciwił się powołaniu federalno-landowej grupy roboczej, która miałaby zbadać możliwość delegalizacji prawicowo-populistycznej Alternatywy dla Niemiec (AfD). W tej sprawie szef rządu nie zgadza się z pięcioma premierami krajów związkowych z własnej partii CDU."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jensen Huang, szef giganta technologicznego Nvidia, przyznał w poniedziałek w liście do pracowników, że zawiódł ich i żałuje swoich błędów. Huang znalazł się w centrum skandalu w związku z romansem z kobietą, która może mieć powiązania z chińskim wywiadem."
+        },
+        {
+          "type": "paragraph",
+          "text": "Powołana przez prezydenta USA Donalda Trumpa, Rada Pokoju po poniedziałkowym spotkaniu z nowym premierem Izraela Gadim Ajzenkotem oceniła, że istnieje realna szansa na rozbrojenie Hamasu na drodze dyplomatycznej. Zastrzegła jednak, że czas na realizację tego celu będzie ograniczony - podał Reuters."
+        },
+        {
+          "type": "paragraph",
+          "text": "Komisja Europejska poinformowała w komunikacie, że we wtorek wypłaciła Ukrainie 9,82 mld euro w ramach unijnej pożyczki w wysokości 90 mld euro na lata 2026-2027. Większość środków zostanie przeznaczona na zakup uzbrojenia, w tym dronów, amunicji i systemów obrony powietrznej."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chiny i Rosja połączyły siły, przygotowując akcję szpiegowską wymierzoną w grupę brytyjskich posłów - pisze we wtorek dziennik „Daily Telegraph\". Jeśli doniesienia te się potwierdza, będzie to pierwszy taki przypadek na terytorium Wielkiej Brytanii."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent Ukrainy Wołodymyr Zełenski oświadczył we wtorek, że zaproponuje obecnemu ambasadorowi Ukrainy w Norwegii Ołeksijowi Hawryszowi objęcie stanowiska ambasadora w USA, a obecnemu ambasadorowi w Danii, Andrijowi Janewskiemu, kierowanie ambasadą w Wielkiej Brytanii."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rząd Donalda Trumpa pospiesznie przejmuje udziały w prywatnych firmach, płacąc pieniędzmi podatników. Osiem z 42 takich przedsiębiorstw ma powiązania z obecnymi lub byłymi członkami administracji. Finansowanie jest nieprzejrzyste, nie ma też podstaw prawnych - informuje w poniedziałek „Washington Post\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "Administracja Donalda Trumpa zgodziła się w poniedziałek, by fundacja biblioteki obecnego prezydenta kupiła nieruchomość obok Białego Domu - poinformował „Washington Post\". Transakcja opiewa na 25 milionów dolarów - to mniej niż jedna czwarta urzędowej wyceny."
+        },
+        {
+          "type": "paragraph",
+          "text": "Według badania, opartego na analizie słojów drzew, lasy silniej odpowiadają na rosnące stężenie dwutlenku węgla w atmosferze, niż przyjmowały wcześniejsze modele. Z większą siłą pomogą więc w ograniczaniu zmian klimatycznych. Naukowcy z Oregon State University (USA) mają dobre wiadomości odnośnie do możliwości ograniczania zmian klimatu."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wspierani przez Iran jemeńscy rebelianci Huti poinformowali we wtorek, że przeprowadzili atak na port w Dżizanie w południowo-zachodniej części Arabii Saudyjskiej, na zakłady gazowe Utmanijja we wschodniej części kraju oraz obiekty saudyjskiego giganta naftowego Aramco w stolicy, Rijadzie."
+        },
+        {
+          "type": "paragraph",
+          "text": "asa/ ana/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 21:04",
+      "content_sha256": "6b8fe147d33d2249b5601aefefb41a49727026c81f67cd6efe7b055786c8f537",
+      "saved_at": "2026-12-23T01:48:17+00:00",
+      "content_checked_at": "2026-12-23T01:48:17+00:00",
+      "sections": [
+        "skroty",
+        "makro",
+        "finanse",
+        "energia",
+        "technologie",
+        "przemysl",
+        "konsumpcja",
+        "nieruchomosci"
+      ],
+      "companies": [
+        "Asseco",
+        "Echo Investment",
+        "Energa",
+        "KGHM",
+        "Mirbud",
+        "Orlen",
+        "PZU",
+        "Unimot"
+      ],
+      "match_reasons": {
+        "skroty": [
+          "Skrót wiadomości"
+        ],
+        "makro": [
+          "Temat: inflacj",
+          "Temat: PKB",
+          "Temat: NBP",
+          "Temat: RPP",
+          "Temat: Fed"
+        ],
+        "finanse": [
+          "Firma: PZU",
+          "Temat: bank",
+          "Temat: ubezpieczen",
+          "Temat: ubezpiecz",
+          "Temat: fundusz",
+          "Temat: kredyt"
+        ],
+        "energia": [
+          "Firma: Orlen",
+          "Firma: KGHM",
+          "Firma: Energa",
+          "Firma: Unimot",
+          "Temat: energi",
+          "Temat: energety",
+          "Temat: ropy",
+          "Temat: paliw",
+          "Temat: węgl"
+        ],
+        "technologie": [
+          "Firma: Asseco",
+          "Temat: gry",
+          "Temat: AI",
+          "Temat: sztuczn* inteligenc",
+          "Temat: technologi"
+        ],
+        "przemysl": [
+          "Firma: Mirbud",
+          "Temat: przemysł",
+          "Temat: produkcj",
+          "Temat: obronn",
+          "Temat: zbrojeni",
+          "Temat: chemiczn"
+        ],
+        "konsumpcja": [
+          "Temat: konsumen",
+          "Temat: detaliczn",
+          "Temat: sprzedaż detaliczna",
+          "Temat: sprzedaży detalicznej"
+        ],
+        "nieruchomosci": [
+          "Firma: Echo Investment",
+          "Temat: nieruchomoś",
+          "Temat: deweloper",
+          "Temat: najmu",
+          "Temat: czynsz"
+        ]
+      },
+      "published_time": "21:04",
+      "published_at": "2026-12-22T21:04+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "W listopadzie 2026 r. wartość sprzedaży detalicznej przez Internet w cenach bieżących wzrosła o 17,0 proc. rdr - podał Główny Urząd Statystyczny.",
+          "Litewski Sejm przyjął we wtorek ustawę wprowadzającą w 2027 r. tymczasowy 36-procentowy podatek od nadzwyczajnych zysków przedsiębiorstw zajmujących się wydobyciem i przetwórstwem ropy naftowej.",
+          "Rząd przyjął projekt nowelizacji ustawy o funkcjonowaniu górnictwa węgla kamiennego, dzięki której pracownicy prywatnych zakładów górniczych zatrudnieni pod ziemią lub przy przeróbce węgla zyskają ochronę na wypadek upadłości zakładu - poinformował we wtorek rzecznik rządu Adam Szłapka."
+        ],
+        "interest_score": 47,
+        "impact_score": 36,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "Sprzedaż detaliczna w cenach stałych w listopadzie 2026 r. wzrosła o 5,4 proc. w ujęciu rocznym, a w ujęciu miesięcznym spadła o 1,8 proc. rdr."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "Orlen",
+            "sections": [
+              "energia"
+            ],
+            "terms": [
+              "ropa",
+              "ropy",
+              "paliw*",
+              "gaz",
+              "gazu",
+              "energi*",
+              "offshore",
+              "wiatrow*"
+            ],
+            "reason": "Paliwa, gaz i energetyka, w tym morska energetyka wiatrowa.",
+            "source": "https://raportroczny.orlen.pl/sprawozdanie-z-dzialalnosci/nasza-dzialalnosc-w-2025-r/energy/",
+            "relation": "Wymieniona w tekście",
+            "matched_topics": [],
+            "checked_at": "2026-10-07"
+          },
+          {
+            "name": "Asseco",
+            "sections": [
+              "technologie"
+            ],
+            "terms": [
+              "oprogramowan*",
+              "informaty*",
+              "cyfryzac*",
+              "AI",
+              "sztuczn* inteligenc*"
+            ],
+            "reason": "Producent oprogramowania; temat może dotyczyć popytu na rozwiązania informatyczne.",
+            "source": "https://inwestor.asseco.com/o-asseco/aktualnosci/asseco-najwiekszym-producentem-oprogramowania-w-europie-srodkowo-wschodniej-5425/",
+            "relation": "Wymieniona w tekście",
+            "matched_topics": [],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "6b8fe147d33d2249b5601aefefb41a49727026c81f67cd6efe7b055786c8f537"
+      }
+    },
+    {
+      "id": "3fdf06b4de010176",
+      "title": "Rada nadzorcza Polenergii powołała Wojciecha Orzecha na stanowisko prezesa",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/rada-nadzorcza-polenergii-powolala-wojciecha-orzecha-na-stanowisko-prezesa",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-23T01:48:17+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Rada nadzorcza Polenergii powołała Wojciecha Orzecha na stanowisko prezesa, co poprzedza wybór docelowego kandydata na to stanowisko - poinformowała spółka w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Zgodnie z treścią uchwały Rady Nadzorczej powołanie Pana Wojciecha Orzecha do pełnienia funkcji Prezesa Zarządu następuje z intencją zapewnienia ciągłości zarządzania w okresie poprzedzającym wybór docelowego kandydata na to stanowisko\" - napisano w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wojciech Orzech zrezygnował z członkostwa w radzie nadzorczej spółki."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "seb/ gor/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 19:46",
+      "content_sha256": "e52f3e5885168f82a0ff1530b23df2af52411300953f28cbc10b822a7982003e",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-23T01:48:17+00:00",
+      "content_checked_at": "2026-12-23T01:48:17+00:00",
+      "published_time": "19:46",
+      "published_at": "2026-12-22T19:46+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Rada nadzorcza Polenergii powołała Wojciecha Orzecha na stanowisko prezesa, co poprzedza wybór docelowego kandydata na to stanowisko - poinformowała spółka w komunikacie.",
+          "\"Zgodnie z treścią uchwały Rady Nadzorczej powołanie Pana Wojciecha Orzecha do pełnienia funkcji Prezesa Zarządu następuje z intencją zapewnienia ciągłości zarządzania w okresie poprzedzającym wybór docelowego kandydata na to stanowisko\" - napisano w komunikacie.",
+          "Wojciech Orzech zrezygnował z członkostwa w radzie nadzorczej spółki."
+        ],
+        "interest_score": 25,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "e52f3e5885168f82a0ff1530b23df2af52411300953f28cbc10b822a7982003e"
+      }
+    },
+    {
+      "id": "5493007523ee2419",
+      "title": "CI Games: wniosek o nowy program motywacyjny z emisją do 6% akcji dla ok. 20 kluczowych osób",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/ci-games-wniosek-o-nowy-program-motywacyjny-z-emisja-do-6-akcji-dla-ok-20",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-23T01:48:17+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Marek Tymiński, akcjonariusz i prezes CI Games, wnioskuje o przyjęcie nowego programu motywacyjnego skierowanego do kluczowych pracowników i współpracowników grupy, w tym członków zarządu - poinformowała spółka w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "W programie założono m.in. emisję maksymalnie 13.129.492 akcji serii N, czyli 6 proc. obecnego kapitału zakładowego spółki, łącznie za lata 2027–2029. Określono, że prawo do objęcia akcji powinno powstawać wyłącznie w razie istotnego wzrostu kursu akcji spółki ponad cenę emisyjną przyjętą w programie motywacyjnym, utrzymanego po premierze najbliższej gry spółki i że żadna akcja w ramach programu motywacyjnego nie powinna zostać wyemitowana przed 1 stycznia 2030 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Nowy program powinien nagradzać wyniki i długoterminowo wiązać ze spółką i grupą kapitałową CI Games wąską grupę kluczowych osób (około 20), w tym członków zarządu, a także pozwolić pozyskiwać wybrane nowe talenty do spółki i grupy kapitałowej CI Games\" - podano w uzasadnieniu do wniosku o zwołanie nadzwyczajnego walnego zgromadzenia spółki"
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "seb/ gor/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 19:29",
+      "content_sha256": "aad33a869ce59f218f30af2f973610e7b062056e1f57c95bf1549d87f6ca1536",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-23T01:48:17+00:00",
+      "content_checked_at": "2026-12-23T01:48:17+00:00",
+      "published_time": "19:29",
+      "published_at": "2026-12-22T19:29+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Marek Tymiński, akcjonariusz i prezes CI Games, wnioskuje o przyjęcie nowego programu motywacyjnego skierowanego do kluczowych pracowników i współpracowników grupy, w tym członków zarządu - poinformowała spółka w komunikacie.",
+          "W programie założono m.in. emisję maksymalnie 13.129.492 akcji serii N, czyli 6 proc. obecnego kapitału zakładowego spółki, łącznie za lata 2027–2029.",
+          "Określono, że prawo do objęcia akcji powinno powstawać wyłącznie w razie istotnego wzrostu kursu akcji spółki ponad cenę emisyjną przyjętą w programie motywacyjnym, utrzymanego po premierze najbliższej gry spółki i że żadna akcja w ramach programu motywacyjnego nie powinna zostać wyemitowana przed 1 stycznia 2030 r."
+        ],
+        "interest_score": 81,
+        "impact_score": 68,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "\"Nowy program powinien nagradzać wyniki i długoterminowo wiązać ze spółką i grupą kapitałową CI Games wąską grupę kluczowych osób (około 20), w tym członków zarządu, a także pozwolić pozyskiwać wybrane nowe talenty do spółki i grupy kapitałowej CI Games\" - podano w uzasadnieniu do wniosku o zwołanie nadzwyczajnego walnego zgromadzenia spółki"
+          },
+          {
+            "factor": "Zmiana kapitału lub wypłaty",
+            "excerpt": "W programie założono m.in. emisję maksymalnie 13.129.492 akcji serii N, czyli 6 proc. obecnego kapitału zakładowego spółki, łącznie za lata 2027–2029."
+          },
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "Określono, że prawo do objęcia akcji powinno powstawać wyłącznie w razie istotnego wzrostu kursu akcji spółki ponad cenę emisyjną przyjętą w programie motywacyjnym, utrzymanego po premierze najbliższej gry spółki i że żadna akcja w ramach programu motywacyjnego nie powinna zostać wyemitowana przed 1 stycznia 2030 r."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "aad33a869ce59f218f30af2f973610e7b062056e1f57c95bf1549d87f6ca1536"
+      }
+    },
+    {
+      "id": "7cc493d0837129cf",
+      "title": "Scanway: opcja na 10 teleskopów dla Vyomy wykonana, umowa opiewa łącznie na 24 teleskopy i ok. 4,9 mln euro",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/scanway-opcja-na-10-teleskopow-dla-vyomy-wykonana-umowa-opiewa-lacznie-na-24",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-23T01:48:17+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "W ramach umowy z europejską firmą Vyoma nastąpiło uruchomienie opcji na realizację dodatkowych 10 teleskopów - poinformował Scanway w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Umowa obejmuje obecnie dostawę łącznie 24 teleskopów optycznych, a jej łączna wartość wynosi ok. 4,9 mln euro."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dostawa dodatkowych 10 teleskopów przewidywana jest do końca grudnia 2027 roku."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Po rozszerzeniu współpracy umowa z Vyoma o wartości ok. 4,9 mln euro jest drugim co do wielkości kontraktem komercyjnym w historii spółki. W ocenie spółki, realizacja umowy tworzy potencjał znalezienia się przez Scanway w gronie pierwszych podmiotów na świecie zdolnych do seryjnego dostarczania teleskopów optycznych do systemów monitorowania obiektów na orbicie. Projekt jest ważnym etapem rozwoju seryjnej produkcji instrumentów optycznych w spółce oraz realizacji Strategii Spółki na lata 2026-2028\" - napisano w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "seb/ gor/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 18:36",
+      "content_sha256": "afccc346668285c97033d350f2227ba21a313e6c97ab03d3a3fea72424a15205",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-23T01:48:17+00:00",
+      "content_checked_at": "2026-12-23T01:48:17+00:00",
+      "published_time": "18:36",
+      "published_at": "2026-12-22T18:36+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "W ramach umowy z europejską firmą Vyoma nastąpiło uruchomienie opcji na realizację dodatkowych 10 teleskopów - poinformował Scanway w komunikacie.",
+          "Umowa obejmuje obecnie dostawę łącznie 24 teleskopów optycznych, a jej łączna wartość wynosi ok.",
+          "Dostawa dodatkowych 10 teleskopów przewidywana jest do końca grudnia 2027 roku."
+        ],
+        "interest_score": 47,
+        "impact_score": 26,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "W ramach umowy z europejską firmą Vyoma nastąpiło uruchomienie opcji na realizację dodatkowych 10 teleskopów - poinformował Scanway w komunikacie."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "afccc346668285c97033d350f2227ba21a313e6c97ab03d3a3fea72424a15205"
+      }
+    },
+    {
+      "id": "59b9fd156d4b42a2",
+      "title": "GPM Vindexus wyemituje do 145 718 obligacji serii B3 o wartości do 14,57 mln zł",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/gpm-vindexus-wyemituje-do-145-718-obligacji-serii-b3-o-wartosci-do-1457-mln-zl",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: obligacj"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-23T01:48:17+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "GPM Vindexus wydłużył termin obowiązywania programu emisji obligacji z 31 grudnia 2026 r. do 31 marca 2027 r. oraz zdecydował w sprawie emisji obligacji serii B3 - poinformowała spółka w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Spółka zamierza przeprowadzić w ramach programu ofertę publiczną nie więcej niż 145.718 obligacji serii B3 o maksymalnej łącznej wartości nominalnej nie wyższej niż 14.571.800 zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "seb/ gor/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 18:22",
+      "content_sha256": "fe70593f4cb424f9c67d5798fea4f019bcf291ddeec91b334ffd1f4b4ef21a17",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-23T01:48:17+00:00",
+      "content_checked_at": "2026-12-23T01:48:17+00:00",
+      "published_time": "18:22",
+      "published_at": "2026-12-22T18:22+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "GPM Vindexus wydłużył termin obowiązywania programu emisji obligacji z 31 grudnia 2026 r. do 31 marca 2027 r. oraz zdecydował w sprawie emisji obligacji serii B3 - poinformowała spółka w komunikacie.",
+          "Spółka zamierza przeprowadzić w ramach programu ofertę publiczną nie więcej niż 145.718 obligacji serii B3 o maksymalnej łącznej wartości nominalnej nie wyższej niż 14.571.800 zł."
+        ],
+        "interest_score": 49,
+        "impact_score": 30,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Zmiana kapitału lub wypłaty",
+            "excerpt": "GPM Vindexus wydłużył termin obowiązywania programu emisji obligacji z 31 grudnia 2026 r. do 31 marca 2027 r. oraz zdecydował w sprawie emisji obligacji serii B3 - poinformowała spółka w komunikacie."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "fe70593f4cb424f9c67d5798fea4f019bcf291ddeec91b334ffd1f4b4ef21a17"
+      }
+    },
+    {
+      "id": "2815ba1ad781bede",
+      "title": "Dzień na rynkach: giełdy w Europie na plusach czwartą sesję z rzędu",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/dzien-na-rynkach-gieldy-w-europie-na-plusach-czwarta-sesje-z-rzedu",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-23T01:48:17+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Indeksy w Europie zwyżkowały na koniec sesji we wtorek, notując czwartą wzrostową sesję z rzędu. Inwestorzy powracają do ryzyka po wcześniejszym okresie wyprzedaży na rynkach."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na zamknięciu sesji indeks Euro Stoxx 50 zyskał 0,22 proc., niemiecki DAX zwyżkował o 0,64 proc., francuski CAC 40 poszedł w górę o 0,55 proc., a brytyjski FTSE wzrósł o 0,45 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Benchmarkowy indeks Stoxx Europe 600 zwyżkował o 0,55 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Indeks Stoxx 600 zakończył czwartą z rzędu sesję ze wzrostami, odreagowując wyprzedaż, która była efektem obaw o utrzymywanie się stóp proc. na wysokim poziomie przez dłuższy czas oraz niepewności co do perspektyw wzrostu gospodarczego."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Rajd może mieć miejsce niezależnie od istniejących ryzyk, na tym właśnie polega magia tzw. rajdu Świętego Mikołaja” – stwierdziła Ipek Ozkardeskaya, starsza analityczka w Swissquote."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ozkardeskaya wskazywała jednak, że wciąż istnieją wątpliwości, czy ta zmiana nastrojów okaże się trwała."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Biorąc pod uwagę wyższe rentowności obligacji oraz ceny ropy naftowej, fundamenty stojące za tymi wzrostami nie wydają się wystarczająco solidne, aby utrzymać tendencję wzrostową w dłuższym terminie” – dodała."
+        },
+        {
+          "type": "paragraph",
+          "text": "Akcje producentów sprzętu do wytwarzania chipów, ASML oraz BE Semiconductor spadły o 3 proc. i 4 proc. odpowiednio, a notowania spółki Aixtron zniżkowały o 4,5 proc. po tym, jak Izba Reprezentantów USA zatwierdziła przepisy ograniczające eksport zaawansowanych układów scalonych wykorzystywanych w technologiach sztucznej inteligencji do Chin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Reckitt Benckiser Group spadł o 7,5 proc., najmocniej od 2 lat. Spółka obniżyła swoje prognozy przychodów ze względu na słabnący popyt w Chinach."
+        },
+        {
+          "type": "paragraph",
+          "text": "SIG Group zyskał 3,5 proc. Analitycy Jefferies podwyższyli rekomendację dla akcji spółki do \"kupuj\" z \"trzymaj\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "Boozt AB wzrósł o 8,5 proc. po odkupie akcji własnych przez spółkę."
+        },
+        {
+          "type": "heading",
+          "text": "RYNKI AKCJI"
+        },
+        {
+          "type": "paragraph",
+          "text": "Indeks S&P 500 zniżkuje o 0,65 proc., Dow Jones Industrial traci 0,17 proc., a Nasdaq Comp. spada o 1,36 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Akcje EQT rosną o 3,5 proc., a Nvidii spadają o 4 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Indeks VIX, miara oczekiwanej zmienności i instrument oceny sentymentu, zniżkuje do 17,56 pkt."
+        },
+        {
+          "type": "heading",
+          "text": "RYNKI OBLIGACJI"
+        },
+        {
+          "type": "paragraph",
+          "text": "Rentowność 10-letnich UST rośnie o 1 pb. do 5,02 proc. Dochodowość 30-letnich UST zwyżkuje o 1 pb. do 5,41 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Spread między dwuletnimi a dziesięcioletnimi UST wynosi +16 pb. Spread między amerykańskimi obligacjami 3-miesięcznymi a 10-letnimi wynosi obecnie +57 pb."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rentowność 10-letnich niemieckich bundów rośnie o 3 pb. do 3,23 proc."
+        },
+        {
+          "type": "heading",
+          "text": "WALUTY"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dolar umacnia się o 0,01 proc. wobec koszyka walut do 106,15 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Eurodolar osłabia się o 0,01 proc. do 1,0697."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kwotowanie USD/JPY spada o 0,01 proc. do 161,62."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurs funta zwyżkuje o 0,08 proc. wobec dolara do 1,2781."
+        },
+        {
+          "type": "heading",
+          "text": "SUROWCE"
+        },
+        {
+          "type": "paragraph",
+          "text": "Na rynku ropy kontrakty na WTI na styczeń zwyżkują o 3,5 proc. do 84,53 USD za baryłkę, a lutowe futures na Brent rosną o 3,1 proc. do 93,42 USD/b."
+        },
+        {
+          "type": "paragraph",
+          "text": "Benchmarkowe kontrakty na gaz w Amsterdamie (ICE Endex Dutch TTF) zwyżkują o 1,4 proc. do 69,40 euro za MWh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Srebro zniżkuje o 1,95 proc. do poziomu 41,48 USD za uncję, a złoto spada o 0,62 proc. do 3.613 USD za uncję."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "kek/ gor/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 18:08",
+      "content_sha256": "6cdd4f69f1925294cdf723c423545df79cf3297c8aab6332be36cf16feca6ee7",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-23T01:48:17+00:00",
+      "content_checked_at": "2026-12-23T01:48:17+00:00",
+      "published_time": "18:08",
+      "published_at": "2026-12-22T18:08+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Indeksy w Europie zwyżkowały na koniec sesji we wtorek, notując czwartą wzrostową sesję z rzędu.",
+          "Na zamknięciu sesji indeks Euro Stoxx 50 zyskał 0,22 proc., niemiecki DAX zwyżkował o 0,64 proc., francuski CAC 40 poszedł w górę o 0,55 proc., a brytyjski FTSE wzrósł o 0,45 proc.",
+          "Indeks Stoxx 600 zakończył czwartą z rzędu sesję ze wzrostami, odreagowując wyprzedaż, która była efektem obaw o utrzymywanie się stóp proc. na wysokim poziomie przez dłuższy czas oraz niepewności co do perspektyw wzrostu gospodarczego."
+        ],
+        "interest_score": 51,
+        "impact_score": 32,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "Na zamknięciu sesji indeks Euro Stoxx 50 zyskał 0,22 proc., niemiecki DAX zwyżkował o 0,64 proc., francuski CAC 40 poszedł w górę o 0,55 proc., a brytyjski FTSE wzrósł o 0,45 proc."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "6cdd4f69f1925294cdf723c423545df79cf3297c8aab6332be36cf16feca6ee7"
+      }
+    },
+    {
+      "id": "ba9228d1d0b3a5a4",
+      "title": "Novisa Development sp. z o.o.: obligacje serii A1 będą notowane pod nazwą serii A od 29 grudnia 2026 r.",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/novisa-development-sp-z-oo-obligacje-serii-a1-beda-notowane-pod-nazwa-serii-od",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: obligacj"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-23T01:48:17+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Komunikat Giełdy Papierów Wartościowych w Warszawie S.A. z dnia 22 grudnia 2026 r. (CATALYST)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Giełda Papierów Wartościowych w Warszawie S.A. informuje, że od dnia 29 grudnia 2026 r. obligacje na okaziciela spółki NOVISA DEVELOPMENT Sp. z o.o. serii A (NOV0929), oznaczone kodem „PLO468100014”, oraz serii A1 (NOI0929) oznaczone kodem „PLO468100022”, zgodnie z Oświadczeniem nr 1392/2026 Krajowego Depozytu Papierów Wartościowych S.A. z dnia 22 grudnia 2026 r., będą notowane pod nazwą skróconą (NOV0929) i oznaczone kodem „PLO468100014”."
+        },
+        {
+          "type": "paragraph",
+          "text": "kom abs/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 17:57",
+      "content_sha256": "45954b36f4182b3ca9f7b9757233b4a3250055cb4d2cc6b5a1f37f2cb69a327a",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-23T01:48:17+00:00",
+      "content_checked_at": "2026-12-23T01:48:17+00:00",
+      "published_time": "17:57",
+      "published_at": "2026-12-22T17:57+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Giełda Papierów Wartościowych w Warszawie S.A. informuje, że od dnia 29 grudnia 2026 r. obligacje na okaziciela spółki NOVISA DEVELOPMENT Sp. z o.o. serii A (NOV0929), oznaczone kodem „PLO468100014”, oraz serii A1 (NOI0929) oznaczone kodem „PLO468100022”, zgodnie z Oświadczeniem nr 1392/2026 Krajowego Depozytu Papierów Wartościowych S.A. z dnia 22 grudnia 2026 r., będą notowane pod nazwą skróconą (NOV0929) i oznaczone kodem „PLO468100014”.",
+          "To krótka informacja rynkowa; szczegóły i źródło danych sprawdzisz w pełnym tekście."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "45954b36f4182b3ca9f7b9757233b4a3250055cb4d2cc6b5a1f37f2cb69a327a"
+      }
+    },
+    {
+      "id": "ed48d17d7dda78a6",
+      "title": "MILISYSTEM: 74 817 892 akcji serii D zadebiutuje na NewConnect 4 stycznia 2027 r.",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/milisystem-74-817-892-akcji-serii-d-zadebiutuje-na-newconnect-4-stycznia-2027-r",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-23T01:48:17+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Uchwała Nr 1805/2026 Zarządu Giełdy Papierów Wartościowych w Warszawie S.A. z dnia 22 grudnia 2026 r. w sprawie wyznaczenia pierwszego dnia notowania w alternatywnym systemie obrotu na rynku NewConnect akcji zwykłych na okaziciela serii D spółki MILISYSTEM S.A."
+        },
+        {
+          "type": "paragraph",
+          "text": "§ 1"
+        },
+        {
+          "type": "paragraph",
+          "text": "Na podstawie § 7 ust. 1, 2 i 5 Regulaminu Alternatywnego Systemu Obrotu oraz § 2"
+        },
+        {
+          "type": "paragraph",
+          "text": "ust. 1 Załącznika Nr 2 do Regulaminu Alternatywnego Systemu Obrotu, Zarząd"
+        },
+        {
+          "type": "paragraph",
+          "text": "Giełdy postanawia:"
+        },
+        {
+          "type": "paragraph",
+          "text": "1) określić dzień 4 stycznia 2027 r. jako dzień pierwszego notowania"
+        },
+        {
+          "type": "paragraph",
+          "text": "w alternatywnym systemie obrotu na rynku NewConnect 74.817.892"
+        },
+        {
+          "type": "paragraph",
+          "text": "(siedemdziesiąt cztery miliony osiemset siedemnaście tysięcy osiemset"
+        },
+        {
+          "type": "paragraph",
+          "text": "dziewięćdziesiąt dwa) akcji zwykłych na okaziciela serii D spółki"
+        },
+        {
+          "type": "paragraph",
+          "text": "MILISYSTEM S.A., o wartości nominalnej 0,10 zł (dziesięć groszy) każda,"
+        },
+        {
+          "type": "paragraph",
+          "text": "oznaczonych kodem „PL2INTC00059”, pod warunkiem dokonania przez Krajowy"
+        },
+        {
+          "type": "paragraph",
+          "text": "Depozyt Papierów Wartościowych S.A w dniu 4 stycznia 2027 r. asymilacji tych"
+        },
+        {
+          "type": "paragraph",
+          "text": "akcji z notowanymi akcjami tej spółki oznaczonymi kodem „PL2INTC00018”;"
+        },
+        {
+          "type": "paragraph",
+          "text": "2) notować akcje, o których mowa w pkt 1), w systemie notowań ciągłych"
+        },
+        {
+          "type": "paragraph",
+          "text": "pod nazwą skróconą „MILISYS” i oznaczeniem „MLM”."
+        },
+        {
+          "type": "paragraph",
+          "text": "§ 2"
+        },
+        {
+          "type": "paragraph",
+          "text": "Uchwała wchodzi w życie z dniem podjęcia."
+        },
+        {
+          "type": "paragraph",
+          "text": "kom abs"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 17:45",
+      "content_sha256": "025e11fabd91465e61b7adadc3cb4043982fcf64a33fe6db0fd3bb9aacbbacf0",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-23T01:48:17+00:00",
+      "content_checked_at": "2026-12-23T01:48:17+00:00",
+      "published_time": "17:45",
+      "published_at": "2026-12-22T17:45+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Uchwała Nr 1805/2026 Zarządu Giełdy Papierów Wartościowych w Warszawie S.A. z dnia 22 grudnia 2026 r. w sprawie wyznaczenia pierwszego dnia notowania w alternatywnym systemie obrotu na rynku NewConnect akcji zwykłych na okaziciela serii D spółki MILISYSTEM S.A.",
+          "pod nazwą skróconą „MILISYS” i oznaczeniem „MLM”."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "025e11fabd91465e61b7adadc3cb4043982fcf64a33fe6db0fd3bb9aacbbacf0"
+      }
+    },
+    {
+      "id": "3f1b90f99b948e5d",
+      "title": "Mirbud wprowadza 100 000 obligacji serii B na Catalyst",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/mirbud-wprowadza-100-000-obligacji-serii-b-na-catalyst",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro",
+        "przemysl"
+      ],
+      "companies": [
+        "Mirbud"
+      ],
+      "match_reasons": {
+        "makro": [
+          "Temat: obligacj"
+        ],
+        "przemysl": [
+          "Firma: Mirbud"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-23T01:48:17+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Uchwała Nr 1803/2026 Zarządu Giełdy Papierów Wartościowych w Warszawie S.A. z dnia 22 grudnia 2026 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "w sprawie wprowadzenia do alternatywnego systemu obrotu na Catalyst obligacji na okaziciela serii B"
+        },
+        {
+          "type": "paragraph",
+          "text": "spółki MIRBUD S.A."
+        },
+        {
+          "type": "paragraph",
+          "text": "§ 1"
+        },
+        {
+          "type": "paragraph",
+          "text": "Na podstawie § 3 ust. 1 i 2 oraz § 5 ust. 1 Regulaminu Alternatywnego Systemu"
+        },
+        {
+          "type": "paragraph",
+          "text": "Obrotu, Zarząd Giełdy postanawia wprowadzić do alternatywnego systemu obrotu"
+        },
+        {
+          "type": "paragraph",
+          "text": "na Catalyst 100.000 (sto tysięcy) obligacji na okaziciela serii B spółki MIRBUD S.A.,"
+        },
+        {
+          "type": "paragraph",
+          "text": "o wartości nominalnej 1.000 zł (jeden tysiąc złotych) każda."
+        },
+        {
+          "type": "paragraph",
+          "text": "§ 2"
+        },
+        {
+          "type": "paragraph",
+          "text": "Uchwała wchodzi w życie z dniem podjęcia."
+        },
+        {
+          "type": "paragraph",
+          "text": "kom abs/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 17:43",
+      "content_sha256": "6df7bffecbada385c3c5ec48e9b4faae374e57643dfee915c662bc947496bcc6",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-23T01:48:17+00:00",
+      "content_checked_at": "2026-12-23T01:48:17+00:00",
+      "published_time": "17:43",
+      "published_at": "2026-12-22T17:43+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Uchwała Nr 1803/2026 Zarządu Giełdy Papierów Wartościowych w Warszawie S.A. z dnia 22 grudnia 2026 r.",
+          "o wartości nominalnej 1.000 zł (jeden tysiąc złotych) każda."
+        ],
+        "interest_score": 33,
+        "impact_score": 20,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "6df7bffecbada385c3c5ec48e9b4faae374e57643dfee915c662bc947496bcc6"
+      }
+    },
+    {
+      "id": "55823b57dbfd44f3",
+      "title": "Bank Pekao: obligacje kapitałowe serii ATP1 zadebiutują na Catalyst 29 grudnia 2026 r.",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/bank-pekao-obligacje-kapitalowe-serii-atp1-zadebiutuja-na-catalyst-29-grudnia",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro",
+        "finanse"
+      ],
+      "companies": [
+        "Pekao"
+      ],
+      "match_reasons": {
+        "makro": [
+          "Temat: obligacj"
+        ],
+        "finanse": [
+          "Firma: Pekao",
+          "Temat: bank"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-23T01:48:17+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Uchwała Nr 1804/2026 Zarządu Giełdy Papierów Wartościowych w Warszawie S.A. z dnia 22 grudnia 2026 r. w sprawie wyznaczenia pierwszego dnia notowania w alternatywnym systemie obrotu na Catalyst obligacji kapitałowych na okaziciela serii ATP1 spółki BANK POLSKA KASA OPIEKI S.A."
+        },
+        {
+          "type": "paragraph",
+          "text": "§ 1"
+        },
+        {
+          "type": "paragraph",
+          "text": "Na podstawie § 7 ust. 1, 2 i 5 Regulaminu Alternatywnego Systemu Obrotu oraz § 2"
+        },
+        {
+          "type": "paragraph",
+          "text": "ust. 1 i § 74 ust. 1a-1d Załącznika Nr 2 do Regulaminu Alternatywnego Systemu"
+        },
+        {
+          "type": "paragraph",
+          "text": "Obrotu, Zarząd Giełdy postanawia:"
+        },
+        {
+          "type": "paragraph",
+          "text": "1) określić dzień 29 grudnia 2026 r. jako dzień pierwszego notowania"
+        },
+        {
+          "type": "paragraph",
+          "text": "w alternatywnym systemie obrotu na Catalyst 1.000 (jeden tysiąc) obligacji"
+        },
+        {
+          "type": "paragraph",
+          "text": "kapitałowych na okaziciela serii ATP1 spółki BANK POLSKA KASA OPIEKI S.A.,"
+        },
+        {
+          "type": "paragraph",
+          "text": "o wartości nominalnej 500.000 zł (pięćset tysięcy złotych) każda, oznaczonych"
+        },
+        {
+          "type": "paragraph",
+          "text": "przez Krajowy Depozyt Papierów Wartościowych S.A. kodem „PLPEKAO00396”"
+        },
+        {
+          "type": "paragraph",
+          "text": "2) notować obligacje kapitałowe, o których mowa w pkt 1), w systemie notowań"
+        },
+        {
+          "type": "paragraph",
+          "text": "ciągłych:"
+        },
+        {
+          "type": "paragraph",
+          "text": "a) w klasie notowań, o której mowa w § 74 ust. 1a Załącznika Nr 2 do Regulaminu"
+        },
+        {
+          "type": "paragraph",
+          "text": "Alternatywnego Systemu Obrotu,"
+        },
+        {
+          "type": "paragraph",
+          "text": "b) pod nazwą skróconą „PEO01PERP-K”."
+        },
+        {
+          "type": "paragraph",
+          "text": "§ 2"
+        },
+        {
+          "type": "paragraph",
+          "text": "Obligacje kapitałowe, o których mowa w § 1, mogą być przedmiotem obrotu"
+        },
+        {
+          "type": "paragraph",
+          "text": "na Catalyst dokonywanego wyłącznie przez Członków Rynku, o których mowa"
+        },
+        {
+          "type": "paragraph",
+          "text": "w § 19c Regulaminu Alternatywnego Systemu Obrotu, na rachunek własny lub na"
+        },
+        {
+          "type": "paragraph",
+          "text": "rachunek innych podmiotów będących klientami profesjonalnymi w rozumieniu"
+        },
+        {
+          "type": "paragraph",
+          "text": "art. 3 pkt 39b lit. a-m ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami"
+        },
+        {
+          "type": "paragraph",
+          "text": "finansowymi."
+        },
+        {
+          "type": "paragraph",
+          "text": "§ 3"
+        },
+        {
+          "type": "paragraph",
+          "text": "Na podstawie § 49fa ust. 1 i 2, § 49a ust. 4 i § 129c Załącznika Nr 2 do Regulaminu"
+        },
+        {
+          "type": "paragraph",
+          "text": "Alternatywnego Systemu Obrotu określa się, że dla obligacji, o których mowa w § 1:"
+        },
+        {
+          "type": "paragraph",
+          "text": "1) nie ma płynnego rynku,"
+        },
+        {
+          "type": "paragraph",
+          "text": "2) minimalna wartość zleceń „cross” wynosi 10.000 zł,"
+        },
+        {
+          "type": "paragraph",
+          "text": "3) minimalna wartość transakcji pakietowej wynosi 75.000 zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "§ 4"
+        },
+        {
+          "type": "paragraph",
+          "text": "Uchwała wchodzi w życie z dniem podjęcia."
+        },
+        {
+          "type": "paragraph",
+          "text": "kom abs"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 17:43",
+      "content_sha256": "c8123b853428a0a88a334cd2d2da1f074701fbdcf71d404aa11eac5c77ea6ddb",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-23T01:48:17+00:00",
+      "content_checked_at": "2026-12-23T01:48:17+00:00",
+      "published_time": "17:43",
+      "published_at": "2026-12-22T17:43+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Uchwała Nr 1804/2026 Zarządu Giełdy Papierów Wartościowych w Warszawie S.A. z dnia 22 grudnia 2026 r. w sprawie wyznaczenia pierwszego dnia notowania w alternatywnym systemie obrotu na Catalyst obligacji kapitałowych na okaziciela serii ATP1 spółki BANK POLSKA KASA OPIEKI S.A.",
+          "a) w klasie notowań, o której mowa w § 74 ust.",
+          "3) minimalna wartość transakcji pakietowej wynosi 75.000 zł."
+        ],
+        "interest_score": 33,
+        "impact_score": 20,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [
+          {
+            "name": "PKO BP",
+            "sections": [
+              "finanse",
+              "makro"
+            ],
+            "terms": [
+              "stop* procentow*",
+              "RPP",
+              "kredyt*",
+              "bank*",
+              "NBP"
+            ],
+            "reason": "Działalność bankowa; temat może dotyczyć kosztu finansowania, popytu na kredyt lub wyniku odsetkowego.",
+            "source": "https://www.pkobp.pl/o-banku",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "bank*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "c8123b853428a0a88a334cd2d2da1f074701fbdcf71d404aa11eac5c77ea6ddb"
+      }
+    },
+    {
+      "id": "20e9da432c5d412c",
+      "title": "GPW wprowadza do obrotu 3554 certyfikaty inwestycyjne serii DG funduszu Eques Aktywnego Inwestowania FIZ",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/gpw-wprowadza-do-obrotu-3554-certyfikaty-inwestycyjne-serii-dg-funduszu-eques",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "finanse"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "finanse": [
+          "Temat: fundusz"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-23T01:48:17+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Uchwała Nr 1808/2026 Zarządu Giełdy Papierów Wartościowych w Warszawie S.A. z dnia 22 grudnia 2026 r. w sprawie wprowadzenia do obrotu giełdowego na Głównym Rynku GPW certyfikatów inwestycyjnych serii DG emitowanych przez EQUES AKTYWNEGO INWESTOWANIA FUNDUSZ INWESTYCYJNY ZAMKNIĘTY"
+        },
+        {
+          "type": "paragraph",
+          "text": "§ 1"
+        },
+        {
+          "type": "paragraph",
+          "text": "Na podstawie § 36, § 37 i § 38 ust. 1 i 3 Regulaminu Giełdy oraz § 2 ust. 1 Działu"
+        },
+        {
+          "type": "paragraph",
+          "text": "IV Szczegółowych Zasad Obrotu Giełdowego, Zarząd Giełdy postanawia wprowadzić"
+        },
+        {
+          "type": "paragraph",
+          "text": "z dniem 30 grudnia 2026 r. do obrotu giełdowego na rynku podstawowym 3.554"
+        },
+        {
+          "type": "paragraph",
+          "text": "(trzy tysiące pięćset pięćdziesiąt cztery) certyfikaty inwestycyjne serii DG"
+        },
+        {
+          "type": "paragraph",
+          "text": "emitowane przez EQUES AKTYWNEGO INWESTOWANIA FUNDUSZ INWESTYCYJNY"
+        },
+        {
+          "type": "paragraph",
+          "text": "ZAMKNIĘTY, pod warunkiem dokonania przez Krajowy Depozyt Papierów"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wartościowych S.A. w dniu 30 grudnia 2026 r. rejestracji tych certyfikatów"
+        },
+        {
+          "type": "paragraph",
+          "text": "i oznaczenia ich kodem „PLC240000131”."
+        },
+        {
+          "type": "paragraph",
+          "text": "§ 2"
+        },
+        {
+          "type": "paragraph",
+          "text": "Uchwała wchodzi w życie z dniem podjęcia."
+        },
+        {
+          "type": "paragraph",
+          "text": "kom abs"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 17:32",
+      "content_sha256": "c96d1baa25b71bd83d189e431f2d401bf4e297bcf370e979dfffbfd48d703d22",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-23T01:48:17+00:00",
+      "content_checked_at": "2026-12-23T01:48:17+00:00",
+      "published_time": "17:32",
+      "published_at": "2026-12-22T17:32+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "GPW wprowadza do obrotu 3554 certyfikaty inwestycyjne serii DG funduszu Eques Aktywnego Inwestowania FIZ.",
+          "Szczegóły i dane źródłowe sprawdzisz w pełnej treści artykułu."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "c96d1baa25b71bd83d189e431f2d401bf4e297bcf370e979dfffbfd48d703d22"
+      }
+    },
+    {
+      "id": "0245cd27e02f2bc2",
+      "title": "KOLEJKOWO: 160 000 akcji serii D wprowadzonych do obrotu na NewConnect",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/kolejkowo-160-000-akcji-serii-d-wprowadzonych-do-obrotu-na-newconnect",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "przemysl"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "przemysl": [
+          "Temat: kolej"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-23T01:48:17+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Uchwała Nr 1806/2026 Zarządu Giełdy Papierów Wartościowych w Warszawie S.A. z dnia 22 grudnia 2026 r. w sprawie wprowadzenia do alternatywnego systemu obrotu na rynku NewConnect akcji zwykłych na okaziciela serii D spółki KOLEJKOWO S.A."
+        },
+        {
+          "type": "paragraph",
+          "text": "§ 1"
+        },
+        {
+          "type": "paragraph",
+          "text": "Na podstawie § 3 ust. 1, § 3b ust. 1 oraz § 5 ust. 1 Regulaminu Alternatywnego"
+        },
+        {
+          "type": "paragraph",
+          "text": "Systemu Obrotu, Zarząd Giełdy postanawia wprowadzić do alternatywnego systemu"
+        },
+        {
+          "type": "paragraph",
+          "text": "obrotu na rynku NewConnect 160.000 (sto sześćdziesiąt tysięcy) akcji zwykłych"
+        },
+        {
+          "type": "paragraph",
+          "text": "na okaziciela serii D spółki KOLEJKOWO S.A., o wartości nominalnej 0,10 zł (dziesięć"
+        },
+        {
+          "type": "paragraph",
+          "text": "groszy) każda."
+        },
+        {
+          "type": "paragraph",
+          "text": "§ 2"
+        },
+        {
+          "type": "paragraph",
+          "text": "Uchwała wchodzi w życie z dniem podjęcia."
+        },
+        {
+          "type": "paragraph",
+          "text": "kom abs"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 17:29",
+      "content_sha256": "c10c83b6009c0b82ffd4811f92bd29cd653cfa31400216e701520aa841eb1f3f",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-23T01:48:17+00:00",
+      "content_checked_at": "2026-12-23T01:48:17+00:00",
+      "published_time": "17:29",
+      "published_at": "2026-12-22T17:29+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Uchwała Nr 1806/2026 Zarządu Giełdy Papierów Wartościowych w Warszawie S.A. z dnia 22 grudnia 2026 r. w sprawie wprowadzenia do alternatywnego systemu obrotu na rynku NewConnect akcji zwykłych na okaziciela serii D spółki KOLEJKOWO S.A.",
+          "To krótka informacja rynkowa; szczegóły i źródło danych sprawdzisz w pełnym tekście."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [
+          {
+            "name": "Budimex",
+            "sections": [
+              "przemysl"
+            ],
+            "terms": [
+              "budownictw*",
+              "infrastruktur*",
+              "kolej*",
+              "drog*",
+              "kontrakt*"
+            ],
+            "reason": "Budownictwo infrastrukturalne i kolejowe; możliwy związek z popytem na inwestycje i kontrakty.",
+            "source": "https://budimex.pl/o-nas/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "kolej*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "c10c83b6009c0b82ffd4811f92bd29cd653cfa31400216e701520aa841eb1f3f"
+      }
+    },
+    {
+      "id": "0ccc48736ce9dc01",
+      "title": "GPW wprowadza 459 certyfikatów inwestycyjnych serii BY funduszu EQUES Akcji Sektora Prywatnego FIZ do obrotu",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/gpw-wprowadza-459-certyfikatow-inwestycyjnych-serii-funduszu-eques-akcji",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "finanse"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "finanse": [
+          "Temat: fundusz"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-23T01:48:17+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Uchwała Nr 1807/2026 Zarządu Giełdy Papierów Wartościowych w Warszawie S.A. z dnia 22 grudnia 2026 r. w sprawie wprowadzenia do obrotu giełdowego na Głównym Rynku GPW certyfikatów inwestycyjnych serii BY emitowanych przez EQUES AKCJI SEKTORA RYWATNEGO FUNDUSZ INWESTYCYJNY ZAMKNIĘTY"
+        },
+        {
+          "type": "paragraph",
+          "text": "§ 1"
+        },
+        {
+          "type": "paragraph",
+          "text": "Na podstawie § 36, § 37 i § 38 ust. 1 i 3 Regulaminu Giełdy oraz § 2 ust. 1 Działu"
+        },
+        {
+          "type": "paragraph",
+          "text": "IV Szczegółowych Zasad Obrotu Giełdowego, Zarząd Giełdy postanawia wprowadzić"
+        },
+        {
+          "type": "paragraph",
+          "text": "z dniem 30 grudnia 2026 r. do obrotu giełdowego na rynku podstawowym 459"
+        },
+        {
+          "type": "paragraph",
+          "text": "(czterysta pięćdziesiąt dziewięć) certyfikatów inwestycyjnych serii BY emitowanych"
+        },
+        {
+          "type": "paragraph",
+          "text": "przez EQUES AKCJI SEKTORA PRYWATNEGO FUNDUSZ INWESTYCYJNY"
+        },
+        {
+          "type": "paragraph",
+          "text": "ZAMKNIĘTY, pod warunkiem dokonania przez Krajowy Depozyt Papierów"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wartościowych S.A. w dniu 30 grudnia 2026 r. rejestracji tych certyfikatów"
+        },
+        {
+          "type": "paragraph",
+          "text": "i oznaczenia ich kodem „PLC239800079”."
+        },
+        {
+          "type": "paragraph",
+          "text": "§ 2"
+        },
+        {
+          "type": "paragraph",
+          "text": "Uchwała wchodzi w życie z dniem podjęcia."
+        },
+        {
+          "type": "paragraph",
+          "text": "kom abs"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 17:29",
+      "content_sha256": "eaf8306935bb08ec3a71e3c48fb8359577a79db523334b0834f030708b12f8f9",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-23T01:48:17+00:00",
+      "content_checked_at": "2026-12-23T01:48:17+00:00",
+      "published_time": "17:29",
+      "published_at": "2026-12-22T17:29+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "GPW wprowadza 459 certyfikatów inwestycyjnych serii BY funduszu EQUES Akcji Sektora Prywatnego FIZ do obrotu.",
+          "Szczegóły i dane źródłowe sprawdzisz w pełnej treści artykułu."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "eaf8306935bb08ec3a71e3c48fb8359577a79db523334b0834f030708b12f8f9"
+      }
+    },
+    {
+      "id": "f935f85cfab112fc",
+      "title": "Prezydent podpisał ustawę zamrażającą ceny gazu w 2027 r. dla gospodarstw domowych i innych odbiorców",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/prezydent-podpisal-ustawe-zamrazajaca-ceny-gazu-w-2027-r-dla-gospodarstw",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "energia"
+      ],
+      "companies": [
+        "Orlen"
+      ],
+      "match_reasons": {
+        "energia": [
+          "Firma: Orlen",
+          "Temat: energi",
+          "Temat: gazu",
+          "Temat: gazow"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-23T01:48:17+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Prezydent Karol Nawrocki podpisał we wtorek ustawę, która zamraża ceny gazu ziemnego w taryfie dla odbiorców chronionych, w tym gospodarstw domowych, na poziomie 197,29 zł/MWh netto w 2027 r., czyli takim jak w 2026 r. Według resortu energii z osłon skorzysta 7,5 mln gospodarstw domowych, a ich koszt ma pokryć nowa danina gazowa nałożona na Orlen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Poza gospodarstwami domowymi, osłoną mają zostać objęte także wspólnoty i spółdzielnie mieszkaniowe oraz podmioty użyteczności publicznej, m.in. szpitale, przychodnie, szkoły, żłobki, kościoły, organizacje pozarządowe i ochotnicze straże pożarne."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Niestety poza systemem ochrony pozostaje część odbiorców ciepła systemowego oraz przedsiębiorcy, mały polski biznes, na przykład piekarnie. Wątpliwości budzi również sposób finansowania tego mechanizmu\" - wskazał cytowany przez kancelarię prezydent Nawrocki."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Cieszę się, że w pracach parlamentarnych usunięto zmiany trwale rozszerzające uprawnienia Prezesa URE, które budziły wątpliwości konstytucyjne (...). Oczekuję od rządu planu na kolejne lata i zajęcia się innymi rosnącymi cenami. Wyłączono tarczę prądową, a energia elektryczna pochłania budżety gospodarstw domowych i małych firm. Jednak mimo tych zastrzeżeń, zdecydowałem się podpisać tę ustawę\" - dodał."
+        },
+        {
+          "type": "paragraph",
+          "text": "Resort energii poinformował w komunikacie, że przygotowana przez niego ustawa (UD501) przewiduje, że w 2027 r. maksymalna cena paliw gazowych dla odbiorców objętych ochroną taryfową wyniesie 197,29 zł/MWh netto, czyli bez VAT, akcyzy i opłat dystrybucyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"To poziom odpowiadający cenie wynikającej z taryfy sprzedawcy z urzędu obowiązującej do końca 2026 r.\" - podał ME."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Z ochrony skorzysta 7,5 mln gospodarstw domowych, które mogą zaoszczędzić od 77 zł do nawet 1863 zł rocznie. Nowe przepisy, które wejdą w życie, przedłużają również ochronę taryfową do końca 2030 r.\" - dodał resort."
+        },
+        {
+          "type": "paragraph",
+          "text": "ME poinformował, że na finansowanie rekompensat dla sprzedawców gazu za stosowanie ceny maksymalnej w rozliczeniach z odbiorcami chronionymi przewidziano około 6,2 mld zł w latach 2027-2028 (około 4,6 mld zł w 2027 r. oraz około 1,6 mld zł w 2028 r.)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na rekompensaty dla sprzedawców gazu zostaną przeznaczone środki z nowej daniny gazowej w wysokości 10 proc. określonych przychodów netto zobowiązanego przedsiębiorstwa."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Ustawa, którą podpisał Prezydent RP, wprowadza mechanizm ograniczenia nadzwyczajnych zysków wybranych przedsiębiorstw energetycznych działających na rynku gazu. Chodzi o firmy, które mogą osiągać dodatkowe korzyści w warunkach dynamicznego wzrostu cen gazu na rynku krajowym, przy stosunkowo stabilnych kosztach jego sprowadzania do Polski\" - podał ME."
+        },
+        {
+          "type": "paragraph",
+          "text": "Obowiązek miesięcznych wpłat na Fundusz Wypłaty Różnicy Ceny obejmie przedsiębiorstwa posiadające koncesję na obrót gazem ziemnym z zagranicą i sprzedające gaz wysokometanowy na rynku krajowym."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Z obowiązku uiszczania daniny zostaną wyłączone przedsiębiorstwa dysponujące prawem do przepustowości w punktach wejścia do systemu przesyłowego gazowego na poziomie niższym niż 10 proc. łącznej przepustowości tych punktów\" - napisał ME."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na początku grudnia wiceminister energii Konrad Wojnarowski poinformował posłów, że w praktyce nową daninę gazową, która ma pokryć koszty mechanizmu ceny maksymalnej gazu w przyszłym roku, będzie płacić jeden podmiot i będzie to Orlen"
+        },
+        {
+          "type": "paragraph",
+          "text": "17 grudnia prezes URE Renata Mroczek zatwierdziła m.in. taryfy na sprzedaż paliw gazowych dla MyOrlen i dystrybucyjną dla Polskiej Spółki Gazownictwa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Taryfa dla PSG przewiduje w 2027 r. spadek średnich stawek opłat dystrybucyjnych o ok. 3,3 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Z kolei w taryfie myORLEN opłaty abonamentowe pozostają na dotychczasowym poziomie, a zatwierdzona przez URE cena gazu ziemnego w taryfie wynosi 304,21 zł/MWh wobec 197,29 zł/MWh w 2026 r. Jak podawał Urząd, podwyżka wynika z aktualnych notowań tego surowca na polskim i europejskich rynkach."
+        },
+        {
+          "type": "paragraph",
+          "text": "18 grudnia szefowa URE poinformowała, że skutkiem zatwierdzonych taryf w przypadku wejścia w życie mrożenia cen gazu będzie spadek rachunków o ok. 0,5-5,60 zł w zależności od grupy taryfowej, a gdyby ustawa mrożąca ceny gazu nie weszła w życie, płatności za gaz mogą wzrosnąć o ok. 8,45-195,41 zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "kawa/ mick/ jz/ ana/ gor/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 17:07",
+      "content_sha256": "1c42d726d93601e92a19472e4ac1d6ebc3ffbb877f2187d83cb77b98d9074945",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-23T01:48:17+00:00",
+      "content_checked_at": "2026-12-23T01:48:17+00:00",
+      "published_time": "17:07",
+      "published_at": "2026-12-22T17:07+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Prezydent Karol Nawrocki podpisał we wtorek ustawę, która zamraża ceny gazu ziemnego w taryfie dla odbiorców chronionych, w tym gospodarstw domowych, na poziomie 197,29 zł/MWh netto w 2027 r., czyli takim jak w 2026 r. Według resortu energii z osłon skorzysta 7,5 mln gospodarstw domowych, a ich koszt ma pokryć nowa danina gazowa nałożona na Orlen.",
+          "Resort energii poinformował w komunikacie, że przygotowana przez niego ustawa (UD501) przewiduje, że w 2027 r. maksymalna cena paliw gazowych dla odbiorców objętych ochroną taryfową wyniesie 197,29 zł/MWh netto, czyli bez VAT, akcyzy i opłat dystrybucyjnych.",
+          "\"Ustawa, którą podpisał Prezydent RP, wprowadza mechanizm ograniczenia nadzwyczajnych zysków wybranych przedsiębiorstw energetycznych działających na rynku gazu."
+        ],
+        "interest_score": 65,
+        "impact_score": 60,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "Poza gospodarstwami domowymi, osłoną mają zostać objęte także wspólnoty i spółdzielnie mieszkaniowe oraz podmioty użyteczności publicznej, m.in. szpitale, przychodnie, szkoły, żłobki, kościoły, organizacje pozarządowe i ochotnicze straże pożarne."
+          },
+          {
+            "factor": "Stopy procentowe lub regulacje",
+            "excerpt": "Prezydent Karol Nawrocki podpisał we wtorek ustawę, która zamraża ceny gazu ziemnego w taryfie dla odbiorców chronionych, w tym gospodarstw domowych, na poziomie 197,29 zł/MWh netto w 2027 r., czyli takim jak w 2026 r. Według resortu energii z osłon skorzysta 7,5 mln gospodarstw domowych, a ich koszt ma pokryć nowa danina gazowa nałożona na Orlen."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "Orlen",
+            "sections": [
+              "energia"
+            ],
+            "terms": [
+              "ropa",
+              "ropy",
+              "paliw*",
+              "gaz",
+              "gazu",
+              "energi*",
+              "offshore",
+              "wiatrow*"
+            ],
+            "reason": "Paliwa, gaz i energetyka, w tym morska energetyka wiatrowa.",
+            "source": "https://raportroczny.orlen.pl/sprawozdanie-z-dzialalnosci/nasza-dzialalnosc-w-2025-r/energy/",
+            "relation": "Wymieniona w tekście",
+            "matched_topics": [
+              "gazu",
+              "energi*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "1c42d726d93601e92a19472e4ac1d6ebc3ffbb877f2187d83cb77b98d9074945"
+      }
+    },
+    {
+      "id": "602fac6a4688b5f0",
+      "title": "Skrót wiadomości - wtorek, 22 grudnia, 17.00",
+      "date": "2026-12-22",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/skrot-wiadomosci-wtorek-22-grudnia-1700",
+      "source": "Strefa Inwestorów",
+      "category": "Skróty wiadomości",
+      "kind": "roundup",
+      "attempts": 0,
+      "discovered_at": "2026-12-23T01:48:17+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Przegląd najważniejszych wiadomości gospodarczych, krajowych i ze świata."
+        },
+        {
+          "type": "heading",
+          "text": "MAKROEKONOMIA, WSKAŹNIKI"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sprzedaż detaliczna w cenach stałych w listopadzie 2026 r. wzrosła o 5,4 proc. w ujęciu rocznym, a w ujęciu miesięcznym spadła o 1,8 proc. rdr."
+        },
+        {
+          "type": "paragraph",
+          "text": "W listopadzie 2026 r. wartość sprzedaży detalicznej przez Internet w cenach bieżących wzrosła o 17,0 proc. rdr - podał Główny Urząd Statystyczny."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wartość towarów i usług zakupionych przez cudzoziemców w Polsce wzrosła w III kw. o 13,2 proc. rdr - podał GUS."
+        },
+        {
+          "type": "paragraph",
+          "text": "W listopadzie eceny skupu podstawowych produktów rolnych, tj. pszenicy, żyta, żywca wołowego, żywca wieprzowego, drobiu i mleka krowiego w ujęciu rok do roku spadły o 12,2 proc., po spadku o 11,9 proc. przed miesiącem - podał Główny Urząd Statystyczny."
+        },
+        {
+          "type": "paragraph",
+          "text": "W grudniu 2026 r. wskaźniki w większości prezentowanych sektorów wskazują na pogorszenie lub stabilizację koniunktury w gospodarce w stosunku do listopada. Najbardziej znaczące pogorszenie odnotowano w zakwaterowaniu i gastronomii oraz budownictwie - wynika z badania GUS."
+        },
+        {
+          "type": "paragraph",
+          "text": "Przedsiębiorstwa w większości badanych sektorów gospodarki planują utrzymanie zatrudnienia w najbliższych trzech miesiącach, zarówno w przypadku pracowników łatwych, jak i trudnych do zastąpienia - wynika z badania koniunktury GUS."
+        },
+        {
+          "type": "paragraph",
+          "text": "Liczba osób w wieku 60 lat i więcej wzrośnie z 10,1 mln w 2025 r. do 11,9 mln w 2060 r., czyli o 18 proc. W 2060 r. seniorzy będą stanowić 38,3 proc. ogółu ludności Polski - wynika z prognozy Głównego Urzędu Statystycznego (GUS)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rząd we wtorek przyjął przegląd Pracowniczych Planów Kapitałowych (PPK) - poinformował na konferencji prasowej rzecznik rządu Adam Szłapka. Podstawą PPK pozostaje jego dobrowolność."
+        },
+        {
+          "type": "paragraph",
+          "text": "Podaż pieniądza M3 w listopadzie 2026 r. wzrosła o 12,1 proc. rdr do 3.019.392,5 mln zł - podał Narodowy Bank Polski. W ujęciu miesięcznym podaż pieniądza wzrosła o 0,9 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Produkt Krajowy Brutto Wielkiej Brytanii w III kw. wzrósł o 0,6 proc. kdk, po +0,5 proc. w II kw. - podano w II wyliczeniu urzędu statystycznego. Wstępnie szacowano, że PKB wzrośnie kdk o 0,7 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Indeks zaufania amerykańskich konsumentów spadł w grudniu do 92,2 pkt. z 102,4 pkt. miesiąc wcześniej, po korekcie z 103,3 pkt. - wynika z raportu Conference Board."
+        },
+        {
+          "type": "paragraph",
+          "text": "Amerykański wskaźnik aktywności wytwórczej Richmond Fed w grudniu wzrósł do 4 pkt. z 3 pkt. miesiąc wcześniej - poinformował oddział Fed w Richmond."
+        },
+        {
+          "type": "heading",
+          "text": "BUDŻET, DŁUG"
+        },
+        {
+          "type": "paragraph",
+          "text": "Zadłużenie SP z tytułu pożyczek z UE wzrosło w październiku o 3,84 mld euro do 33,386 mld euro - podał resort finansów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zadłużenie krajowe Skarbu Państwa w posiadaniu krajowego sektora bankowego wzrosło od początku 2026 r. o 135,7 mld zł, w tym w posiadaniu NBP spadło o 11,6 mld zł - wynika z danych Ministerstwa Finansów."
+        },
+        {
+          "type": "paragraph",
+          "text": "ZUS podjął decyzję o rezygnacji z kolejnych 2 mld zł dotacji budżetowej do Funduszu Ubezpieczeń Społecznych - podał prezes Liwiusz Laska."
+        },
+        {
+          "type": "paragraph",
+          "text": "Do Polski ma w środę wpłynąć ok. 12,7 mld euro ostatniej płatności z Krajowego Planu Odbudowy (KPO) - poinformowała we wtorek dziennikarzy szefowa MFiPR Agnieszka Bartol. Dodała, że planowane wykorzystanie KPO to 99,98 proc."
+        },
+        {
+          "type": "heading",
+          "text": "SPÓŁKI"
+        },
+        {
+          "type": "paragraph",
+          "text": "Orlen podpisał z Pocztą Polską warunkową umowę sprzedaży 100 proc. udziałów spółki Orlen Paczka. Cena bazowa transakcji wyniesie 1,2 mld zł - podał Orlen w komunikacie. Zamknięcie transakcji planowane jest najpóźniej w drugim kwartale 2027 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Orlen jest w trakcie powrotu do normalnego funkcjonowania po cyberataku - poinformował prezes Orlenu Ireneusz Fąfara."
+        },
+        {
+          "type": "paragraph",
+          "text": "NWZ Asseco Poland przyjęło uchwały w sprawie utworzenia jednorazowego, długoterminowego programu motywacyjnego na lata 2027–2030 (\"LTIP\") oraz rocznego programu motywacyjnego (\"Asseco Bonus Scheme\") dla członków zarządu Asseco Poland oraz kluczowych menedżerów Asseco Poland i spółek z grupy - wynika z uchwał podjętych na NWZ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Energa zidentyfikowała konieczność utworzenia rezerwy w wysokości około 300 mln zł z tytułu kontraktów rodzących obciążenia, która zostanie ujęta w koszcie własnym sprzedaży IV kwartału 2026 roku - podała spółka w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Enea Nowa Energia - spółka z grupy Enei - sfinalizowała transakcję zakupu Farmy Wiatrowej Jabłonowo Pomorskie o mocy 6,6 MW, ostatniej z portfela farm o łącznej mocy 33,2 MW nabytych od Greenvolt Power na podstawie umowy z 2025 r. - podała we wtorek Enea."
+        },
+        {
+          "type": "paragraph",
+          "text": "NovaLend, fintech, który oferuje finansowanie online dla mikro i małych firm, udzielił 153 mln zł finansowania. Spółka chce dalej zwiększać portfel przede wszystkim dzięki firmom z krótką historią działalności, które banki wciąż rzadko obsługują - poinformował dyrektor operacyjny NovaLend Damian Sapielak. Ocenił, że w 2027 roku zwiększy się konkurencja o finansowanie najmniejszych firm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sprzedaż miedzi przez grupę KGHM wyniosła w XI 64,4 tys. ton i była wyższa o 4 proc. rdr. Produkcja miedzi płatnej KGHM wyniosła w XI 61,8 tys. ton, co oznacza wzrost o 2 proc. rdr - podała grupa w komunikacie dotyczącym wstępnych wyników produkcyjnych i sprzedażowych."
+        },
+        {
+          "type": "paragraph",
+          "text": "W drugim etapie procesu nabywania akcji BioMaximy w drodze zaproszenia do składania ofert sprzedaży złożone zostały oferty sprzedaży na 30.660 sztuk akcji - poinformowała BioMaxima w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Grupa Murapol wprowadza do oferty 88 mieszkań w inwestycji przy ul. Jaworowej w Wieliczce - podała spółka w komunikacie prasowym."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ghelamco Poland Holding rozpoczęło negocjacje ze spółką Echo Investment mające na celu zbycie na rzecz Echo większości udziałów w spółce Ghelamco HQ, która jest stroną umowy inwestycyjnej dotyczącej realizacji inwestycji w zakresie komercyjnego zagospodarowania nieruchomości położonych przy dworcu Warszawa Gdańska - podało Ghelamco w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "NWZ Grupy Azoty Zakłady Chemiczne \"Police\" odstąpiło od głosowania nad uchwałą w sprawie podwyższenia kapitału zakładowego spółki poprzez emisję nowych akcji serii D - wynika z podjętych przez walne zgromadzenie uchwał."
+        },
+        {
+          "type": "paragraph",
+          "text": "Grupa PZU zainwestowała blisko 200 mln zł w trzy fundusze alternatywne zarządzane przez zespoły Avallon MBO, Cogito Capital Partners oraz Innova Capital - podało PZU w komunikacie prasowym. Dzięki nowym inwestycjom łączna wartość kapitału zaangażowanego przez grupę PZU w fundusze alternatywne przekroczyła 1,5 mld zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "Spółki z Grupy Mirbud, Kobylarnia zawarła Generalną Dyrekcję Dróg Krajowych i Autostrad umowę o wartości 452,85 mln zł brutto na zaprojektowanie i wybudowanie drogi krajowej S11 Szczecinek - Piła, odc. II węzeł Podgaje (bez węzła) - węzeł Jastrowie (z węzłem) - poinformowała spółka w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zarząd spółki Wawel podjął uchwałę w sprawie wypłaty zaliczki na poczet przewidywanej dywidendy za rok obrotowy 2026 w wysokości 35,00 zł na jedną akcję, tj. łącznie 45,2 mln zł - podała spółka w komunikacie. Wypłata zaliczki wymaga zgody rady nadzorczej."
+        },
+        {
+          "type": "paragraph",
+          "text": "Po otrzymaniu pierwszej płatności w lipcu 2026 r. MOL spodziewa się drugiej raty odszkodowania w wys. 250 mln USD w grudniu 2026 r. lub w styczniu 2027 r. - podał koncern w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Akcjonariusze spółki Hydrapres zdecydują w sprawie wycofania akcji z obrotu w alternatywnym systemie obrotu na rynku NewConnect - poinformowała spółka w komunikacie."
+        },
+        {
+          "type": "heading",
+          "text": "WALUTY"
+        },
+        {
+          "type": "paragraph",
+          "text": "1 mln zł na działania, których efektem ma być walka z samotnością, pomoc samotnym w poznawaniu innych ludzi czy łączenia się w pary przeznaczy w budżecie na 2027 r. województwo podlaskie. Ma to być tzw. bon randkowy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Europejski Bank Centralny (EBC) ustalił kurs euro 1,0690 USD i 172,84 JPY - podał bank na swojej stronie internetowej."
+        },
+        {
+          "type": "heading",
+          "text": "ENERGETYKA, PALIWA"
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent Karol Nawrocki podpisał we wtorek ustawę, która zamraża ceny gazu ziemnego dla odbiorców chronionych, w tym gospodarstw domowych, na poziomie 197,29 zł/MWh w 2027 r., czyli takim jak w 2026 r. Według resortu energii z osłon skorzysta 7,5 mln gospodarstw domowych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent Karol Nawrocki podpisał we wtorek m.in. nowelizację ustawy o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym, która uszczelnia system zapasów paliw w Polsce."
+        },
+        {
+          "type": "paragraph",
+          "text": "Decyzja ws. ewentualnego przedłużenia programu \"Ceny Paliwa Niżej\" zapadnie podczas przyszłotygodniowego posiedzenia Rady Ministrów, w kolejny wtorek - poinformował rzecznik rządu Adam Szłapka."
+        },
+        {
+          "type": "paragraph",
+          "text": "W środę 23 grudnia maksymalna cena dla benzyny Pb95 wynosić będzie 5,92 zł/l, dla benzyny Pb98 6,55 zł/l, a dla oleju napędowego 6,91 zł/l - poinformował minister energii w obwieszczeniu ws. maksymalnych cen paliw."
+        },
+        {
+          "type": "paragraph",
+          "text": "Program CPN potrwa do stycznia/lutego - poinformował w RMF FM, wiceminister energii Piotr Masłowski."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ceny uprawnień do emisji CO2 (EUA) na rynku wtórnym ICE/EEX spadły w listopadzie 2026 r. o 5,5 proc., do 83,97 euro z 88,86 euro na koniec października - wynika z raportu Krajowego Ośrodka Bilansowania i Zarządzania Emisjami (KOBiZE)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ceny benzyny w Polsce spadły w listopadzie 2026 r. o 12,1 proc. w porównaniu z październikiem, co było trzecim największym spadkiem wśród państw Unii Europejskiej - wynika z danych Eurostatu. W całej UE ceny benzyny obniżyły się o 7,6 proc. mdm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Moc zainstalowana farm wiatrowych w polskim systemie elektroenergetycznym na dzień 1 grudnia 2026 roku wynosiła 12.279 MW, o 9,9 proc. więcej w ujęciu rok do roku - wynika z danych PSE."
+        },
+        {
+          "type": "paragraph",
+          "text": "Litewski Sejm przyjął we wtorek ustawę wprowadzającą w 2027 r. tymczasowy 36-procentowy podatek od nadzwyczajnych zysków przedsiębiorstw zajmujących się wydobyciem i przetwórstwem ropy naftowej. Największym potencjalnym płatnikiem będzie rafineria Orlen Lietuva."
+        },
+        {
+          "type": "heading",
+          "text": "NIERUCHOMOŚCI"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wolumen transakcji inwestycyjnych w 2027 r. na polskim rynku nieruchomości komercyjnych powinien utrzymać poziom roku 2026. Polski rynek staje się dojrzały i pozytywnie wyróżnia się na tle Europy. Rośnie też zaangażowanie krajowego kapitału w inwestycje - ocenił w rozmowie z PAP Biznes Mateusz Bonca, prezes JLL w Polsce."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rynek magazynowy może zakończyć 2026 r. z wolumenem transakcji najmu zbliżonym do rekordowego wyniku z 2021 r., kiedy wynajęto 7,2 mln m. kw. powierzchni. Ograniczona dostępność dużych modułów magazynowych, utrzymująca się aktywność najemców oraz perspektywa wzrostu czynszów mogą sprzyjać zwiększeniu aktywności deweloperskiej w 2027 r. - wynika z prognoz firmy doradczej AXI IMMO."
+        },
+        {
+          "type": "heading",
+          "text": "OPINIE, PROGNOZY"
+        },
+        {
+          "type": "paragraph",
+          "text": "Po roku deprecjacji, kolejny rok może być trudny dla złotego, a szczególnie pierwsze miesiące 2027 r. - uważają analitycy i ekonomiści. Krajowej walucie mogą ciążyć m.in. utrzymująca się siła dolara i spodziewane dalsze podwyżki stóp przez Fed i EBC. W drugiej połowie roku możliwe jest stopniowe umacnianie PLN, ale pod pewnymi warunkami."
+        },
+        {
+          "type": "paragraph",
+          "text": "Możliwość ponownej eskalacji konfliktu na Bliskim Wschodzie jest głównym czynnikiem ryzyka dla rynku ropy naftowej. Źródłem niepewności pozostają też relacje wewnątrz OPEC+ - ocenia Magdalena Płaczek, analityk w Unimot Energia i Gaz.W styczniu możliwy jest wzrost zapotrzebowania na gaz ziemny i presja wzrostowa na notowania surowca w hubie TTF - ocenia Magdalena Płaczek z Unimot Energia i Gaz."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inflacja CPI w Polsce w kolejnych kwartałach powinna pozostać poniżej górnego pasma odchyleń od celu NBP, przy założeniu kontynuacji działań osłonowych w obszarze cen energii i paliw - oceniają ekonomiści Banku Gospodarstwa Krajowego. Ich zdaniem, stopa referencyjna NBP pozostanie niezmieniona w horyzoncie 2027 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Choć momentum gospodarcze w Polsce osłabło, struktura wzrostu stała się korzystniejsza - oceniają ekonomiści Banku Gospodarstwa Krajowego. W 2027 roku dynamika PKB może spowolnić do 3,0 proc. z obecnych ok. 3,6 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "W 2026 r. rentowności polskich obligacji skarbowych rosły mimo obniżek stóp proc. NBP. Zdaniem ekonomistów, rentowności krajowego długu przejściowo mogą wzrosnąć na początku 2027 r., jednak później powinny zniżkować. Rynek będzie pod wpływem dwóch przeciwstawnych czynników: korzystnego otoczenia z jednej strony i wysokich stawek asset swap z drugiej."
+        },
+        {
+          "type": "paragraph",
+          "text": "Umowa o wolnym handlu między Unią Europejską, a Indiami może zwiększyć wartość polskiego eksportu na ten rynek o 52 proc., do 2,1 mld USD z 1,4 mld USD obecnie - wynika z analizy Polskiego Instytutu Ekonomicznego (PIE)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dynamika PKB Polski spowolni w 2027 r. do 2,7 proc. z 3,8 proc. w br., a rząd przez napięty budżet nie będzie w stanie utrzymać programu CPN przez cały rok, co skutkować może 4-5 proc. inflacją, na co RPP zareaguje podwyżkami stóp o 75 pb. ze stopą referencyjną 4,50 proc. na koniec roku - ocenia główny ekonomista Grant Thornton Marcin Mrowiec."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sprzedaż detaliczna w listopadzie pokazała kolejny miesiąc z rzędu solidne tempo wzrostu wydatków na dobra trwałe, co wskazuje, że programy osłonowe w zw. z szokiem energetycznym wspierają realne dochody w domowych budżetach - oceniają ekonomiści. Ostatnie dane makro sygnalizują wzrost PKB w IV kw. powyżej 3,5 proc. rdr."
+        },
+        {
+          "type": "paragraph",
+          "text": "Szum wokół AI uruchomił instynkt stadny inwestorów, co spowodowało wzrost koncentracji w sektorze technologii i może grozić podejmowaniem nieracjonalnych decyzji - ocenił Joachim Klement, strateg inwestycyjny w firmie Panmure Liberum w tekście dla agencji Reuters."
+        },
+        {
+          "type": "heading",
+          "text": "POZOSTAŁE WIADOMOŚCI GOSPODARCZE"
+        },
+        {
+          "type": "paragraph",
+          "text": "Rzecznik Finansowy zapowiada na 2027 r. kontrolę jak banki realizują wyroki TSUE, w tym dotyczące zwrotu części kosztów kredytu. Wśród priorytetów znajdą się także uruchomienie systemu poradnictwa zadłużeniowego, zwiększenie ochrony przed oszustwami finansowymi oraz zmiany na rynku ubezpieczeń."
+        },
+        {
+          "type": "paragraph",
+          "text": "Liczba nowo zarejestrowanych samochodów osobowych w listopadzie w Polsce wyniosła 55.955 sztuk, tj. wzrosła o 14,1 proc. rdr - wynika z szacunków europejskiego stowarzyszenia producentów motoryzacyjnych ACEA."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rząd przyjął projekt nowelizacji ustawy o funkcjonowaniu górnictwa węgla kamiennego, dzięki której pracownicy prywatnych zakładów górniczych zatrudnieni pod ziemią lub przy przeróbce węgla zyskają ochronę na wypadek upadłości zakładu - poinformował we wtorek rzecznik rządu Adam Szłapka."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent USA Donald Trump podpisał w poniedziałek proklamację wprowadzającą 100-procentowe cło na import węgla antracytowego, powołując się na zagrożenia dla bezpieczeństwa narodowego - poinformował Biały Dom."
+        },
+        {
+          "type": "paragraph",
+          "text": "Grupa Canal+, finansująca większość produkcji filmowej we Francji, grozi zerwaniem kontraktów z branżą z powodu podniesienia z 10 proc. do 20 proc. jej podatku VAT w budżecie na rok 2027. W poniedziałek grupa wszczęła procedurę wypowiedzenia umów łączących ją z sektorem filmowym."
+        },
+        {
+          "type": "paragraph",
+          "text": "W projekcie nowej ustawy o kredycie konsumenckim, wdrażającym unijną dyrektywę CCD2, Ministerstwo Sprawiedliwości proponuje m.in. wymóg wniosku i wyraźnej zgody konsumenta na udzielenie kredytu, nowe obowiązki informacyjne, zaostrzenie procedur oceny zdolności kredytowej i brak prowizji przy rocznej nadpłacie kredytu do 43,8 tys. zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ministerstwo Sprawiedliwości opublikowało projekt nowej ustawy o kredycie konsumenckim, wdrażającej do polskiego porządku prawnego unijną dyrektywę CCD2. Projekt, jego uzasadnienie i ocena skutków regulacji znajdują się w załączniku do depeszy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Polska Grupa Zbrojeniowa (PGZ) przyjęła rekomendacje, które mają m.in. ułatwić polskim firmom wejście do łańcuchów dostaw przemysłu obronnego - podała spółka w komunikacie prasowym. Nowe wytyczne, które mają obowiązywać od 2027 r., wprowadzają m.in. polonizację do celów zarządczych spółek Grupy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Parlament Ukrainy odwołał we wtorek Andrija Pysznego ze stanowiska prezesa Narodowego Banku Ukrainy (NBU). Pyszny sam podał się do dymisji, uzasadniając to brakiem zaufania między instytucjami państwa i brakiem wzajemnego poszanowania ich kompetencji."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent Karol Nawrocki podpisał nowelizację ustawy o rachunkowości, której celem jest ograniczenie obowiązków przedsiębiorstw, związanych ze sprawozdawczością zrównoważonego rozwoju."
+        },
+        {
+          "type": "heading",
+          "text": "WYDARZENIA Z KRAJU"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gdyby wybory parlamentarne odbywały się w najbliższą niedzielę, na Koalicję Obywatelską zagłosowałoby 31,6 proc. ankietowanych; na Prawo i Sprawiedliwość 18,6 proc., a na Konfederację 11,6 proc. - wynika z opublikowanego we wtorek sondażu United Surveys by IBRiS dla Wirtualnej Polski."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent Karol Nawrocki zawetował ustawę o środkach ograniczających, mającą wdrożyć unijne przepisy dotyczące sankcji za ingerencję i manipulację informacjami wymierzonymi w bezpieczeństwo narodowe. Ustawa przewidywała m.in. nowe przesłanki pozwalające na wpis na listę sankcyjną."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent Karol Nawrocki zawetował nowelizację Kodeksu wyborczego dotyczącą corocznego ogłaszania przez PKW liczby posłów wybieranych w danym okręgu. Jak sie wyraził, \"majstrowanie\" przy wyborach to nie jest najlepszy pomysł, szczególnie wtedy, gdy zasady gry próbuje się zmieniać tuż przed jej rozpoczęciem."
+        },
+        {
+          "type": "paragraph",
+          "text": "To był ostatni moment, by poprawić system, który od lat nie był poprawiany, a który powinien być poprawiony, by był zgodny z konstytucją i ludzką przyzwoitością - powiedział premier Donald Tusk o wecie prezydenta do noweli Kodeksu wyborczego. Te weta są nastawione na dewastację Polski - ocenił."
+        },
+        {
+          "type": "paragraph",
+          "text": "Szef MSZ Sikorski, komentując prezydenckie weta, stwierdził, że Karol Nawrocki nie pozwala, aby wybory były równe i nie zgadza się, aby były kary za łamanie sankcji nakładanych na Rosję. Do wet odniósł się też marszałek Sejmu Włodzimierz Czarzasty, oceniając je jako antypaństwowe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wysłałem list do wiceprezesa WOŚP prof. Bohdana Maruszewskiego z rezygnacją z funkcji prezesa zarządu Wielkiej Orkiestry Świątecznej Pomocy – przekazał we wtorek PAP Jerzy Owsiak. Zapowiedział, że wybór nowego szefa fundacji odbędzie się pod koniec stycznia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent Karol Nawrocki powinien w trybie natychmiastowym wszystko objaśnić - ocenił marszałek Sejmu Włodzimierz Czarzasty, komentując ostatnią publikację Onetu dotyczącą m.in. mechanizmu „załatwiania ułaskawień\". Stwierdził też, że decyzje podjęte w tej kwestii przez KPRP „nie zamykają sprawy\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "Spośród badanych uznających za autorytet osobę publiczną najwięcej wskazuje na premiera Donalda Tuska - 12,9 proc. oraz Roberta Lewandowskiego - 11,9 proc.; podium z wynikiem 8,7 proc. zamyka prezydent Karol Nawrocki, a tuż za nim plasuje się papież Jan Paweł II - 8,1 proc. - wynika z sondażu CBOS."
+        },
+        {
+          "type": "paragraph",
+          "text": "Liczba osób korzystających z ochrony czasowej w Polsce wyniosła na koniec listopada 2026 r. 837,76 tys. wobec 848,285 tys. miesiąc wcześniej, co oznacza spadek o 10,5 tys. osób - wynika z danych Eurostatu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Budowa amerykańskiej bazy wojskowej w Polsce to koszt około 12-15 mld złotych - oszacował we wtorek wiceminister obrony narodowej Cezary Tomczyk. Jak dodał to „historia, która jest kosztowna dla budżetu polskiego i amerykańskiego\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "W Polsce działa tylko 27 izb wytrzeźwień, z tego powodu osoby nietrzeźwe trafiają do policyjnych pomieszczeń dla zatrzymanych. Rzecznik Praw Obywatelskich Sylwia Gregorczyk-Abram zwróciła się do Ministerstwa Zdrowia o podjęcie działań chroniących życie i zdrowie tych osób."
+        },
+        {
+          "type": "paragraph",
+          "text": "W 2026 r. z internetu regularnie korzystało 90,7 proc. Polaków w wieku 16-74 lata, a z narzędzi sztucznej inteligencji - 39,8 proc. - wynika z danych GUS. Choć odsetek użytkowników AI wzrósł w Polsce w ciągu roku o 17,1 pkt proc., według Eurostatu niższy wynik w UE odnotowano jedynie we Włoszech."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kopalnia Wujek w Katowicach została wpisana do rejestru zabytków woj. śląskiego - poinformował PAP we wtorek Wojewódzki Urząd Ochrony Zabytków w Katowicach. Konserwator wskazał na architektoniczną i historyczną wartość obiektów, które zdecydował się objąć ochroną."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prokuratura Regionalna w Warszawie skierowała do Sądu Okręgowego w Warszawie trzeci akt oskarżenia w sprawie nieprawidłowości w Narodowym Centrum Badań i Rozwoju (NCBR) - poinformował we wtorek jej rzecznik prok. Mateusz Martyniuk."
+        },
+        {
+          "type": "heading",
+          "text": "WYDARZENIA Z ZAGRANICY"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wysłannik Donalda Trumpa Jared Kushner postawił Europie ultimatum: albo porozumiecie się z Rosją w sprawie nowego ładu bezpieczeństwa na kontynencie, albo USA nie będą rozważać udziału w gwarancjach bezpieczeństwa dla Ukrainy po zakończeniu wojny - poinformował w poniedziałek serwis Politico."
+        },
+        {
+          "type": "paragraph",
+          "text": "Izba Reprezentantów USA zagłosowała w poniedziałek jednogłośnie za przyjęciem ustawy o większej kontroli eksportu układów scalonych. Dzień wcześniej przyjął ją Senat. Dokument trafi teraz na biurko prezydenta Donalda Trumpa. Nie wiadomo, czy głowa państwa złoży pod nim podpis."
+        },
+        {
+          "type": "paragraph",
+          "text": "Komisja Europejska i szef Rady Europejskiej Antonio Costa wyrazili ubolewanie z powodu przyjęcia przez Kongres USA przepisów zaostrzających kontrolę eksportu technologii produkcji chipów do Chin. Bruksela sprzeciwia się narzucaniu państwom UE ograniczeń eksportowych i wzywa Waszyngton do rozmów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kanclerz Niemiec Friedrich Merz ocenił, że seria eksplozji w fabryce materiałów wybuchowych pod Belgradem najprawdopodobniej ma związek z wojną Rosji przeciwko Ukrainie. Podkreślił, że wojna ta jest wymierzona w porządek polityczny całej Europy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kanclerz Niemiec Friedrich Merz sprzeciwił się powołaniu federalno-landowej grupy roboczej, która miałaby zbadać możliwość delegalizacji prawicowo-populistycznej Alternatywy dla Niemiec (AfD). W tej sprawie szef rządu nie zgadza się z pięcioma premierami krajów związkowych z własnej partii CDU."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jensen Huang, szef giganta technologicznego Nvidia, przyznał w poniedziałek w liście do pracowników, że zawiódł ich i żałuje swoich błędów. Huang znalazł się w centrum skandalu w związku z romansem z kobietą, która może mieć powiązania z chińskim wywiadem."
+        },
+        {
+          "type": "paragraph",
+          "text": "Powołana przez prezydenta USA Donalda Trumpa, Rada Pokoju po poniedziałkowym spotkaniu z nowym premierem Izraela Gadim Ajzenkotem oceniła, że istnieje realna szansa na rozbrojenie Hamasu na drodze dyplomatycznej. Zastrzegła jednak, że czas na realizację tego celu będzie ograniczony - podał Reuters."
+        },
+        {
+          "type": "paragraph",
+          "text": "Komisja Europejska poinformowała w komunikacie, że we wtorek wypłaciła Ukrainie 9,82 mld euro w ramach unijnej pożyczki w wysokości 90 mld euro na lata 2026-2027. Większość środków zostanie przeznaczona na zakup uzbrojenia, w tym dronów, amunicji i systemów obrony powietrznej."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chiny i Rosja połączyły siły, przygotowując akcję szpiegowską wymierzoną w grupę brytyjskich posłów - pisze we wtorek dziennik „Daily Telegraph\". Jeśli doniesienia te się potwierdza, będzie to pierwszy taki przypadek na terytorium Wielkiej Brytanii."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent Ukrainy Wołodymyr Zełenski oświadczył we wtorek, że zaproponuje obecnemu ambasadorowi Ukrainy w Norwegii Ołeksijowi Hawryszowi objęcie stanowiska ambasadora w USA, a obecnemu ambasadorowi w Danii, Andrijowi Janewskiemu, kierowanie ambasadą w Wielkiej Brytanii."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rząd Donalda Trumpa pospiesznie przejmuje udziały w prywatnych firmach, płacąc pieniędzmi podatników. Osiem z 42 takich przedsiębiorstw ma powiązania z obecnymi lub byłymi członkami administracji. Finansowanie jest nieprzejrzyste, nie ma też podstaw prawnych - informuje w poniedziałek „Washington Post\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "Administracja Donalda Trumpa zgodziła się w poniedziałek, by fundacja biblioteki obecnego prezydenta kupiła nieruchomość obok Białego Domu - poinformował „Washington Post\". Transakcja opiewa na 25 milionów dolarów - to mniej niż jedna czwarta urzędowej wyceny."
+        },
+        {
+          "type": "paragraph",
+          "text": "Według badania, opartego na analizie słojów drzew, lasy silniej odpowiadają na rosnące stężenie dwutlenku węgla w atmosferze, niż przyjmowały wcześniejsze modele. Z większą siłą pomogą więc w ograniczaniu zmian klimatycznych. Naukowcy z Oregon State University (USA) mają dobre wiadomości odnośnie do możliwości ograniczania zmian klimatu."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "asa/ ana/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 17:04",
+      "content_sha256": "69a9e5453c60e27e4d4e7b240fcb67124a92a903922c417f13f25705dc7d4b92",
+      "saved_at": "2026-12-23T01:48:17+00:00",
+      "content_checked_at": "2026-12-23T01:48:17+00:00",
+      "sections": [
+        "skroty",
+        "makro",
+        "finanse",
+        "energia",
+        "technologie",
+        "przemysl",
+        "konsumpcja",
+        "nieruchomosci"
+      ],
+      "companies": [
+        "Asseco",
+        "Echo Investment",
+        "Energa",
+        "KGHM",
+        "Mirbud",
+        "Orlen",
+        "PZU",
+        "Unimot"
+      ],
+      "match_reasons": {
+        "skroty": [
+          "Skrót wiadomości"
+        ],
+        "makro": [
+          "Temat: inflacj",
+          "Temat: PKB",
+          "Temat: NBP",
+          "Temat: RPP",
+          "Temat: Fed"
+        ],
+        "finanse": [
+          "Firma: PZU",
+          "Temat: bank",
+          "Temat: ubezpieczen",
+          "Temat: ubezpiecz",
+          "Temat: fundusz",
+          "Temat: kredyt"
+        ],
+        "energia": [
+          "Firma: Orlen",
+          "Firma: KGHM",
+          "Firma: Energa",
+          "Firma: Unimot",
+          "Temat: energi",
+          "Temat: energety",
+          "Temat: ropy",
+          "Temat: paliw",
+          "Temat: węgl"
+        ],
+        "technologie": [
+          "Firma: Asseco",
+          "Temat: gry",
+          "Temat: AI",
+          "Temat: sztuczn* inteligenc",
+          "Temat: technologi"
+        ],
+        "przemysl": [
+          "Firma: Mirbud",
+          "Temat: przemysł",
+          "Temat: produkcj",
+          "Temat: obronn",
+          "Temat: zbrojeni",
+          "Temat: chemiczn"
+        ],
+        "konsumpcja": [
+          "Temat: konsumen",
+          "Temat: detaliczn",
+          "Temat: sprzedaż detaliczna",
+          "Temat: sprzedaży detalicznej"
+        ],
+        "nieruchomosci": [
+          "Firma: Echo Investment",
+          "Temat: nieruchomoś",
+          "Temat: deweloper",
+          "Temat: najmu",
+          "Temat: czynsz"
+        ]
+      },
+      "published_time": "17:04",
+      "published_at": "2026-12-22T17:04+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "W listopadzie 2026 r. wartość sprzedaży detalicznej przez Internet w cenach bieżących wzrosła o 17,0 proc. rdr - podał Główny Urząd Statystyczny.",
+          "Litewski Sejm przyjął we wtorek ustawę wprowadzającą w 2027 r. tymczasowy 36-procentowy podatek od nadzwyczajnych zysków przedsiębiorstw zajmujących się wydobyciem i przetwórstwem ropy naftowej.",
+          "Rząd przyjął projekt nowelizacji ustawy o funkcjonowaniu górnictwa węgla kamiennego, dzięki której pracownicy prywatnych zakładów górniczych zatrudnieni pod ziemią lub przy przeróbce węgla zyskają ochronę na wypadek upadłości zakładu - poinformował we wtorek rzecznik rządu Adam Szłapka."
+        ],
+        "interest_score": 47,
+        "impact_score": 36,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "Sprzedaż detaliczna w cenach stałych w listopadzie 2026 r. wzrosła o 5,4 proc. w ujęciu rocznym, a w ujęciu miesięcznym spadła o 1,8 proc. rdr."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "Orlen",
+            "sections": [
+              "energia"
+            ],
+            "terms": [
+              "ropa",
+              "ropy",
+              "paliw*",
+              "gaz",
+              "gazu",
+              "energi*",
+              "offshore",
+              "wiatrow*"
+            ],
+            "reason": "Paliwa, gaz i energetyka, w tym morska energetyka wiatrowa.",
+            "source": "https://raportroczny.orlen.pl/sprawozdanie-z-dzialalnosci/nasza-dzialalnosc-w-2025-r/energy/",
+            "relation": "Wymieniona w tekście",
+            "matched_topics": [],
+            "checked_at": "2026-10-07"
+          },
+          {
+            "name": "Asseco",
+            "sections": [
+              "technologie"
+            ],
+            "terms": [
+              "oprogramowan*",
+              "informaty*",
+              "cyfryzac*",
+              "AI",
+              "sztuczn* inteligenc*"
+            ],
+            "reason": "Producent oprogramowania; temat może dotyczyć popytu na rozwiązania informatyczne.",
+            "source": "https://inwestor.asseco.com/o-asseco/aktualnosci/asseco-najwiekszym-producentem-oprogramowania-w-europie-srodkowo-wschodniej-5425/",
+            "relation": "Wymieniona w tekście",
+            "matched_topics": [],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "69a9e5453c60e27e4d4e7b240fcb67124a92a903922c417f13f25705dc7d4b92"
+      }
+    },
+    {
+      "id": "d0c0ce3e7d730f00",
+      "title": "Develia kupiła nieruchomość w Krakowie za 41,28 mln zł netto pod projekt ok. 197 lokali",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261222/develia-kupila-nieruchomosc-w-krakowie-za-4128-mln-zl-netto-pod-projekt-ok-197",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "nieruchomosci"
+      ],
+      "companies": [
+        "Develia"
+      ],
+      "match_reasons": {
+        "nieruchomosci": [
+          "Firma: Develia",
+          "Temat: nieruchomoś"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-23T01:48:17+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Spółka zależna Develii kupiła w Krakowie nieruchomość za 41,28 mln zł netto, na której zamierza zrealizować projekt inwestycyjny z szacowaną ilością ok. 197 lokali mieszkalnych - poinformowała spółka w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Planowany termin rozpoczęcia sprzedaży w ramach tego projektu inwestycyjnego to 2028 rok."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "seb/ gor/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "22.12.2026 17:04",
+      "content_sha256": "91e4086c2f222f46998e164a096d394d0b1d61d7003666365d94573c855f40fa",
+      "date": "2026-12-22",
+      "saved_at": "2026-12-23T01:48:17+00:00",
+      "content_checked_at": "2026-12-23T01:48:17+00:00",
+      "published_time": "17:04",
+      "published_at": "2026-12-22T17:04+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Spółka zależna Develii kupiła w Krakowie nieruchomość za 41,28 mln zł netto, na której zamierza zrealizować projekt inwestycyjny z szacowaną ilością ok.",
+          "197 lokali mieszkalnych - poinformowała spółka w komunikacie.",
+          "Planowany termin rozpoczęcia sprzedaży w ramach tego projektu inwestycyjnego to 2028 rok."
+        ],
+        "interest_score": 47,
+        "impact_score": 36,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "Planowany termin rozpoczęcia sprzedaży w ramach tego projektu inwestycyjnego to 2028 rok."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "Develia",
+            "sections": [
+              "nieruchomosci"
+            ],
+            "terms": [
+              "mieszkani*",
+              "deweloper*",
+              "najem",
+              "najmu",
+              "nieruchomoś*"
+            ],
+            "reason": "Deweloper mieszkaniowy; możliwy związek z warunkami sprzedaży i rynku mieszkań.",
+            "source": "https://develia.pl/pl/o-nas/",
+            "relation": "Wymieniona w tekście",
+            "matched_topics": [
+              "nieruchomoś*"
+            ],
+            "checked_at": "2026-10-07"
+          },
+          {
+            "name": "Dom Development",
+            "sections": [
+              "nieruchomosci",
+              "makro"
+            ],
+            "terms": [
+              "mieszkani*",
+              "deweloper*",
+              "kredyt*",
+              "stop* procentow*",
+              "nieruchomoś*"
+            ],
+            "reason": "Deweloper mieszkaniowy; temat może dotyczyć popytu, finansowania zakupu i podaży mieszkań.",
+            "source": "https://www.domd.pl/pl-pl/krakow/o-nas",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "nieruchomoś*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "91e4086c2f222f46998e164a096d394d0b1d61d7003666365d94573c855f40fa"
+      }
+    },
     {
       "id": "19cebc9694f64b29",
       "title": "Popyt na rynku magazynowym w 2026 r. może zbliżyć się do rekordu z 2021 r. (7,2 mln m kw.) - AXI IMMO",
@@ -881292,7 +884071,7 @@
           "Temat: walut"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -881310,7 +884089,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -881329,7 +884108,7 @@
           "Temat: surowc"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -881347,7 +884126,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -881365,7 +884144,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -881383,7 +884162,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -881401,7 +884180,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -881419,7 +884198,7 @@
           "Temat: energety"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -881437,7 +884216,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -881455,7 +884234,7 @@
           "Temat: przemysł"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -881473,7 +884252,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -881491,7 +884270,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -881509,7 +884288,7 @@
           "Temat: infrastruktur"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -881527,7 +884306,7 @@
           "Temat: OZE"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -881545,7 +884324,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -881565,7 +884344,7 @@
           "Firma: OT Logistics"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -881585,7 +884364,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -881935,7 +884714,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -881953,7 +884732,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -881971,7 +884750,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -881989,7 +884768,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -882007,7 +884786,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -882027,7 +884806,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -882045,7 +884824,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -882063,7 +884842,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -882081,7 +884860,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -882102,7 +884881,7 @@
           "Temat: paliw"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -882120,7 +884899,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -882138,7 +884917,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -882159,7 +884938,7 @@
           "Temat: bank"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -882177,7 +884956,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 195,
+      "attempts": 196,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -882195,7 +884974,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882213,7 +884992,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882231,7 +885010,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882249,7 +885028,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882267,7 +885046,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882285,7 +885064,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882305,7 +885084,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882323,7 +885102,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882343,7 +885122,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882361,7 +885140,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882379,7 +885158,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882397,7 +885176,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882417,7 +885196,7 @@
           "Firma: Trans Polonia"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882435,7 +885214,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882453,7 +885232,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882471,7 +885250,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882491,7 +885270,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882509,7 +885288,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882527,7 +885306,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882545,7 +885324,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882563,7 +885342,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882583,7 +885362,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882601,7 +885380,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882619,7 +885398,7 @@
           "Temat: gra"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882637,7 +885416,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -882655,7 +885434,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -882673,7 +885452,7 @@
           "Temat: obligacj"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -882691,7 +885470,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -882709,7 +885488,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -882727,7 +885506,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 196,
+      "attempts": 197,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -882745,7 +885524,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 30,
+      "attempts": 31,
       "discovered_at": "2026-12-15T08:02:42+00:00"
     },
     {
@@ -882763,7 +885542,7 @@
           "Temat: obligacj"
         ]
       },
-      "attempts": 3,
+      "attempts": 4,
       "discovered_at": "2026-12-22T01:27:17+00:00"
     }
   ],
@@ -882777,67 +885556,247 @@
       "error": "ValueError"
     },
     {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-08/wyniki-finansowe-benefit-systems-1h26",
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-23/wyniki-finansowe-unimot-2025-rok",
       "error": "ValueError"
     },
     {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-08-28/wyniki-finansowe-grupy-neuca-za-i-polrocze-2026",
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-16/mex-polska-wyniki-finansowe-2025",
       "error": "ValueError"
     },
     {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-08-28/wyniki-finansowe-pcc-exol-1h26",
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-08/grupa-pracuj-wyniki-finansowe-2025",
       "error": "ValueError"
     },
     {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-08-21/wyniki-finansowe-grupy-kghm-za-i-polrocze-2026",
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-27/wyniki-finansowe-grupy-neuca-2025-rok",
       "error": "ValueError"
     },
     {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-08-20/wyniki-finansowe-pcc-rokita-1h26",
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-31/wyniki-finansowe-pcc-rokita-za-2025",
       "error": "ValueError"
     },
     {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-07-01/wyniki-finansowe-rex-concepts-1q26",
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-27/wyniki-finansowe-grupy-kghm-iv-kwartal-2025-rok",
       "error": "ValueError"
     },
     {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-06-12/synektik-wyniki-finansowe-2025-2026",
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-26/wyniki-finansowe-pcc-exol-2025",
       "error": "ValueError"
     },
     {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-29/wyniki-finansowe-pcc-rokita-i-kwartal-2026",
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-26/wyniki-finansowe-benefit-systems-2025",
       "error": "ValueError"
     },
     {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-27/wyniki-finansowe-unimot-za-i-kwartal-2026",
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-18/synektik-podzial-syn2bio",
       "error": "ValueError"
     },
     {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-26/wyniki-finansowe-pcc-exol-za-i-kwartal-2026",
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-06/unimot-wplyw-konfliktu-na-bliskim-wschodzie-rynek-paliw-w-polsce",
       "error": "ValueError"
     },
     {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-22/wyniki-finansowe-grupy-neuca-za-1q2026",
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-02-23/wideokonferencja-ambra-wyniki-finansowe-1h20252026",
       "error": "ValueError"
     },
     {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-20/wyniki-finansowe-benefit-systems-i-kwartal-2026-rok-czat",
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-02-13/wyniki-finansowe-lug-2025",
       "error": "ValueError"
     },
     {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-15/wyniki-finansowe-kghm-1q2026",
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-12-16/nowa-strategia-bnp-paribas-bank-polska-na-lata-2026-2030-czat",
       "error": "ValueError"
     },
     {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-15/wyniki-finansowe-lug-za-i-kwartal-2026",
+      "url": "https://strefainwestorow.pl/artykuly/swiece_japonskie/swiece_japonskie_formacje_tweezers_jako_sygnal_odwrocenia_trendu",
       "error": "ValueError"
     },
     {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-07/wyniki-finansowe-grupy-ambra-za-iii-kwartal-20252026-r-czat",
+      "url": "https://strefainwestorow.pl/artykuly/dywidendy",
       "error": "ValueError"
     },
     {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-23/wyniki-finansowe-gaming-factory-2025-rok-plany-rozwoju",
+      "url": "https://strefainwestorow.pl/artykuly/obligacje",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/artykuly/debiut-ipo",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/artykuly/rekomendacje",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/artykuly/raporty",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-28/wyniki-finansowe-mex-polska-iii-kwartal-2025-plany-rozwoju",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-12-02/emisja-akcji-ipo-newconnect-plany-rozwoju-do-rzeczy",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-26/wyniki-finansowe-pcc-rokita-3q25",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-25/wyniki-finansowe-benefit-systems-za-iii-kwartal-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-21/wyniki-finansowe-neuca-3-kwartal-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-20/wyniki-finansowe-grupa-sniezka-iii-kwartal-3q-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-19/wyniki-unimot-za-iii-kwartal-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-19/wyniki-finansowe-pcc-exol-3q2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/20251117/wyniki-finansowe-kghm-3q2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/20251114/wyniki-finansowe-lug-3q2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-06/wyniki-finansowe-grupy-ambra",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-10-20/strategia-i-plany-rozwoju-baked-games",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-10-03/trans-polonia-wyniki-za-i-polrocze-i-perspektywy-rozwoju",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-09-17/wideokonferencja-ambra-wyniki-finansowe",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-09-12/enea-wyniki-finansowe-1h2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-09-11/wyniki-finansowe-benefit-systems-za-2-kwartal-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-09-10/wyniki-unimot-za-1-polrocze-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/20250902/wyniki-finansowe-gpw-za-ii-kwartal-2025-roku",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/20250826/wyniki-finansowe-pcc-exol-za-i-polrocze-2025-roku",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/20250829/wyniki-finansowe-pcc-rokita-1h2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-08-29/wyniki-finansowe-grupy-neuca",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/20250821/wyniki-finansowe-kghm-1h2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/artykuly/kontrakty_terminowe/kontrakty_terminowe_maszynka_do_robienia_pieniedzy",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/artykuly/podstawy_inwestowania/gielda_to_nie_gra_o_sumie_zerowej",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/rekomendacje/lista-rekomendacji",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/strefa-global-market/waluty",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/strefa-global-market/kryptowaluty",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/paliwa-i-surowce",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/strefa-global-market/rynki-zagraniczne",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/strefa-global-market/gielda-usa",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/strefa-global-market/gpw-globalconnect",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/klimat",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/energetyka",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/elektromobilnosc",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/przemysl",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/finanse",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/srodowisko",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/infrastruktura",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/oze",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-25/wyniki-finansowe-rex-concepts-1h26",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-24/wyniki-finansowe-ot-logistics-1h26",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-17/wyniki-finansowe-unimot-1h26",
       "error": "ValueError"
     }
   ],
