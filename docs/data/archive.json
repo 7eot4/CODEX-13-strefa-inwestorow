@@ -1,8 +1,142 @@
 {
   "schema_version": 4,
-  "last_checked": "2026-12-24T16:32:16+00:00",
+  "last_checked": "2026-12-24T21:37:18+00:00",
   "mode": "full_text",
   "articles": [
+    {
+      "id": "ed86a71a8ab03801",
+      "title": "Dzień na rynkach: na Wall Street wzrosty na koniec świątecznego tygodnia",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261224/dzien-na-rynkach-na-wall-street-wzrosty-na-koniec-swiatecznego-tygodnia",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-24T21:37:18+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Giełdy amerykańskie zanotowały w czwartek wzrosty, a inwestorzy liczą na kontynuację pozytywnego trendu na koniec roku w ciągu kilku dni poprzedzających i następujących po Bożym Narodzeniu, które są znane jako \"rajd Świętego Mikołaja”."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dow Jones Industrial na zamknięciu wzrósł o 0,86 proc. i wyniósł 50.539,15 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "S&P 500 na koniec dnia zyskał 0,71 proc. i wyniósł 7.430,93 pkt. Indeks znajduje się obecnie niemal 5 proc. poniżej swojego rekordowego poziomu zamknięcia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nasdaq Composite zwyżkował o 0,63 proc. do 25.187,15 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Indeks Russell 2000 zyskał 0,47 proc., do 2,701,4 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Notowania w czwartek były skrócone z powodu Wigilii."
+        },
+        {
+          "type": "paragraph",
+          "text": "Czwartek historycznie oznacza początek okresu Świętego Mikołaja na Wall Street, kiedy akcje zazwyczaj rosną w ciągu ostatnich pięciu dni handlowych roku i pierwszych dwóch stycznia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Indeks S&P 500 odnotował średni wzrost o ponad 1 proc. od 1950 roku w ciągu tych siedmiu sesji, chociaż rajd Świętego Mikołaja nie miał miejsca w ciągu ostatnich trzech lat."
+        },
+        {
+          "type": "paragraph",
+          "text": "Todd Stankiewicz z Sykon Capital powiedział, że wyzwaniem dla indeksu S&P 500 w kontekście rajdu Świętego Mikołaja jest możliwość przekroczenia kluczowego poziomu technicznego, a konkretnie 40-tygodniowej średniej kroczącej. Indeks zamknął się powyżej tego poziomu w czwartek."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Ten ruch może okazać się bardzo korzystny w przyszłym tygodniu i dać nam większe możliwości” – powiedział dyrektor ds. inwestycji."
+        },
+        {
+          "type": "paragraph",
+          "text": "Od początku tygodnia Dow Jones i S&P 500 wzrosły o prawie 2 proc., notując drugi z rzędu tygodniowy wzrost. Nasdaq wzrósł o ponad 1 proc. W piątek amerykańskie giełdy będą nieczynne z powodu Świąt Bożego Narodzenia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Akcje spółek chipowych przewodziły czwartkowym wzrostom, gdyż obawy dotyczące handlu między USA a Chinami osłabły po tym, jak sekretarz skarbu Scott Bessent i przedstawiciel USA ds. handlu Jamieson Greer oświadczyli, że obie strony zgodziły się na sześciomiesięczne przedłużenie rozejmu handlowego."
+        },
+        {
+          "type": "paragraph",
+          "text": "Obok Nvidii również inne akcje technologiczne, w tym Oracle i Microsoft, zyskały na wartości, podobnie jak w przypadku laboratorium AI Anthropic."
+        },
+        {
+          "type": "paragraph",
+          "text": "Akcje spółek z branży cyberbezpieczeństwa również ponownie zyskały, ponieważ dostawcy technologii nadal obawiają się o standardy szyfrowania i bezpieczeństwo korporacyjne."
+        },
+        {
+          "type": "paragraph",
+          "text": "Akcje producentów układów scalonych spadły w tym tygodniu po uchwaleniu przez Kongres pakietu ustaw dotyczących kontroli eksportu układów scalonych ze sztuczną inteligencją."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent Donald Trump sceptycznie odnosił się do podpisania ustawy o szeroko zakrojonej kontroli eksportu. Wcześniej powiedział dziennikowi „The Wall Street Journal”, że ustawa „może spowodować znaczny spadek wartości akcji, co nie jest dla nas korzystne, ponieważ produkujemy chipy”. Później jednak powiedział NBC News, że podpisze ustawę."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Myślę, że to ustawa, która może spowodować wiele problemów, ale podpiszę ją” – powiedział Trump w czwartek."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Nie zamierzam stosować weta\" – zapewnił, dodając, że podpisze ustawę „wkrótce, jak tylko zostanie mi przesłana”."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na rynku ropy kontrakty na WTI na luty zniżkują o 0,81 proc. do 80,63 USD za baryłkę, a lutowe futures na Brent spadają o 0,07 proc. do 90,59 USD/b."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "pr/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "24.12.2026 20:24",
+      "content_sha256": "b28b26d7a1af5614fe85cbfa0179f47041bf68239c0d44661a509a1e01d4a89e",
+      "date": "2026-12-24",
+      "saved_at": "2026-12-24T21:37:18+00:00",
+      "content_checked_at": "2026-12-24T21:37:18+00:00",
+      "published_time": "20:24",
+      "published_at": "2026-12-24T20:24+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Giełdy amerykańskie zanotowały w czwartek wzrosty, a inwestorzy liczą na kontynuację pozytywnego trendu na koniec roku w ciągu kilku dni poprzedzających i następujących po Bożym Narodzeniu, które są znane jako \"rajd Świętego Mikołaja”.",
+          "S&P 500 na koniec dnia zyskał 0,71 proc. i wyniósł 7.430,93 pkt.",
+          "Wcześniej powiedział dziennikowi „The Wall Street Journal”, że ustawa „może spowodować znaczny spadek wartości akcji, co nie jest dla nas korzystne, ponieważ produkujemy chipy”."
+        ],
+        "interest_score": 51,
+        "impact_score": 32,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "S&P 500 na koniec dnia zyskał 0,71 proc. i wyniósł 7.430,93 pkt."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "b28b26d7a1af5614fe85cbfa0179f47041bf68239c0d44661a509a1e01d4a89e"
+      }
+    },
     {
       "id": "743a597a96a6c7f8",
       "title": "TYGODNIOWY PRZEGLĄD Z REGIONU: Polityka i gospodarka, 21-24 grudnia",
@@ -2813,7 +2947,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-12-24T16:32:16+00:00",
+      "discovered_at": "2026-12-24T21:37:18+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -3192,7 +3326,7 @@
       "published_display": "23.12.2026 21:04",
       "content_sha256": "52b46cbf68407f229cb2fa8b1c01c87d37bfa05a7da1950fe6acb6665540fe35",
       "saved_at": "2026-12-23T21:21:59+00:00",
-      "content_checked_at": "2026-12-24T16:32:16+00:00",
+      "content_checked_at": "2026-12-24T21:37:18+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -4232,7 +4366,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-12-24T16:32:16+00:00",
+      "discovered_at": "2026-12-24T21:37:18+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -4563,7 +4697,7 @@
       "published_display": "23.12.2026 17:08",
       "content_sha256": "528b561e235db50aa9c06e833f30d04dcff37761ca8f52af90f7793fa8b66117",
       "saved_at": "2026-12-23T21:21:59+00:00",
-      "content_checked_at": "2026-12-24T16:32:16+00:00",
+      "content_checked_at": "2026-12-24T21:37:18+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -898768,7 +898902,7 @@
           "Temat: walut"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -898786,7 +898920,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -898805,7 +898939,7 @@
           "Temat: surowc"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -898823,7 +898957,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -898841,7 +898975,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -898859,7 +898993,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -898877,7 +899011,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -898895,7 +899029,7 @@
           "Temat: energety"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -898913,7 +899047,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -898931,7 +899065,7 @@
           "Temat: przemysł"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -898949,7 +899083,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -898967,7 +899101,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -898985,7 +899119,7 @@
           "Temat: infrastruktur"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899003,7 +899137,7 @@
           "Temat: OZE"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899021,7 +899155,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899041,7 +899175,7 @@
           "Firma: OT Logistics"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899061,7 +899195,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899079,7 +899213,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899097,7 +899231,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899115,7 +899249,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899133,7 +899267,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899151,7 +899285,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899171,7 +899305,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899189,7 +899323,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899207,7 +899341,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899225,7 +899359,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899243,7 +899377,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899263,7 +899397,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899281,7 +899415,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899299,7 +899433,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899317,7 +899451,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899337,7 +899471,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899355,7 +899489,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899373,7 +899507,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899391,7 +899525,7 @@
           "Temat: gaming"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899411,7 +899545,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899429,7 +899563,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899447,7 +899581,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899465,7 +899599,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899483,7 +899617,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899503,7 +899637,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899521,7 +899655,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899539,7 +899673,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899557,7 +899691,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899578,7 +899712,7 @@
           "Temat: paliw"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899596,7 +899730,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899614,7 +899748,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899635,7 +899769,7 @@
           "Temat: bank"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899653,7 +899787,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899707,7 +899841,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899725,7 +899859,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899743,7 +899877,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899761,7 +899895,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899781,7 +899915,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899799,7 +899933,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899819,7 +899953,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899837,7 +899971,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899855,7 +899989,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899873,7 +900007,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899893,7 +900027,7 @@
           "Firma: Trans Polonia"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899911,7 +900045,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899929,7 +900063,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899947,7 +900081,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899967,7 +900101,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899985,7 +900119,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -900003,7 +900137,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -900021,7 +900155,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -900039,7 +900173,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -900059,7 +900193,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -900077,7 +900211,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -900095,7 +900229,7 @@
           "Temat: gra"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -900113,7 +900247,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 201,
+      "attempts": 202,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -900131,7 +900265,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 202,
+      "attempts": 203,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -900149,7 +900283,7 @@
           "Temat: obligacj"
         ]
       },
-      "attempts": 202,
+      "attempts": 203,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -900167,7 +900301,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 202,
+      "attempts": 203,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -900221,7 +900355,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 37,
+      "attempts": 38,
       "discovered_at": "2026-12-15T08:02:42+00:00"
     },
     {
@@ -900239,7 +900373,7 @@
           "Temat: obligacj"
         ]
       },
-      "attempts": 10,
+      "attempts": 11,
       "discovered_at": "2026-12-22T01:27:17+00:00"
     }
   ],
@@ -900250,6 +900384,34 @@
     },
     {
       "url": "https://strefainwestorow.pl/wiadomosci/20261214/zamkniecia-na-gieldach-w-europie-tabela",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-26/wyniki-finansowe-pcc-rokita-3q25",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-25/wyniki-finansowe-benefit-systems-za-iii-kwartal-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-21/wyniki-finansowe-neuca-3-kwartal-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-20/wyniki-finansowe-grupa-sniezka-iii-kwartal-3q-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-19/wyniki-unimot-za-iii-kwartal-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-19/wyniki-finansowe-pcc-exol-3q2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/20251117/wyniki-finansowe-kghm-3q2025",
       "error": "ValueError"
     },
     {
@@ -900522,22 +900684,6 @@
     },
     {
       "url": "https://strefainwestorow.pl/artykuly/debiut-ipo",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/artykuly/rekomendacje",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/artykuly/raporty",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-28/wyniki-finansowe-mex-polska-iii-kwartal-2025-plany-rozwoju",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-12-02/emisja-akcji-ipo-newconnect-plany-rozwoju-do-rzeczy",
       "error": "ValueError"
     }
   ],
