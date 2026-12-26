@@ -1,8 +1,363 @@
 {
   "schema_version": 4,
-  "last_checked": "2026-12-26T07:52:56+00:00",
+  "last_checked": "2026-12-26T14:56:35+00:00",
   "mode": "full_text",
   "articles": [
+    {
+      "id": "4794d838b7279f97",
+      "title": "Miedź najtańsza od roku w Londynie – w kolejnych latach wyzwaniem brak podaży",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261226/miedz-najtansza-od-roku-w-londynie-w-kolejnych-latach-wyzwaniem-brak-podazy",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro",
+        "energia",
+        "technologie",
+        "przemysl"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: dolar"
+        ],
+        "energia": [
+          "Temat: miedź",
+          "Temat: miedzi"
+        ],
+        "technologie": [
+          "Temat: sztuczn* inteligenc"
+        ],
+        "przemysl": [
+          "Temat: kolej"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-26T14:56:35+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Ceny miedzi spadły w grudniu do najniższego poziomu od roku, na co wpłynęły silniejszy dolar, słabszy popyt ze strony Chin i wątpliwości co do tempa rozwoju sztucznej inteligencji - oceniają eksperci pytani przez CNBC."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jednak szacuje się, że w nadchodzących latach świat będzie potrzebował więcej miedzi, niż jego kopalnie są obecnie w stanie dostarczyć, a uruchomienie produkcji w nowych projektach może zająć ponad dekadę."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trzymiesięczna cena miedzi na London Metal Exchange spadła 15 grudnia do najniższego poziomu od roku, wynoszącego ok. 11.500 USD za tonę metryczną, czyli o ok. 23 proc. poniżej wrześniowego rekordu."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Szybkość wyprzedaży bardziej przypomina gwałtowną zmianę wyceny zaangażowania inwestorów niż ogólne osłabienie na rynkach fizycznych” – napisała Ewa Manthey, strateg ds. surowców w ING."
+        },
+        {
+          "type": "paragraph",
+          "text": "Perspektywa amerykańskich ceł na rafinowaną miedź przyczyniła się do wzrostu cen na początku roku. Traderzy wysyłali metal do USA przed potencjalną decyzją, co zmniejszyło jego dostępność w innych krajach. Handel ten traci obecnie na dynamice, a wynikające z tego zapasy w USA mogą wpłynąć na ceny w Londynie, jeśli większa ilość miedzi powróci na rynek globalny - uważają eksperci ING."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inwestorzy ponownie ocenili również, jak szybko będą powstawać centra danych i ile miedzi będzie potrzebne, chociaż sieci energetyczne i szeroko rozumiana elektryfikacja pozostają ważnymi źródłami popytu."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Miedź przez cały rok miała romans ze sztuczną inteligencją, ale teraz wróciliśmy do podstaw, a rynek został odciążony” – powiedział Peter Taylor, dyrektor ds. strategii w dziale surowców w Macquarie Group, w CNBC."
+        },
+        {
+          "type": "paragraph",
+          "text": "Taylor dodał, że budowa centrów danych napotka również na wąskie gardła w wytwarzaniu energii, co oznacza, że popyt na wyższe poziomy miedzi do centrów danych może nie być tak natychmiastowy, jak początkowo oczekiwano."
+        },
+        {
+          "type": "paragraph",
+          "text": "W Chinach, największym konsumencie miedzi na świecie, produkcja przemysłowa wzrosła w listopadzie o 4,6 proc. rok do roku, poniżej 5 proc. oczekiwanych przez ekonomistów ankietowanych przez Reuters, co wpłynęło na popyt. Silniejszy dolar dodatkowo zwiększył presję, sprawiając, że metal ten stał się droższy dla nabywców płacących innymi walutami."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pomimo słabości w 2026 roku, TD Securities spodziewa się odbicia cen miedzi o około 10 proc. do połowy 2027 roku. Bank twierdzi, że niskie zapasy i ograniczone zasoby koncentratu miedzi – materiału, z którego huty przetwarzają metal rafinowany – powinny wspierać ceny, nawet jeśli wyższe stopy procentowe w USA będą powstrzymywać apetyt inwestorów."
+        },
+        {
+          "type": "paragraph",
+          "text": "ING przewiduje bardziej stopniowe ożywienie, przy czym średnia cena miedzi na giełdzie LME wyniesie około 12.900 dolarów za tonę metryczną w pierwszej połowie 2027 roku i 13.400 dolarów w czwartym kwartale. Bank spodziewa się, że wyższe stopy procentowe w USA, silny dolar i potencjalne uwolnienie zapasów w USA ograniczą wzrosty na początku roku."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mimo spadku cen miedzi, rozwój kopalń miedzi w celu zaspokojenia przyszłego popytu pozostaje kluczowy. BloombergNEF przewiduje, że w 2028 roku pojawi się deficyt podaży, szacując, że do 2050 roku potrzebne będą inwestycje w nowe kopalnie o wartości 332 miliardów dolarów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bez tych inwestycji niedobór może sięgnąć 20 milionów ton metrycznych rocznie do 2050 roku, co stanowi 44 proc. prognozowanego globalnego zapotrzebowania. Według badań, uruchomienie nowych kopalni zajmuje średnio 17 lat."
+        },
+        {
+          "type": "paragraph",
+          "text": "Według S&P Global Market Intelligence, Argentyna, Demokratyczna Republika Konga, Zambia i Arabia Saudyjska należą do głównych punktów przemysłu wydobywczego w poszukiwaniu kolejnych dużych złóż miedzi. Argentyński projekt Vicuna pokazuje, że część tego zainteresowania już przekłada się na inwestycje. W Demokratycznej Republice Konga i Zambii postępy w projektach wydobywczych pomogły Międzynarodowej Agencji Energii (EMEA) zmniejszyć prognozowaną globalną lukę w podaży miedzi do 2035 roku z około 30 proc. do 25 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "pr/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "26.12.2026 13:15",
+      "content_sha256": "b770af129c12ef22f8ebe82e2f7d374f03c86389d6ce6ef5172a729c8d4b9952",
+      "date": "2026-12-26",
+      "saved_at": "2026-12-26T14:56:35+00:00",
+      "content_checked_at": "2026-12-26T14:56:35+00:00",
+      "published_time": "13:15",
+      "published_at": "2026-12-26T13:15+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Jednak szacuje się, że w nadchodzących latach świat będzie potrzebował więcej miedzi, niż jego kopalnie są obecnie w stanie dostarczyć, a uruchomienie produkcji w nowych projektach może zająć ponad dekadę.",
+          "Trzymiesięczna cena miedzi na London Metal Exchange spadła 15 grudnia do najniższego poziomu od roku, wynoszącego ok.",
+          "W Demokratycznej Republice Konga i Zambii postępy w projektach wydobywczych pomogły Międzynarodowej Agencji Energii (EMEA) zmniejszyć prognozowaną globalną lukę w podaży miedzi do 2035 roku z około 30 proc. do 25 proc."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [
+          {
+            "name": "Budimex",
+            "sections": [
+              "przemysl"
+            ],
+            "terms": [
+              "budownictw*",
+              "infrastruktur*",
+              "kolej*",
+              "drog*",
+              "kontrakt*"
+            ],
+            "reason": "Budownictwo infrastrukturalne i kolejowe; możliwy związek z popytem na inwestycje i kontrakty.",
+            "source": "https://budimex.pl/o-nas/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "kolej*"
+            ],
+            "checked_at": "2026-10-07"
+          },
+          {
+            "name": "Asseco",
+            "sections": [
+              "technologie"
+            ],
+            "terms": [
+              "oprogramowan*",
+              "informaty*",
+              "cyfryzac*",
+              "AI",
+              "sztuczn* inteligenc*"
+            ],
+            "reason": "Producent oprogramowania; temat może dotyczyć popytu na rozwiązania informatyczne.",
+            "source": "https://inwestor.asseco.com/o-asseco/aktualnosci/asseco-najwiekszym-producentem-oprogramowania-w-europie-srodkowo-wschodniej-5425/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "sztuczn* inteligenc*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "b770af129c12ef22f8ebe82e2f7d374f03c86389d6ce6ef5172a729c8d4b9952"
+      }
+    },
+    {
+      "id": "875b4ce1478712d2",
+      "title": "Banki przechodzą na kryptografię postkwantową, Polska przyspieszy w połowie 2027 r. - EY",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261226/banki-przechodza-na-kryptografie-postkwantowa-polska-przyspieszy-w-polowie-2027",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "finanse",
+        "technologie"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "finanse": [
+          "Temat: bank"
+        ],
+        "technologie": [
+          "Temat: technologi"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-26T14:56:35+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Globalnie banki przechodzą na mechanizmy kryptografii postkwantowej; technologia już istnieje, potrzebna jest tylko wola organizacji na ich wdrożenie - uważa ekspert EY Andrzej Kaczmarczyk. Spodziewa się, że w Polsce przyspieszenie w tej kwestii nastąpi w połowie 2027 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na początku grudnia szereg amerykańskich agencji, w tym Agencja Bezpieczeństwa Narodowego (NSA), a także największe firmy z branży AI i cyberbezpieczeństwa wezwały do szybkiego przejścia do postkwantowych systemów szyfrowania, mających stanowić zabezpieczenie po wprowadzeniu do użytku komputerów kwantowych. Ostrzeżenie miało związek z nieujawnionym dotąd odkryciem matematycznym dokonanym za pomocą modeli AI."
+        },
+        {
+          "type": "paragraph",
+          "text": "Partner firmy doradczej EY ds. doradztwa w zakresie cyberbezpieczeństwa Andrzej Kaczmarczyk w rozmowie z PAP wyjaśnił, że modele sztucznej inteligencji pomagają zarówno rozwijać technologie i komputery kwantowe, jak i łamać standardowe algorytmy cyberbezpieczeństwa."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Pytaniem jest co będzie pierwsze - łamanie klasycznych algorytmów, czy rozwój technologii kwantowej. Z tego powodu konieczne jest prewencyjne przechodzenie na technologię postkwantową, która zabezpieczy nasze dane przed potencjalnym ryzykiem\" - powiedział ekspert."
+        },
+        {
+          "type": "paragraph",
+          "text": "Przypomniał, że resort cyfryzacji wydał rekomendacje, zgodnie z którymi do czerwca 2030 r. systemy w Polsce powinny przejść na mechanizmy kryptografii postkwantowej."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"W rekomendacjach rozpisano etapy tej migracji. Po pierwsze należy przygotować informacje na temat tego, co mamy, naszych algorytmów, danych i sposobu ich zabezpieczania. Później potrzebny jest tzw. road map, czyli plan działań, w tym rozpisanie jakie systemy podnosimy do algorytmów postkwantowych, a jakie zabezpieczamy w inny sposób. Na końcu wreszcie wykonujemy egzekucję tego planu, czyli przenosimy nasze systemy do tych bezpieczniejszych mechanizmów\" - poinformował Kaczmarczyk."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jednocześnie ocenił, że termin wyznaczony przez ministerstwo to ostateczność, a nie coś, w co powinniśmy celować. Dopytywany o realność tego terminu ekspert stwierdził, że wszystko jest zależne od koordynacji i determinacji danego przedsiębiorstwa, czy instytucji."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Wymiana pojedynczego dużego systemu w sporej organizacji trwa od dwóch do trzech lat, zakładając od etapu analizy przez przygotowanie, przetestowanie, aż do wdrożenia. Tym samym wdrożenie do 2030 r. jest realne. Oczywiście można to robić dłużej, natomiast będą to wymówki. To nie jest problem techniczny, a problem woli organizacji do zmiany\" - zauważył rozmówca PAP."
+        },
+        {
+          "type": "paragraph",
+          "text": "Przyznał jednocześnie, że choć kwestia przeniesienia organizacji na algorytmy postkwantowe „inżynieryjnie to nie jest najtrudniejszy z możliwych procesów, jednak na pewno będzie dużą inwestycją”."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Rzeczywiście jest to dość kosztowne i pracochłonne i wymaga dodatkowych środków, nakładów na tle innych wyzwań przedsiębiorstw\" - wskazał."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kaczmarczyk zwrócił też uwagę, że istnieją już organizacje, które rozpoczęły przechodzenie na mechanizmy kryptografii postkwantowej."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Globalnie mamy już informacje, że są banki, które przechodzą na kryptografię postkwantową w szczególności na tej ostatniej linii, czyli między aplikacją bankową a samą instytucją. Ponadto kluczowe komunikatory również zamierzają rozpocząć migrację. W związku z tym nie widzę powodów, dla których nasze podmioty miałyby się z tym powstrzymywać. To kwestia nadążania za rynkiem\" - powiedział."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zdaniem eksperta scenariusz minimum to rozpoczęcie analiz swoich danych i przygotowanie działań związanych z wdrożeniem tej technologii."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Obecnie są to tylko rekomendacje, nic twardego. Jednocześnie możliwe jest, że w połowie przyszłego roku zostanie wydane rozporządzenie do ustawy o krajowym systemie cyberbezpieczeństwa, która implementuje w Polsce NIS 2 (unijna dyrektywa ws. zabezpieczenia sieci i systemów informatycznych - PAP) jako wymogu do spełnienia. Wówczas nastąpi wyraźne przyspieszenie w tym obszarze. Zakładam, że część podmiotów w Polsce w przyszłym roku rozpocznie analizowanie możliwości przejścia na systemy postkwantowe\" - ocenił Kaczmarczyk."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ekspert uważa też, że zmiana będzie nieodczuwalna dla konsumentów."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Proces zmiany systemów cyberbezpieczeństwa przechodziliśmy już wielokrotnie, to nie jest zupełna nowość. Zmiana algorytmów, szyfrowania, odbywa się średnio co dekadę. Teraz pojawiło się większe ryzyko, więc i nacisk na zmianę jest większy\" - stwierdził."
+        },
+        {
+          "type": "paragraph",
+          "text": "W przypadku instytucji także banków ocenił, że wymiana systemów nie wymaga zaawansowanej znajomości technologii kwantowych. - Inżynieryjnie jest to trochę inny sposób liczenia oparty o trochę inny paradygmat matematyczny. Specjaliści od bezpieczeństwa muszą wykorzystać nowe rozwiązania, współpracować z dostawcami i nadążać za wymaganiami świata."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kaczmarczyk podsumował, że „w zakresie cyberbezpieczeństwa żyjemy w pożyczonym czasie i trzeba te działania podejmować już teraz”."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Gdy komputery kwantowe będą realnie gotowe do odszyfrowywania danych, to będzie za późno. Na wymianę systemów potrzeba dwóch-trzech lat, więc nie możemy czekać aż technologia nas przegoni\" - podkreślił."
+        },
+        {
+          "type": "paragraph",
+          "text": "Amerykańska NSA ogłosiła na początku grudnia, że nieokreślone odkrycia, dokonane przez firmy AI, stanowią „poważne zagrożenie dla systemów kryptograficznych chroniących poufne informacje”. Agencja zastrzegła, że nie oznacza to jeszcze „bezpośredniego i powszechnego zagrożenia”. Największe firmy AI poparły stanowisko NSA, a przedsiębiorstwa wezwały do pilnego wdrożenia zaawansowanych form szyfrowania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rzecznik Komisji Europejskiej Thomas Regnier powiedział, że KE podziela obawy dotyczące możliwości złamania obecnie stosowanych metod szyfrowania danych w związku z rozwojem sztucznej inteligencji i komputerów kwantowych. Zapewnił, że UE chce do końca 2030 r. zabezpieczyć przed tego rodzaju zagrożeniami swoje najbardziej wrażliwe systemy, w tym infrastrukturę krytyczną."
+        },
+        {
+          "type": "paragraph",
+          "text": "KE uzgodniła już z państwami członkowskimi harmonogram, zgodnie z którym nowe zabezpieczenia mają zostać wdrożone w sektorach wysokiego ryzyka do końca 2030 r., a w pozostałych – do 2035 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ministerstwo Cyfryzacji wydało rekomendację wprowadzającą „Krajowy plan migracji do kryptografii postkwantowej”. Wicepremier i minister cyfryzacji Krzysztof Gawkowski podkreślił, że dokument wyznacza konkretne zadania dla administracji oraz podmiotów Krajowego Systemu Cyberbezpieczeństwa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Postkwantowy system kryptograficzny to system, który jest odporny zarówno na ataki z wykorzystaniem klasycznych komputerów, jak i komputerów kwantowych. Obecnie komputery kwantowe - zdaniem ekspertów - nie mają wystarczającej mocy, aby stanowić zagrożenie dla kryptografii, ale w dłuższej perspektywie sytuacja może ulec zmianie. (PAP)"
+        },
+        {
+          "type": "paragraph",
+          "text": "jls/ drag/ pr/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "26.12.2026 13:02",
+      "content_sha256": "a8df6258e477913ceb3dd9c690196a13a84fbb5ee7bf928228c6abbfe55a4eb2",
+      "date": "2026-12-26",
+      "saved_at": "2026-12-26T14:56:35+00:00",
+      "content_checked_at": "2026-12-26T14:56:35+00:00",
+      "published_time": "13:02",
+      "published_at": "2026-12-26T13:02+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Globalnie banki przechodzą na mechanizmy kryptografii postkwantowej; technologia już istnieje, potrzebna jest tylko wola organizacji na ich wdrożenie - uważa ekspert EY Andrzej Kaczmarczyk.",
+          "Spodziewa się, że w Polsce przyspieszenie w tej kwestii nastąpi w połowie 2027 r.",
+          "\"Globalnie mamy już informacje, że są banki, które przechodzą na kryptografię postkwantową w szczególności na tej ostatniej linii, czyli między aplikacją bankową a samą instytucją."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [
+          {
+            "name": "PKO BP",
+            "sections": [
+              "finanse",
+              "makro"
+            ],
+            "terms": [
+              "stop* procentow*",
+              "RPP",
+              "kredyt*",
+              "bank*",
+              "NBP"
+            ],
+            "reason": "Działalność bankowa; temat może dotyczyć kosztu finansowania, popytu na kredyt lub wyniku odsetkowego.",
+            "source": "https://www.pkobp.pl/o-banku",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "bank*"
+            ],
+            "checked_at": "2026-10-07"
+          },
+          {
+            "name": "Asseco",
+            "sections": [
+              "technologie"
+            ],
+            "terms": [
+              "oprogramowan*",
+              "informaty*",
+              "cyfryzac*",
+              "AI",
+              "sztuczn* inteligenc*"
+            ],
+            "reason": "Producent oprogramowania; temat może dotyczyć popytu na rozwiązania informatyczne.",
+            "source": "https://inwestor.asseco.com/o-asseco/aktualnosci/asseco-najwiekszym-producentem-oprogramowania-w-europie-srodkowo-wschodniej-5425/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "AI",
+              "sztuczn* inteligenc*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "a8df6258e477913ceb3dd9c690196a13a84fbb5ee7bf928228c6abbfe55a4eb2"
+      }
+    },
     {
       "id": "ed86a71a8ab03801",
       "title": "Dzień na rynkach: na Wall Street wzrosty na koniec świątecznego tygodnia",
@@ -2947,7 +3302,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-12-26T07:52:56+00:00",
+      "discovered_at": "2026-12-26T14:56:35+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -3326,7 +3681,7 @@
       "published_display": "23.12.2026 21:04",
       "content_sha256": "52b46cbf68407f229cb2fa8b1c01c87d37bfa05a7da1950fe6acb6665540fe35",
       "saved_at": "2026-12-23T21:21:59+00:00",
-      "content_checked_at": "2026-12-26T07:52:56+00:00",
+      "content_checked_at": "2026-12-26T14:56:35+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -4366,7 +4721,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-12-26T07:52:56+00:00",
+      "discovered_at": "2026-12-26T14:56:35+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -4697,7 +5052,7 @@
       "published_display": "23.12.2026 17:08",
       "content_sha256": "528b561e235db50aa9c06e833f30d04dcff37761ca8f52af90f7793fa8b66117",
       "saved_at": "2026-12-23T21:21:59+00:00",
-      "content_checked_at": "2026-12-26T07:52:56+00:00",
+      "content_checked_at": "2026-12-26T14:56:35+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -898902,7 +899257,7 @@
           "Temat: walut"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -898920,7 +899275,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -898939,7 +899294,7 @@
           "Temat: surowc"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -898957,7 +899312,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -898975,7 +899330,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -898993,7 +899348,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899011,7 +899366,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899029,7 +899384,7 @@
           "Temat: energety"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899047,7 +899402,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899065,7 +899420,7 @@
           "Temat: przemysł"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899083,7 +899438,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899101,7 +899456,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899119,7 +899474,7 @@
           "Temat: infrastruktur"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899137,7 +899492,7 @@
           "Temat: OZE"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899155,7 +899510,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899175,7 +899530,7 @@
           "Firma: OT Logistics"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899195,7 +899550,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899213,7 +899568,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899231,7 +899586,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899249,7 +899604,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899267,7 +899622,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899285,7 +899640,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899305,7 +899660,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899323,7 +899678,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899341,7 +899696,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899359,7 +899714,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899377,7 +899732,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899397,7 +899752,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899415,7 +899770,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899525,7 +899880,7 @@
           "Temat: gaming"
         ]
       },
-      "attempts": 207,
+      "attempts": 208,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899545,7 +899900,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 207,
+      "attempts": 208,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899563,7 +899918,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 207,
+      "attempts": 208,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899581,7 +899936,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 207,
+      "attempts": 208,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899599,7 +899954,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 207,
+      "attempts": 208,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899617,7 +899972,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 207,
+      "attempts": 208,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899637,7 +899992,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 207,
+      "attempts": 208,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899655,7 +900010,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 207,
+      "attempts": 208,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899673,7 +900028,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 207,
+      "attempts": 208,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899691,7 +900046,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 207,
+      "attempts": 208,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899712,7 +900067,7 @@
           "Temat: paliw"
         ]
       },
-      "attempts": 207,
+      "attempts": 208,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899730,7 +900085,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 207,
+      "attempts": 208,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899748,7 +900103,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 207,
+      "attempts": 208,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899769,7 +900124,7 @@
           "Temat: bank"
         ]
       },
-      "attempts": 207,
+      "attempts": 208,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899787,7 +900142,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 207,
+      "attempts": 208,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -899805,7 +900160,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899823,7 +900178,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899841,7 +900196,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899859,7 +900214,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899877,7 +900232,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899895,7 +900250,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899915,7 +900270,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899933,7 +900288,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899953,7 +900308,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899971,7 +900326,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -899989,7 +900344,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -900007,7 +900362,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -900027,7 +900382,7 @@
           "Firma: Trans Polonia"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -900045,7 +900400,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -900063,7 +900418,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -900081,7 +900436,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -900101,7 +900456,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -900119,7 +900474,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -900137,7 +900492,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -900155,7 +900510,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -900173,7 +900528,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -900193,7 +900548,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -900211,7 +900566,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -900229,7 +900584,7 @@
           "Temat: gra"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -900247,7 +900602,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -900265,7 +900620,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -900283,7 +900638,7 @@
           "Temat: obligacj"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -900301,7 +900656,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -900319,7 +900674,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -900337,7 +900692,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 208,
+      "attempts": 209,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -900355,7 +900710,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 44,
+      "attempts": 45,
       "discovered_at": "2026-12-15T08:02:42+00:00"
     },
     {
@@ -900373,7 +900728,7 @@
           "Temat: obligacj"
         ]
       },
-      "attempts": 17,
+      "attempts": 18,
       "discovered_at": "2026-12-22T01:27:17+00:00"
     }
   ],
@@ -900384,6 +900739,18 @@
     },
     {
       "url": "https://strefainwestorow.pl/wiadomosci/20261214/zamkniecia-na-gieldach-w-europie-tabela",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-23/wyniki-finansowe-gaming-factory-2025-rok-plany-rozwoju",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-23/wyniki-finansowe-unimot-2025-rok",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-16/mex-polska-wyniki-finansowe-2025",
       "error": "ValueError"
     },
     {
@@ -900668,26 +901035,6 @@
     },
     {
       "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-26/wyniki-finansowe-pcc-exol-za-i-kwartal-2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-22/wyniki-finansowe-grupy-neuca-za-1q2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-20/wyniki-finansowe-benefit-systems-i-kwartal-2026-rok-czat",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-15/wyniki-finansowe-kghm-1q2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-15/wyniki-finansowe-lug-za-i-kwartal-2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-07/wyniki-finansowe-grupy-ambra-za-iii-kwartal-20252026-r-czat",
       "error": "ValueError"
     }
   ],
