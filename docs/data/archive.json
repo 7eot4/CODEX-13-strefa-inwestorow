@@ -1,8 +1,3709 @@
 {
   "schema_version": 4,
-  "last_checked": "2026-12-31T06:24:01+00:00",
+  "last_checked": "2026-12-31T14:57:05+00:00",
   "mode": "full_text",
   "articles": [
+    {
+      "id": "cadff482583654a3",
+      "title": "Kurs EUR/PLN kończy rok przy 4,44, a USD/PLN ok. 4,20",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/kurs-eurpln-konczy-rok-przy-444-usdpln-ok-420",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Notowania złotego pozostają stabilne pod koniec ostatniej sesji 2026 r.: EUR/PLN idzie w dół o 0,1 proc. do 4,440 a USD/PLN idzie w górę o 0,2 proc. do 4,201."
+        },
+        {
+          "type": "paragraph",
+          "text": "Od początku roku złoty osłabił się względem USD o ok. 17 proc., a względem EUR o ok. 5,3 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "| | czwartek | czwartek | środa"
+        },
+        {
+          "type": "paragraph",
+          "text": "| | 15:35 | 09:08 | 16:40"
+        },
+        {
+          "type": "paragraph",
+          "text": "| | | |"
+        },
+        {
+          "type": "heading",
+          "text": "| EUR/PLN | 4,4402 | 4,449 | 4,4409"
+        },
+        {
+          "type": "heading",
+          "text": "| USD/PLN | 4,2000 | 4,2122 | 4,1831"
+        },
+        {
+          "type": "heading",
+          "text": "| CHF/PLN | 4,8241 | 4,827 | 4,8261"
+        },
+        {
+          "type": "heading",
+          "text": "| EUR/USD | 1,0574 | 1,0562 | 1,0616"
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "tus/ ana/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 15:40",
+      "content_sha256": "f356368d0b6164310ba6eced29203e1999e4667b7f9c4a37747376eafe03be79",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "15:40",
+      "published_at": "2026-12-31T15:40+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Notowania złotego pozostają stabilne pod koniec ostatniej sesji 2026 r.: EUR/PLN idzie w dół o 0,1 proc. do 4,440 a USD/PLN idzie w górę o 0,2 proc. do 4,201.",
+          "Od początku roku złoty osłabił się względem USD o ok."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "f356368d0b6164310ba6eced29203e1999e4667b7f9c4a37747376eafe03be79"
+      }
+    },
+    {
+      "id": "b93be16a3a7e7c71",
+      "title": "KNF zgodziła się na zaliczenie obligacji Pekao o wartości 500 mln zł do kapitału Tier I – TCR wzrośnie o ok. 0,3 p.p.",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/knf-zgodzila-sie-na-zaliczenie-obligacji-pekao-o-wartosci-500-mln-zl-do",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro",
+        "finanse"
+      ],
+      "companies": [
+        "Pekao"
+      ],
+      "match_reasons": {
+        "makro": [
+          "Temat: obligacj"
+        ],
+        "finanse": [
+          "Firma: Pekao",
+          "Temat: bank"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "KNF zgodziła się na zakwalifikowanie obligacji kapitałowych serii ATP1 Banku Pekao, o łącznej wartości nominalnej 500 mln zł, jako instrumentów dodatkowych w kapitale Tier I - poinformował bank w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Obligacje zostały wyemitowane 21 grudnia 2026 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bank podał, że włączenie środków pozyskanych z emisji obligacji jako instrumentów dodatkowych w kapitale Tier I spowoduje wzrost łącznego współczynnika kapitałowego (TCR) o ok. 0,3 p.p. dla banku i jego grupy kapitałowej."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "pel/ gor/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 15:38",
+      "content_sha256": "ddebd8205be94c1dfcdb93edb48967b6a1a6168d4a964c6a3d74caa2e42c13ad",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "15:38",
+      "published_at": "2026-12-31T15:38+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "KNF zgodziła się na zakwalifikowanie obligacji kapitałowych serii ATP1 Banku Pekao, o łącznej wartości nominalnej 500 mln zł, jako instrumentów dodatkowych w kapitale Tier I - poinformował bank w komunikacie.",
+          "Obligacje zostały wyemitowane 21 grudnia 2026 r.",
+          "Bank podał, że włączenie środków pozyskanych z emisji obligacji jako instrumentów dodatkowych w kapitale Tier I spowoduje wzrost łącznego współczynnika kapitałowego (TCR) o ok."
+        ],
+        "interest_score": 49,
+        "impact_score": 40,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Zmiana kapitału lub wypłaty",
+            "excerpt": "Bank podał, że włączenie środków pozyskanych z emisji obligacji jako instrumentów dodatkowych w kapitale Tier I spowoduje wzrost łącznego współczynnika kapitałowego (TCR) o ok."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "PKO BP",
+            "sections": [
+              "finanse",
+              "makro"
+            ],
+            "terms": [
+              "stop* procentow*",
+              "RPP",
+              "kredyt*",
+              "bank*",
+              "NBP"
+            ],
+            "reason": "Działalność bankowa; temat może dotyczyć kosztu finansowania, popytu na kredyt lub wyniku odsetkowego.",
+            "source": "https://www.pkobp.pl/o-banku",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "bank*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "ddebd8205be94c1dfcdb93edb48967b6a1a6168d4a964c6a3d74caa2e42c13ad"
+      }
+    },
+    {
+      "id": "b98f16308d26b46e",
+      "title": "Po otwarciu sesji DJI spada o 0,4%, a S&P500 traci 0,3%",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/po-otwarciu-sesji-dji-spada-o-04-sp500-traci-03",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Po otwarciu sesji w USA Dow Jones Industrial spada o 0,4 proc. do 49.777 pkt., S&P500 traci 0,3 proc. i wynosi 7.309 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nasdaq Comp. idzie w dół o 0,34 proc. do poziomu 24.648 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "kek/ ana/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 15:36",
+      "content_sha256": "bef5d528b4abc5e962fcb6362fad0d44281a034e7eafcdba251e1a4770237146",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "15:36",
+      "published_at": "2026-12-31T15:36+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Po otwarciu sesji w USA Dow Jones Industrial spada o 0,4 proc. do 49.777 pkt., S&P500 traci 0,3 proc. i wynosi 7.309 pkt.",
+          "Nasdaq Comp. idzie w dół o 0,34 proc. do poziomu 24.648 pkt."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "bef5d528b4abc5e962fcb6362fad0d44281a034e7eafcdba251e1a4770237146"
+      }
+    },
+    {
+      "id": "1357fcd26f11f789",
+      "title": "OFE wartości jednostek rozrachunkowych z 2026.12.30",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/ofe-wartosci-jednostek-rozrachunkowych-z-20261230",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [
+        "PZU"
+      ],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Notowania jednostek rozrachunkowych OFE"
+        },
+        {
+          "type": "paragraph",
+          "text": "2026.12.30"
+        },
+        {
+          "type": "paragraph",
+          "text": "| JEDNOSTKI OFE | 30.12 | 29.12 | zmiana(%) | aktywa(zł)"
+        },
+        {
+          "type": "paragraph",
+          "text": "| | | | |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| | | | |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Allianz | 117,93 | 117,84 | 0,08 | 92770623404,45"
+        },
+        {
+          "type": "paragraph",
+          "text": "| PKOBPBankowy | 128,22 | 128,10 | 0,09 | 18087725997,86"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Nationale-Nederlanden | 127,39 | 127,33 | 0,05 | 104080615053,59"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Vienna | 112,70 | 112,62 | 0,07 | 31843252072,39"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Pocztylion | 111,28 | 111,21 | 0,06 | 6477708383,13"
+        },
+        {
+          "type": "heading",
+          "text": "| PZU | 126,42 | 126,43 | -0,01 | 50308330923,74"
+        },
+        {
+          "type": "heading",
+          "text": "| UNIQA | 114,59 | 114,54 | 0,04 | 22915107381,88"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Generali | 116,40 | 116,34 | 0,05 | 47319511765,23"
+        },
+        {
+          "type": "paragraph",
+          "text": "kom abs/ amp/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 15:15",
+      "content_sha256": "2d7ae6f2a503f97d62d40a51d7c8500f403ea3ba9a424031b6f86036309751bf",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "15:15",
+      "published_at": "2026-12-31T15:15+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "OFE wartości jednostek rozrachunkowych z 2026.12.30.",
+          "Szczegóły i dane źródłowe sprawdzisz w pełnej treści artykułu."
+        ],
+        "interest_score": 33,
+        "impact_score": 20,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "2d7ae6f2a503f97d62d40a51d7c8500f403ea3ba9a424031b6f86036309751bf"
+      }
+    },
+    {
+      "id": "44fd219a0ad84212",
+      "title": "Dzień na rynkach: futures w USA spadają – cła na miedź i obawy o eskalację z Iranem",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/dzien-na-rynkach-futures-w-usa-spadaja-cla-na-miedz-i-obawy-o-eskalacje-z",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro",
+        "energia"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: obligacj",
+          "Temat: dolar"
+        ],
+        "energia": [
+          "Temat: miedź"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Kontrakty w USA zniżkują, a indeksy w Europie zakończyły czwartkową, skróconą sesję z niewielkimi zmianami. Inwestorzy obawiają się eskalacji wojennej USA z Iranem, a także oceniają informacje o nowych cłach importowych USA na miedź. Obligacje osłabiają się, a dolar umacnia się."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kontrakty na S&P 500 zniżkują o 0,14 proc., na Dow Jones Industrial spadają o 0,04 proc., a na Nasdaq Comp. tracą 0,5 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Główne indeksy w USA są na drodze do odnotowania najmniejszych rocznych wzrostów od czterech lat. W czwartek sesja na amerykańskich giełdach będzie skrócona, a w piątek Wall Street będzie nieczynne."
+        },
+        {
+          "type": "paragraph",
+          "text": "Według doniesień „New York Timesa”, prezydent USA Donald Trump rozważał przeprowadzenie kolejnej serii ataków na Iran, co spowodowało wzrost cen kontraktów terminowych na ropę typu Brent o 6 proc. i ograniczyło skłonność inwestorów do podejmowania ryzyka."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Wzrost ryzyka ponownego konfliktu zbrojnego w regionie Zatoki Perskiej spowodował zwyżkę cen ropy naftowej i wzmocnił tendencję wzrostową dolara amerykańskiego w końcówce roku” – powiedział analityk MUFG, Lee Hardman."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trump nałożył również 15-proc. cło na import rafinowanej miedzi, które ma wejść w życie od piątku 1 stycznia. Akcje spółek wydobywczych miedzi notowanych w USA zyskują przed otwarciem sesji. Southern Copper oraz Freeport-McMoRan rosną odpowiednio o 7,5 proc. i 11,5 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Notowane w Kanadzie spółki Teck Resources oraz Hudbay Minerals notują wzrosty odpowiednio o 6 proc. i 11,5 proc. Znaczna część obaw na Wall Street w tym roku koncentrowała się na trwałości boomu na sztuczną inteligencję, w miarę jak narastały wątpliwości dotyczące wydatków finansowanych długiem oraz niepewnych zwrotów z inwestycji, a także informacje nt. ograniczeń eksportu chipów i skandali obyczajowych z szpiegostwem w tle."
+        },
+        {
+          "type": "paragraph",
+          "text": "„Niewygodny wniosek jest taki, że Wall Street może wkroczyć w rok 2027 nie w obliczu recesji technologicznej czy załamania popytu na sztuczną inteligencję, lecz w sytuacji rosnącej niezdolności do uzasadnienia ogromnych kosztów finansowych swoich technologicznych ambicji” – ocenił Naeem Aslam, dyrektor inwestycyjny w Zaye Capital Markets."
+        },
+        {
+          "type": "paragraph",
+          "text": "W czwartek akcje producentów chipów spadają w handlu przedsesyjnym. Micron Technology spada o 2 proc., a Advanced Micro Devices o 1,5 proc"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mimo to spółki te należą do najlepiej radzących sobie podmiotów w indeksie S&P 500 w bieżącym roku. Indeks Philadelphia SE Semiconductor wzrósł w 2026 roku o około 34 proc., powyżej 7-proc. wzrostu indeksu S&P 500, nawet pomimo spadku z osiągniętych wcześniej szczytów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wśród tzw. „wspaniałej siódemki” najlepsze wyniki ma szansę osiągnąć Apple, ze wzrostem przekraczającym 25 proc. w 2026 r., podczas gdy Nvidia, Tesla i Alphabet mogą wypaść słabiej, notując spadki."
+        },
+        {
+          "type": "paragraph",
+          "text": "Akcje SpaceX spadają o 0,5 proc. przed sesją po tym, jak „The New York Times” poinformował w środę, że pracownicy firmy, a także Tesli, zostali odcięci od dostępu do Anthropic po odkryciu, że inżynierowie SpaceX potajemnie używali tych modeli do trenowania chatbota Grok. W środę akcje SpaceX spadły o 3 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Indeksy S&P 500 i Nasdaq wzrosły w ciągu roku odpowiednio o 7,1 proc. i 6,4 proc., podczas gdy Dow wzrósł o prawie 4 proc. Indeks S&P 500 zmierza ku spadkom we wrześniu, październiku, listopadzie i grudniu. Sytuacja taka ma miejsce po raz pierwszy od momentu uruchomienia indeksu w 1957 roku."
+        },
+        {
+          "type": "paragraph",
+          "text": "W środę Dow Jones Industrial na zamknięciu spadł o 0,98 proc. i wyniósł 49.962,51 pkt. S&P 500 na koniec dnia stracił 0,84 proc. i wyniósł 7.331,44 pkt. Nasdaq Composite zniżkował o 0,83 proc. do 24.729,82 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Srebro zwyżkuje o 4,20 proc. do poziomu 42,27 USD za uncję, a złoto rośnie o 0,98 proc. do 3.567 USD za uncję."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bitcoin rośnie o 5,25 proc. i jego kurs wynosi 50.812 USD za token."
+        },
+        {
+          "type": "paragraph",
+          "text": "Indeks VIX, miara oczekiwanej zmienności i instrument oceny sentymentu, zniżkuje do 17,86 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "W Europie indeks Euro Stoxx 50 wzrósł o 0,06 proc., francuski CAC 40 zniżkował o 0,32 proc., a brytyjski FTSE 100 wzrósł o 0,05 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Benchmarkowy indeks Europe Stoxx 600 zniżkował o 0,04 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "W czwartek rynki w Niemczech, we Włoszech, w Szwajcarii oraz w krajach nordyckich są zamknięte, a w Hiszpanii, Holandii, Francji i Wielkiej Brytanii sesja była skrócona."
+        },
+        {
+          "type": "paragraph",
+          "text": "STOXX 600 spadł w czwartek o 0,1 proc., jednak w całym roku zyskał blisko 12 proc. Wzrost ten wsparły spółki z sektora energetycznego oraz banki, które korzystają na podwyżkach stóp proc. Indeks jest również na dobrej drodze, by drugi rok z rzędu osiągnąć lepsze wyniki niż amerykański S&P 500, co w jego 40-letniej historii zdarza się dopiero po raz czwarty."
+        },
+        {
+          "type": "paragraph",
+          "text": "Antofagasta zyskała 6 proc., najmocniej od maja, w reakcji na mocny wzrost cen miedzi na globalnych giełdach metali. Antofagasta jest jednym z największych producentów miedzi na świecie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zwyżkowały też inne spółki surowcowe: Glencore zyskał 5,5 proc., najmocniej od roku, a Anglo American poszedł w górę o 5 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Akcje Kering spadły o 1 proc. Dyrektor generalny Luca de Meo przeprosił w środę za nazwanie najzamożniejszych klientów marki Gucci „wariatami”, których można „doić jak krowy”. Koncern luksusowy starał się w ten sposób uspokoić kontrowersję, która mogłaby zaszkodzić wysiłkom, zmierzającym do uzdrowienia borykającej się z problemami marki."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dolar umacnia się o 0,18 proc. wobec koszyka walut do 107,17 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Eurodolar osłabia się o 0,22 proc. do 1,0574."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kwotowanie USD/JPY rośnie o 0,12 proc. do 162,64."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurs funta zniżkuje o 0,04 proc. wobec dolara do 1,2696."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rentowność 10-letnich UST rośnie o 9 pb. do 5,15 proc. Dochodowość 30-letnich UST zwyżkuje o 9 pb. do 5,56 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Spread między dwuletnimi a dziesięcioletnimi UST wynosi +24 pb. Spread między amerykańskimi obligacjami 3-miesięcznymi a 10-letnimi wynosi obecnie +73 pb."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na rynku ropy kontrakty na WTI na luty zwyżkują o 5,45 proc. do 80,57 USD za baryłkę, a lutowe futures na Brent rosną o 5,4 proc. do 88,81 USD/b."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "kek/ ana/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 14:58",
+      "content_sha256": "33792bfcb86a29c08dcadf544f9d86eeac4545fe22059544322fb045eb87f3e6",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "14:58",
+      "published_at": "2026-12-31T14:58+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Inwestorzy obawiają się eskalacji wojennej USA z Iranem, a także oceniają informacje o nowych cłach importowych USA na miedź.",
+          "Kontrakty na S&P 500 zniżkują o 0,14 proc., na Dow Jones Industrial spadają o 0,04 proc., a na Nasdaq Comp. tracą 0,5 proc.",
+          "Antofagasta zyskała 6 proc., najmocniej od maja, w reakcji na mocny wzrost cen miedzi na globalnych giełdach metali."
+        ],
+        "interest_score": 47,
+        "impact_score": 26,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "Kontrakty w USA zniżkują, a indeksy w Europie zakończyły czwartkową, skróconą sesję z niewielkimi zmianami."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "33792bfcb86a29c08dcadf544f9d86eeac4545fe22059544322fb045eb87f3e6"
+      }
+    },
+    {
+      "id": "c8b2b97ac85d9859",
+      "title": "Eurotel chce nabyć do 1,2 mln akcji własnych za maks. 38 mln zł",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/eurotel-chce-nabyc-do-12-mln-akcji-wlasnych-za-maks-38-mln-zl",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "NWZ Eurotelu zdecydowało w sprawie upoważnienia zarządu do nabycia do 1,2 mln akcji własnych w celu ich umorzenia, a spółka przeznaczy na ten cel maksymalnie 38 mln zł – poinformowała spółka w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Skup może być realizowany od 1 stycznia 2027 r. do 31 grudnia 2028 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Walne zgromadzenie zdecydowało również o przeznaczeniu na finansowanie nowego programu niewykorzystanej kwoty 5,4 mln zł z kapitału rezerwowego utworzonego na podstawie uchwały z maja 2025 r. Dopuszczono także możliwość wykorzystania dodatkowego finansowania z kapitału obrotowego lub finansowania zewnętrznego, w tym kredytu bankowego lub pożyczki."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "alk/ ana/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 14:12",
+      "content_sha256": "e6611b36382fb0602ff13b4b0cc1a2362b21d7687a5a037e982f70e2431b67f8",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "14:12",
+      "published_at": "2026-12-31T14:12+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "NWZ Eurotelu zdecydowało w sprawie upoważnienia zarządu do nabycia do 1,2 mln akcji własnych w celu ich umorzenia, a spółka przeznaczy na ten cel maksymalnie 38 mln zł – poinformowała spółka w komunikacie.",
+          "Skup może być realizowany od 1 stycznia 2027 r. do 31 grudnia 2028 r.",
+          "Walne zgromadzenie zdecydowało również o przeznaczeniu na finansowanie nowego programu niewykorzystanej kwoty 5,4 mln zł z kapitału rezerwowego utworzonego na podstawie uchwały z maja 2025 r. Dopuszczono także możliwość wykorzystania dodatkowego finansowania z kapitału obrotowego lub finansowania zewnętrznego, w tym kredytu bankowego lub pożyczki."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "e6611b36382fb0602ff13b4b0cc1a2362b21d7687a5a037e982f70e2431b67f8"
+      }
+    },
+    {
+      "id": "ecef363622aea498",
+      "title": "Od 5 stycznia 2027 r. ceny ON i benzyny wyższe o 26-30 gr na litrze – BM Reflex",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/od-5-stycznia-2027-r-ceny-i-benzyny-wyzsze-o-26-30-gr-na-litrze-bm-reflex",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "energia"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "energia": [
+          "Temat: paliw"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Od 5 stycznia, po przywróceniu wyższych stawek akcyzy na paliwa, jego ceny wzrosną o ok. 26 gr./l w przypadku oleju napędowego i o ponad 30 gr./l w przypadku benzyny - oceniają analitycy BM Reflex. Możliwe są dalsze spadki cen LPG."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Konsekwencje wyższych stawek podatku akcyzowego odczujemy dopiero od wtorku 5 stycznia 2027 r. Wówczas należy się spodziewać podwyżek cen oleju napędowego o około 26 gr/l i benzyny o ponad 30 gr/l. Na przełomie roku powinna być kontynuowana spadkowa tendencja cen autogazu, który mimo ostatnich obniżek wciąż jest droższy o ponad 40 proc. w stosunku do cen sprzed roku\" - napisano."
+        },
+        {
+          "type": "paragraph",
+          "text": "Poniżej prognoza BM Reflex średnich cen detalicznych na tydzień 4-8 stycznia 2026 r.:"
+        },
+        {
+          "type": "paragraph",
+          "text": "- Benzyna bezołowiowa 95: 6,20 zł/l ( +35 gr/l względem 30 XII)"
+        },
+        {
+          "type": "paragraph",
+          "text": "- Benzyna bezołowiowa 98: 6,90 zł/l ( +38 gr/l)"
+        },
+        {
+          "type": "paragraph",
+          "text": "- Olej napędowy: 7,07 zł/l (+23 gr/l)"
+        },
+        {
+          "type": "paragraph",
+          "text": "- Autogaz: 3,73 zł/l (-5 gr/l)"
+        },
+        {
+          "type": "paragraph",
+          "text": "W tabeli poniżej roczna zmiana cen w PLN/l i proc.:"
+        },
+        {
+          "type": "paragraph",
+          "text": "| | Eu 95 | Superplus 98 | ON | LPG"
+        },
+        {
+          "type": "paragraph",
+          "text": "| 30.12.2026 | 5,85 | 6,52 | 6,82 | 3,78"
+        },
+        {
+          "type": "paragraph",
+          "text": "| 30.12.2025 | 5,73 | 6,49 | 6,03 | 2,68"
+        },
+        {
+          "type": "paragraph",
+          "text": "| zmiana w zł/l | 0,12 | 0,04 | 0,79 | 1,10"
+        },
+        {
+          "type": "paragraph",
+          "text": "| zmiana proc. | 2,02 | 0,54 | 13,05 | 41,04"
+        },
+        {
+          "type": "paragraph",
+          "text": "Źródło: BM Reflex"
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "tus/ gor/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 14:10",
+      "content_sha256": "e6be2790caffec2fdf070bd8a29d541a16cb3126f60d1b8dcee8968aaca65d96",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "14:10",
+      "published_at": "2026-12-31T14:10+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Od 5 stycznia, po przywróceniu wyższych stawek akcyzy na paliwa, jego ceny wzrosną o ok.",
+          "26 gr./l w przypadku oleju napędowego i o ponad 30 gr./l w przypadku benzyny - oceniają analitycy BM Reflex.",
+          "\"Konsekwencje wyższych stawek podatku akcyzowego odczujemy dopiero od wtorku 5 stycznia 2027 r. Wówczas należy się spodziewać podwyżek cen oleju napędowego o około 26 gr/l i benzyny o ponad 30 gr/l."
+        ],
+        "interest_score": 43,
+        "impact_score": 22,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Prognozy lub oczekiwania",
+            "excerpt": "Poniżej prognoza BM Reflex średnich cen detalicznych na tydzień 4-8 stycznia 2026 r.:"
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "Orlen",
+            "sections": [
+              "energia"
+            ],
+            "terms": [
+              "ropa",
+              "ropy",
+              "paliw*",
+              "gaz",
+              "gazu",
+              "energi*",
+              "offshore",
+              "wiatrow*"
+            ],
+            "reason": "Paliwa, gaz i energetyka, w tym morska energetyka wiatrowa.",
+            "source": "https://raportroczny.orlen.pl/sprawozdanie-z-dzialalnosci/nasza-dzialalnosc-w-2025-r/energy/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "paliw*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "e6be2790caffec2fdf070bd8a29d541a16cb3126f60d1b8dcee8968aaca65d96"
+      }
+    },
+    {
+      "id": "16024baa630c014f",
+      "title": "Po 4 stycznia podwyżki cen paliw w detalu po okrojeniu pakietu CPN – e-petrol",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/po-4-stycznia-podwyzki-cen-paliw-w-detalu-po-okrojeniu-pakietu-cpn-e-petrol",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "energia"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "energia": [
+          "Temat: paliw"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Po 4 stycznia 2027 r. kierowcy powinni spodziewać się istotnej podwyżki cen paliw na stacjach, wynikającej z przywrócenia stawek akcyzowych sprzed pakietu CPN - oceniają analitycy e-petrol."
+        },
+        {
+          "type": "paragraph",
+          "text": "W dniach 1-4 stycznia resort energii wyznaczył ceny maksymalne dla paliw na: 5,96 zł/l dla benzyny Pb95, 6,59 zł/l dla Pb98 oraz 6,85 zł/l dla oleju napędowego."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Po 4 stycznia 2027 r. kierowcy powinni zgodnie z zapowiedziami spodziewać się istotnej podwyżki przy dystrybutorach, wynikającej z przywrócenia stawek akcyzowych sprzed pakietu CPN. Prognoza e-petrol.pl na okres 4–10 stycznia zakłada ceny benzyny Pb98 w przedziale 6,84–6,95 zł/l, Pb95 na poziomie 6,21–6,32 zł/l, oleju napędowego od 7,06 do 7,20 zł/l, a autogazu od 3,59 do 3,68 zł/l\" - napisano w raporcie e-petrol."
+        },
+        {
+          "type": "paragraph",
+          "text": "Poniżej prognoza cen paliw w sprzedaży detalicznej (źródło: e-petrol), brutto PLN/l:"
+        },
+        {
+          "type": "paragraph",
+          "text": "| | 4 - 10 stycznia 2027"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Pb98 | 6,84-6,95"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Pb95 | 6,21-6,32"
+        },
+        {
+          "type": "heading",
+          "text": "| ON | 7,06-7,20"
+        },
+        {
+          "type": "heading",
+          "text": "| LPG | 3,59-3,68"
+        },
+        {
+          "type": "paragraph",
+          "text": "| |"
+        },
+        {
+          "type": "paragraph",
+          "text": "Aktualne średnie ceny paliw w polskich rafineriach (źródło: e-petrol), netto PLN/m3:"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Aktualizacja | 2026-12-31"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Pb98 | 5803,00"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Pb95 | 5215,00"
+        },
+        {
+          "type": "heading",
+          "text": "| ON | 6039,00"
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "tus/ gor/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 14:01",
+      "content_sha256": "96b9ea396ebe71e6b08af88bd55696c2b35439c50795d23be1392e5ec0aeef23",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "14:01",
+      "published_at": "2026-12-31T14:01+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Po 4 stycznia 2027 r. kierowcy powinni spodziewać się istotnej podwyżki cen paliw na stacjach, wynikającej z przywrócenia stawek akcyzowych sprzed pakietu CPN - oceniają analitycy e-petrol.",
+          "W dniach 1-4 stycznia resort energii wyznaczył ceny maksymalne dla paliw na: 5,96 zł/l dla benzyny Pb95, 6,59 zł/l dla Pb98 oraz 6,85 zł/l dla oleju napędowego.",
+          "\"Po 4 stycznia 2027 r. kierowcy powinni zgodnie z zapowiedziami spodziewać się istotnej podwyżki przy dystrybutorach, wynikającej z przywrócenia stawek akcyzowych sprzed pakietu CPN."
+        ],
+        "interest_score": 61,
+        "impact_score": 44,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "Po 4 stycznia 2027 r. kierowcy powinni spodziewać się istotnej podwyżki cen paliw na stacjach, wynikającej z przywrócenia stawek akcyzowych sprzed pakietu CPN - oceniają analitycy e-petrol."
+          },
+          {
+            "factor": "Prognozy lub oczekiwania",
+            "excerpt": "Prognoza e-petrol.pl na okres 4–10 stycznia zakłada ceny benzyny Pb98 w przedziale 6,84–6,95 zł/l, Pb95 na poziomie 6,21–6,32 zł/l, oleju napędowego od 7,06 do 7,20 zł/l, a autogazu od 3,59 do 3,68 zł/l\" - napisano w raporcie e-petrol."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "Orlen",
+            "sections": [
+              "energia"
+            ],
+            "terms": [
+              "ropa",
+              "ropy",
+              "paliw*",
+              "gaz",
+              "gazu",
+              "energi*",
+              "offshore",
+              "wiatrow*"
+            ],
+            "reason": "Paliwa, gaz i energetyka, w tym morska energetyka wiatrowa.",
+            "source": "https://raportroczny.orlen.pl/sprawozdanie-z-dzialalnosci/nasza-dzialalnosc-w-2025-r/energy/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "paliw*",
+              "energi*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "96b9ea396ebe71e6b08af88bd55696c2b35439c50795d23be1392e5ec0aeef23"
+      }
+    },
+    {
+      "id": "c7d1579871a26b89",
+      "title": "Strata banków przy 50% zamianie WIBOR na POLSTR w umowach kredytowych wyniosłaby 3,6 mld zł – MF",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/strata-bankow-przy-50-zamianie-wibor-na-polstr-w-umowach-kredytowych-wynioslaby",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "finanse"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "finanse": [
+          "Temat: bank",
+          "Temat: kredyt"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "W scenariuszu 50 proc. aneksowanych istniejących umów kredytowych z WIBOR na POLSTR 1M (bez spreadu korygującego i zmiany marży) ubytek ekonomiczny w skali całego sektora bankowego wyniósłby 6,149 mld zł, a strata księgowa 3,588 mld zł - podano w ocenie skutków regulacji nowej wersji projektu ustawy regulującej reformę wskaźników referencyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ministerstwo Finansów skierowało 31 grudnia do II tury konsultacji projekt ustawy o zmianie niektórych ustaw w celu rozwoju rynku finansowego oraz zwiększenia stabilności finansowej na tym rynku (nr UC132). II tura trwa do 21 stycznia. Projekt reguluje m.in. kwestie reformy wskaźników referencyjnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "MF zamieścił w czwartek nową treść projektu na stronach rządowego procesu legislacyjnego."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tak jak w pierwotnym projekcie, przewidziano obowiązek przedstawienia klientowi przez bank oferty (aneksu) zmiany sposobu oprocentowania istniejącego kredytu ze zmienną stopą WIBOR."
+        },
+        {
+          "type": "paragraph",
+          "text": "Propozycja ma uwzględniać wybór pomiędzy stałą stopą kredytu a nowym sposobem ustalenia zmiennego oprocentowania z zastosowaniem nowego wskaźnika referencyjnego POLSTR, który zastąpi w umowie WIBOR. Oferty mają być złożone przez kredytodawców w formie aneksów w ciągu 9 miesięcy od wejścia w życie ustawy (sektor bankowy postulował wydłużenie tego okresu do co najmniej 36 miesięcy)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Oferta banku ws. zmiany sposobu oprocentowania nie może skutkować wzrostem wysokości marży ustalonej w dotychczasowej umowie. Oferta pozostaje wiążąca dla kredytodawcy przez okres 2 miesięcy od dnia jej złożenia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Brak odpowiedzi na ofertę albo odmowa przyjęcia oferty nie stanowi podstawy do wypowiedzenia przez kredytodawcę umowy lub żądania wcześniejszej spłaty kredytu lub zmiany pozostałych warunków umowy, w tym wysokości marży. W takich przypadkach oprocentowanie umowy zostanie ustalone zgodnie z jej dotychczasową treścią, tzn. będzie oparte na wskaźniku referencyjnym WIBOR."
+        },
+        {
+          "type": "paragraph",
+          "text": "Projekt ustawy nie przewidywał od początku zastosowania spreadu korygującego wyrównującego różnice między WIBOR a POLSTR w ofertach aneksowania umów. MF doprecyzowało jednak wprost w nowej wersji projektu, że nowe przepisy nie wyznaczają korekty spreadu."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"(...) Przedstawione przepisy nie stanowią reformy wskaźników referencyjnych realizowanej drogą ustawową, nie są to przepisy wyznaczające zamiennik za WIBOR, o którym mowa w art. 23c ust. 1 rozporządzenia BMR (reguluje unijny rynek wskaźników referencyjnych - PAP), i które zostały wdrożone do polskiego porządku prawnego w art. 61a-61c ustawy o nadzorze makroostrożnościowym i art. 85 ustawy o finansowaniu społecznościowym, tym samym nie zachodzi podstawa do wyznaczenia spreadu korygującego\" - napisano w ocenie skutków regulacji nowej wersji projektu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Celem stosowania spreadu korygującego w przypadku zmiany wskaźnika referencyjnego w umowie jest zniwelowanie strukturalnych różnic między starym (zastępowanym) a nowym wskaźnikiem i ograniczenie do minimum ekonomicznych skutków takiego zastąpienia dla stron umowy."
+        },
+        {
+          "type": "paragraph",
+          "text": "MF przedstawiło szacunkowe wyliczenia skutków finansowych dla sektora bankowego w przypadku zmiany WIBOR na POLSTR w aneksach bez spreadu i bez zmiany marży banku."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"W scenariuszu 25 proc. aneksowanych umów z WIBOR na wskaźnik referencyjny POLSTR 1M Stopa Składana (bez spreadu korygującego i bez możliwości zwiększenia marży względem wynikającej z obecnie obowiązującej umowy, co przewidują przedstawione przepisy), ubytek ekonomiczny (różnica rat kontraktowa) w skali całego sektora wyniosłaby 3.074 mln zł, zaś strata księgowa (zdyskontowana różnica rat) 1.794 mln zł, w scenariuszu 50 proc. aneksowanych umów z WIBOR na POLSTR 1M Stopa Składana będzie to odpowiednio: 6.149 mln zł (ubytek ekonomiczny) oraz 3.588 mln zł (strata księgowa)\" - napisano w ocenie skutków regulacji nowego projektu."
+        },
+        {
+          "type": "paragraph",
+          "text": "NBP szacował we wrześniu w odpowiedzi na pytania PAP Biznes koszt braku uwzględnienia spreadu na kilka miliardów zł w skali całego sektora bankowego (przy założeniu, że spread WIBOR-POLSTR wynosi ok. 0,3 pp., a także przyjmując uproszczone założenia co do innych parametrów istniejącego portfela kredytów)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Związek Banków Polskich szacował w kolei w uwagach do projektu, że brak dopuszczalności korekty spreadu przy jednorazowej masowej akcji wysyłania aneksów spowodowanej obowiązkiem przewidzianym w projekcie, przy wykorzystaniu historycznego spreadu pomiędzy wskaźnikami WIBOR i POLSTR (ok. 0,3 pp. dla różnych tenorów), oznacza łączny wpływ ekonomiczny na sektor bankowy 7,2 - 10,5 mld zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "W maju 2026 r. GPW Benchmark, administrator wskaźników WIBOR i WIBID, podjął decyzję o rozpoczęciu ich uporządkowanej likwidacji. Ostatnim dniem opracowywania oraz publikacji WIBOR będzie 31 grudnia 2036 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zgodnie z przyjętym przez GPW Benchmark podejściem do zaprzestania opracowywania WIBOR i WIBID oraz stanowiskiem Komisji Nadzoru Finansowego, nowe umowy oparte na tych wskaźnikach nie powinny być zawierane po 31 grudnia 2026 r. Od 1 stycznia 2027 r. wskaźniki te będą wykorzystywane wyłącznie do obsługi już istniejących umów, aż do zakończenia ich stosowania 1 stycznia 2037 r. Równolegle rynek finansowy przechodzi na nowy wskaźnik referencyjny POLSTR."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "tus/ gor/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 13:51",
+      "content_sha256": "3d0a32c2d310faf2f96cb4c46d6f56be558bdfb7f304b8b55895276e032ff890",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "13:51",
+      "published_at": "2026-12-31T13:51+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "W scenariuszu 50 proc. aneksowanych istniejących umów kredytowych z WIBOR na POLSTR 1M (bez spreadu korygującego i zmiany marży) ubytek ekonomiczny w skali całego sektora bankowego wyniósłby 6,149 mld zł, a strata księgowa 3,588 mld zł - podano w ocenie skutków regulacji nowej wersji projektu ustawy regulującej reformę wskaźników referencyjnych.",
+          "MF przedstawiło szacunkowe wyliczenia skutków finansowych dla sektora bankowego w przypadku zmiany WIBOR na POLSTR w aneksach bez spreadu i bez zmiany marży banku.",
+          "\"W scenariuszu 25 proc. aneksowanych umów z WIBOR na wskaźnik referencyjny POLSTR 1M Stopa Składana (bez spreadu korygującego i bez możliwości zwiększenia marży względem wynikającej z obecnie obowiązującej umowy, co przewidują przedstawione przepisy), ubytek ekonomiczny (różnica rat kontraktowa) w skali całego sektora wyniosłaby 3.074 mln zł, zaś strata księgowa (zdyskontowana różnica rat) 1.794 mln zł, w scenariuszu 50 proc. aneksowanych umów z WIBOR na POLSTR 1M Stopa Składana będzie to odpowiednio: 6.149 mln zł (ubytek ekonomiczny) oraz 3.588 mln zł (strata księgowa)\" - napisano w ocenie skutków regulacji nowego projektu."
+        ],
+        "interest_score": 79,
+        "impact_score": 66,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "W scenariuszu 50 proc. aneksowanych istniejących umów kredytowych z WIBOR na POLSTR 1M (bez spreadu korygującego i zmiany marży) ubytek ekonomiczny w skali całego sektora bankowego wyniósłby 6,149 mld zł, a strata księgowa 3,588 mld zł - podano w ocenie skutków regulacji nowej wersji projektu ustawy regulującej reformę wskaźników referencyjnych."
+          },
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "W scenariuszu 50 proc. aneksowanych istniejących umów kredytowych z WIBOR na POLSTR 1M (bez spreadu korygującego i zmiany marży) ubytek ekonomiczny w skali całego sektora bankowego wyniósłby 6,149 mld zł, a strata księgowa 3,588 mld zł - podano w ocenie skutków regulacji nowej wersji projektu ustawy regulującej reformę wskaźników referencyjnych."
+          },
+          {
+            "factor": "Stopy procentowe lub regulacje",
+            "excerpt": "W scenariuszu 50 proc. aneksowanych istniejących umów kredytowych z WIBOR na POLSTR 1M (bez spreadu korygującego i zmiany marży) ubytek ekonomiczny w skali całego sektora bankowego wyniósłby 6,149 mld zł, a strata księgowa 3,588 mld zł - podano w ocenie skutków regulacji nowej wersji projektu ustawy regulującej reformę wskaźników referencyjnych."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "PKO BP",
+            "sections": [
+              "finanse",
+              "makro"
+            ],
+            "terms": [
+              "stop* procentow*",
+              "RPP",
+              "kredyt*",
+              "bank*",
+              "NBP"
+            ],
+            "reason": "Działalność bankowa; temat może dotyczyć kosztu finansowania, popytu na kredyt lub wyniku odsetkowego.",
+            "source": "https://www.pkobp.pl/o-banku",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "kredyt*",
+              "bank*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "3d0a32c2d310faf2f96cb4c46d6f56be558bdfb7f304b8b55895276e032ff890"
+      }
+    },
+    {
+      "id": "3aa7043043e77104",
+      "title": "mBank szacuje koszty ryzyka prawnego zw. z kredytami walutowymi w IV kw. na 133,7 mln zł",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/mbank-szacuje-koszty-ryzyka-prawnego-zw-z-kredytami-walutowymi-w-iv-kw-na-1337",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro",
+        "finanse"
+      ],
+      "companies": [
+        "mBank"
+      ],
+      "match_reasons": {
+        "makro": [
+          "Temat: walut"
+        ],
+        "finanse": [
+          "Firma: mBank",
+          "Temat: bank",
+          "Temat: kredyt"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "mBank szacuje koszty ryzyka prawnego związanego z kredytami indeksowanymi do walut obcych ujęte w IV kwartale 2026 r. na 133,7 mln zł - podał bank w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dodano, że wynikają one z aktualizacji parametrów modelowych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ostateczna wartość kosztów ryzyka prawnego związanego z kredytami indeksowanymi do walut obcych w IV kwartale 2026 r. oraz wyniki finansowe zostaną podane w raporcie bieżącym, którego publikacja planowana jest na dzień 3 lutego 2027 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "alk/ gor/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 13:28",
+      "content_sha256": "e3deca3db37eebb92c3b9d64f619b33d41941a3b04429d8638b80d344eb77892",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "13:28",
+      "published_at": "2026-12-31T13:28+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "mBank szacuje koszty ryzyka prawnego związanego z kredytami indeksowanymi do walut obcych ujęte w IV kwartale 2026 r. na 133,7 mln zł - podał bank w komunikacie.",
+          "Dodano, że wynikają one z aktualizacji parametrów modelowych.",
+          "Ostateczna wartość kosztów ryzyka prawnego związanego z kredytami indeksowanymi do walut obcych w IV kwartale 2026 r. oraz wyniki finansowe zostaną podane w raporcie bieżącym, którego publikacja planowana jest na dzień 3 lutego 2027 r."
+        ],
+        "interest_score": 51,
+        "impact_score": 42,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "Dodano, że wynikają one z aktualizacji parametrów modelowych."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "PKO BP",
+            "sections": [
+              "finanse",
+              "makro"
+            ],
+            "terms": [
+              "stop* procentow*",
+              "RPP",
+              "kredyt*",
+              "bank*",
+              "NBP"
+            ],
+            "reason": "Działalność bankowa; temat może dotyczyć kosztu finansowania, popytu na kredyt lub wyniku odsetkowego.",
+            "source": "https://www.pkobp.pl/o-banku",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "kredyt*",
+              "bank*"
+            ],
+            "checked_at": "2026-10-07"
+          },
+          {
+            "name": "Dom Development",
+            "sections": [
+              "nieruchomosci",
+              "makro"
+            ],
+            "terms": [
+              "mieszkani*",
+              "deweloper*",
+              "kredyt*",
+              "stop* procentow*",
+              "nieruchomoś*"
+            ],
+            "reason": "Deweloper mieszkaniowy; temat może dotyczyć popytu, finansowania zakupu i podaży mieszkań.",
+            "source": "https://www.domd.pl/pl-pl/krakow/o-nas",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "kredyt*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "e3deca3db37eebb92c3b9d64f619b33d41941a3b04429d8638b80d344eb77892"
+      }
+    },
+    {
+      "id": "a5ce1630a216f34e",
+      "title": "Internity chce wypłacić dywidendę",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/internity-chce-wyplacic-dywidende",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Internity chce przeznaczyć na dywidendę, z kwoty przeniesionej z kapitału rezerwowego spółki, do ok. 2,04 mln zł, co daje 0,26 zł na akcję - wynika z projektów uchwał na NWZ, zwołanego na 28 stycznia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Proponowany dzień ustalenia prawa do dywidendy to 4 lutego, a dzień wypłaty dywidendy to 10 lutego 2027 roku."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "alk/ gor/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 13:11",
+      "content_sha256": "0045375e5c6fb836e97cd6741214ce39489a1b126f37d94a64d5671c97700de5",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "13:11",
+      "published_at": "2026-12-31T13:11+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Internity chce przeznaczyć na dywidendę, z kwoty przeniesionej z kapitału rezerwowego spółki, do ok.",
+          "2,04 mln zł, co daje 0,26 zł na akcję - wynika z projektów uchwał na NWZ, zwołanego na 28 stycznia.",
+          "Proponowany dzień ustalenia prawa do dywidendy to 4 lutego, a dzień wypłaty dywidendy to 10 lutego 2027 roku."
+        ],
+        "interest_score": 67,
+        "impact_score": 52,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "2,04 mln zł, co daje 0,26 zł na akcję - wynika z projektów uchwał na NWZ, zwołanego na 28 stycznia."
+          },
+          {
+            "factor": "Zmiana kapitału lub wypłaty",
+            "excerpt": "Internity chce przeznaczyć na dywidendę, z kwoty przeniesionej z kapitału rezerwowego spółki, do ok."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "0045375e5c6fb836e97cd6741214ce39489a1b126f37d94a64d5671c97700de5"
+      }
+    },
+    {
+      "id": "4dbac9404e868bfb",
+      "title": "Stan środków na rachunkach budżetowych na koniec grudnia wyniesie ok. 235 mld zł – MF",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/stan-srodkow-na-rachunkach-budzetowych-na-koniec-grudnia-wyniesie-ok-235-mld-zl",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Resort finansów szacuje, że stan środków na rachunkach budżetowych na koniec grudnia wyniesie ok. 235 mld zł - poinformował dyrektor Departamentu Długu Publicznego Ministerstwa Finansów Karol Czarnecki. Dodał, że przewidywany poziom prefinansowania przyszłorocznych potrzeb pożyczkowych wynosi ok. 45 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Wstępnie szacujemy, że stan środków na rachunkach budżetowych na koniec grudnia br. wyniesie ok. 235 mld zł. Ostateczne wartości będą znane po zamknięciu roku budżetowego. Przewidywany poziom prefinansowania przyszłorocznych potrzeb pożyczkowych wynosi ok. 45 proc.\" - napisał Czarnecki, w komentarzu do miesięcznego i kwartalnego planu podaży SPW."
+        },
+        {
+          "type": "paragraph",
+          "text": "Stan środków na rachunkach budżetowych na koniec poprzedniego miesiąca wynosił 208,9 mld zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "tus/ gor/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 12:27",
+      "content_sha256": "a414ce3240ff6980559a3412ca3ecba3af44ae67c9d858e5bc8344da46146dd6",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "12:27",
+      "published_at": "2026-12-31T12:27+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Resort finansów szacuje, że stan środków na rachunkach budżetowych na koniec grudnia wyniesie ok.",
+          "\"Wstępnie szacujemy, że stan środków na rachunkach budżetowych na koniec grudnia br. wyniesie ok.",
+          "Stan środków na rachunkach budżetowych na koniec poprzedniego miesiąca wynosił 208,9 mld zł."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "a414ce3240ff6980559a3412ca3ecba3af44ae67c9d858e5bc8344da46146dd6"
+      }
+    },
+    {
+      "id": "964128d613afd51b",
+      "title": "Nowe ceny maksymalne paliw na 1-4 stycznia 2027 r. – podwyżki benzyny i oleju napędowego",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/nowe-ceny-maksymalne-paliw-na-1-4-stycznia-2027-r-podwyzki-benzyny-i-oleju",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "energia"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "energia": [
+          "Temat: energi",
+          "Temat: paliw"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Od piątku do poniedziałku włącznie (1-4 stycznia 2027 r.) maksymalna cena dla benzyny Pb95 wynosić będzie 5,96 zł/l, dla benzyny Pb98 6,59 zł/l, a dla oleju napędowego 6,85 zł/l - poinformował minister energii w obwieszczeniu ws. maksymalnych cen paliw."
+        },
+        {
+          "type": "paragraph",
+          "text": "Aktualnie obowiązujące ceny maksymalne to: dla benzyny Pb95 5,92 zł/l, dla benzyny Pb98 6,55 zł/l, a dla oleju napędowego 6,82 zł/l."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rząd przywrócił od początku października do końca 2026 r. pakiet \"Ceny Paliwa Niżej\", tj. obniżył stawki VAT na paliwa z 23 proc. do 8 proc. oraz akcyzę do najniższego dopuszczalnego poziomu w UE, a także przywrócił ogłaszane przez ministra energii ceny maksymalne paliw na stacjach."
+        },
+        {
+          "type": "paragraph",
+          "text": "We wtorek minister energii Miłosz Motyka poinformował, że rząd zdecydował o częściowym przedłużeniu pakietu \"Ceny Paliwa Niżej\" do końca stycznia 2027 r. Dodał, że pakiet ten będzie zawierał obniżony VAT i stale wyznaczaną cenę maksymalną, która będzie gwarantowała sztywną marżę. Akcyza zaś wróci do poprzednich stawek."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "pat/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 12:26",
+      "content_sha256": "cee38df30d1e1b89179a1941103e2ab455b23fe1e49ee398225e4b2898036cf9",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "12:26",
+      "published_at": "2026-12-31T12:26+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Od piątku do poniedziałku włącznie (1-4 stycznia 2027 r.) maksymalna cena dla benzyny Pb95 wynosić będzie 5,96 zł/l, dla benzyny Pb98 6,59 zł/l, a dla oleju napędowego 6,85 zł/l - poinformował minister energii w obwieszczeniu ws. maksymalnych cen paliw.",
+          "Aktualnie obowiązujące ceny maksymalne to: dla benzyny Pb95 5,92 zł/l, dla benzyny Pb98 6,55 zł/l, a dla oleju napędowego 6,82 zł/l.",
+          "We wtorek minister energii Miłosz Motyka poinformował, że rząd zdecydował o częściowym przedłużeniu pakietu \"Ceny Paliwa Niżej\" do końca stycznia 2027 r. Dodał, że pakiet ten będzie zawierał obniżony VAT i stale wyznaczaną cenę maksymalną, która będzie gwarantowała sztywną marżę."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [
+          {
+            "name": "Orlen",
+            "sections": [
+              "energia"
+            ],
+            "terms": [
+              "ropa",
+              "ropy",
+              "paliw*",
+              "gaz",
+              "gazu",
+              "energi*",
+              "offshore",
+              "wiatrow*"
+            ],
+            "reason": "Paliwa, gaz i energetyka, w tym morska energetyka wiatrowa.",
+            "source": "https://raportroczny.orlen.pl/sprawozdanie-z-dzialalnosci/nasza-dzialalnosc-w-2025-r/energy/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "paliw*",
+              "energi*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "cee38df30d1e1b89179a1941103e2ab455b23fe1e49ee398225e4b2898036cf9"
+      }
+    },
+    {
+      "id": "a0a804c62abd7669",
+      "title": "Medicalgorithmics zebrał zapisy na ponad 80% akcji serii R o wartości 16,87 mln zł",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/medicalgorithmics-zebral-zapisy-na-ponad-80-akcji-serii-r-o-wartosci-1687-mln",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Medicalgorithmics zebrał zapisy na ponad 80 proc. akcji serii R o wartości 16,87 mln zł - podała spółka w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jak podano, w okresie przyjmowania zapisów, tj. od dnia 1 grudnia 2026 r. do dnia 22 grudnia 2026 r., złożono: 912 zapisów podstawowych w wykonaniu prawa poboru na łącznie 331.096 akcji serii R oraz 198 zapisów dodatkowych na łącznie 512.777 akcji serii R."
+        },
+        {
+          "type": "paragraph",
+          "text": "Łącznie w ramach zapisów podstawowych i dodatkowych złożono zapisy na 843.873 akcji, co stanowi około 80,7 proc. maksymalnej liczby akcji oferowanych w ramach emisji. Łączna wartość złożonych zapisów, według ceny emisyjnej, wynosi 16,87 mln zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"To bardzo dobry wynik i wyraz zaufania dotychczasowych akcjonariuszy do perspektyw rozwoju Medicalgorithmics, tym bardziej że około 60 proc. wartości złożonych zapisów przypada na zapisy dodatkowe, których było niemal 200. Wysoki udział zapisów dodatkowych pokazuje zainteresowanie akcjonariuszy dalszym zwiększaniem zaangażowania kapitałowego w Medicalgorithmics\" - powiedział, cytowany w komunikacie prasowym, Michał Zapora, CFO i członek zarządu Medicalgorithmics."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Przed nami transza zarządu, a biorąc pod uwagę dotychczasowy popyt ze strony akcjonariuszy, liczymy na pełny sukces emisji. Natomiast już dziś wartość zapisów pozwala nam z optymizmem patrzeć na realizację planów rozwojowych w najbliższych kwartałach i dalsze przyspieszenie dynamicznego wzrostu spółki\" - dodał."
+        },
+        {
+          "type": "paragraph",
+          "text": "Medicalgorithmics oferuje łącznie do 1.045.339 akcji serii R po cenie emisyjnej 20 zł za sztukę, a w przypadku objęcia wszystkich akcji wpływy brutto z emisji wyniosą 20,9 mln zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "Środki z emisji mają wesprzeć rozwój technologii VCAST i projektów nowej generacji, w tym AI VESPER i GIMLET. Spółka planuje przeznaczyć je również na rozbudowę zespołów sprzedażowo-wdrożeniowych oraz finansowanie kapitału obrotowego."
+        },
+        {
+          "type": "paragraph",
+          "text": "Przydział akcji objętych zapisami podstawowymi i dodatkowymi zaplanowano na 5 stycznia 2027 r. Pozostałe akcje Zarząd zaoferuje wybranym przez siebie inwestorom, z uwzględnieniem interesu spółki, po cenie nie niższej niż 20 zł za akcję. Ostateczny wynik oferty będzie znany po zakończeniu tej transzy i przydziale akcji. Firmą inwestycyjną w ofercie akcji serii R jest Dom Maklerski INC S.A."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jak podano w komunikacie prasowym, równolegle z emisją spółka rozwija działalność operacyjną."
+        },
+        {
+          "type": "paragraph",
+          "text": "W IV kwartale 2026 r. Medicalgorithmics korzysta z rosnącej liczby sesji realizowanych dla największego partnera spółki – piątego co do wielkości niezależnego ośrodka diagnostycznego (IDTF) w USA. Na ten kwartał przypada także realizacja dodatkowego zamówienia od partnera z Kanady na urządzenia Kardiobeat.ai o wartości ok. 1,5 mln zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "W I kwartale 2027 r. spółka planuje realizować dwa kolejne zamówienia. Pierwsze, również od partnera z Kanady, ma wartość ok. 3,1 mln zł, a jego realizację rozłożono na pierwsze trzy kwartały roku. Z kolei w styczniu planowane jest zakończenie realizacji zamówienia od partnera z Danii na urządzenia PocketECG o wartości ok. 433 tys. zł."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Czwarty kwartał był dla Medicalgorithmics okresem rozwoju działalności operacyjnej i dalszego zwiększania skali biznesu. Rosnący wolumen sesji diagnostycznych oraz realizowane zamówienia potwierdzają pozytywne trendy w naszej działalności. Szacunkowe wyniki finansowe za IV kwartał planujemy opublikować jeszcze przed rozpoczęciem styczniowej transzy zarządu\" – powiedział Michał Zapora."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "alk/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 12:17",
+      "content_sha256": "a4698928595ecf75d54de9bb62bab1f989e407a4da6810650bbc0a366e56789f",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "12:17",
+      "published_at": "2026-12-31T12:17+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Medicalgorithmics zebrał zapisy na ponad 80 proc. akcji serii R o wartości 16,87 mln zł - podała spółka w komunikacie.",
+          "Łącznie w ramach zapisów podstawowych i dodatkowych złożono zapisy na 843.873 akcji, co stanowi około 80,7 proc. maksymalnej liczby akcji oferowanych w ramach emisji.",
+          "\"To bardzo dobry wynik i wyraz zaufania dotychczasowych akcjonariuszy do perspektyw rozwoju Medicalgorithmics, tym bardziej że około 60 proc. wartości złożonych zapisów przypada na zapisy dodatkowe, których było niemal 200."
+        ],
+        "interest_score": 49,
+        "impact_score": 30,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Zmiana kapitału lub wypłaty",
+            "excerpt": "Łącznie w ramach zapisów podstawowych i dodatkowych złożono zapisy na 843.873 akcji, co stanowi około 80,7 proc. maksymalnej liczby akcji oferowanych w ramach emisji."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "a4698928595ecf75d54de9bb62bab1f989e407a4da6810650bbc0a366e56789f"
+      }
+    },
+    {
+      "id": "ac678ea6c5308c91",
+      "title": "Wartość transakcji na rynku wtórnym obligacji skarbowych w listopadzie spadła o 0,3% mdm - MF",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/wartosc-transakcji-na-rynku-wtornym-obligacji-skarbowych-w-listopadzie-spadla-o",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: obligacj"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "W listopadzie 2026 r. wartość transakcji na rynku wtórnym obligacji skarbowych zmniejszyła się o 0,3 proc. mdm do poziomu 3.054,0 mld zł - podało Ministerstwo Finansów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Obrót obligacjami koncentrował się na nieregulowanym rynku międzybankowym (88,3 proc.), podczas gdy udział platformy elektronicznej TBS Poland w łącznej wartości obrotów wyniósł 11,7 proc., a udział GPW stanowił 0,02 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "pat/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 12:12",
+      "content_sha256": "dd85be816b4cefdc0ae23b0c4da4ea35bb0164e871e49a5ad3cf4fa33dbaf392",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "12:12",
+      "published_at": "2026-12-31T12:12+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "W listopadzie 2026 r. wartość transakcji na rynku wtórnym obligacji skarbowych zmniejszyła się o 0,3 proc. mdm do poziomu 3.054,0 mld zł - podało Ministerstwo Finansów.",
+          "Obrót obligacjami koncentrował się na nieregulowanym rynku międzybankowym (88,3 proc.), podczas gdy udział platformy elektronicznej TBS Poland w łącznej wartości obrotów wyniósł 11,7 proc., a udział GPW stanowił 0,02 proc."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "dd85be816b4cefdc0ae23b0c4da4ea35bb0164e871e49a5ad3cf4fa33dbaf392"
+      }
+    },
+    {
+      "id": "3193d128bbb6ba43",
+      "title": "Udział banków w zadłużeniu w Skarbowych Papierach Wartościowych na koniec listopada wzrósł do 53,0% - MF",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/udzial-bankow-w-zadluzeniu-w-skarbowych-papierach-wartosciowych-na-koniec",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "finanse"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "finanse": [
+          "Temat: bank"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Udział banków w zadłużeniu w SPW na koniec listopada wzrósł do 53,0 proc. - podał resort finansów w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Udział banków (w tym NBP) w zadłużeniu w krajowych SPW na koniec listopada wzrósł do 53,0 proc. z 52,2 proc. w październiku (51,6 proc. na koniec grudnia 2025 r.), a udział inwestorów pozabankowych obniżył się do 34,2 proc. z 34,8 proc. w poprzednim miesiącu (36,6 proc. na koniec grudnia 2025 r.)\" - napisano w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Udział nierezydentów w zadłużeniu w krajowych SPW zmniejszył się natomiast do 12,8 proc. z 12,9 proc. na koniec października (11,8 proc. na koniec grudnia 2025 r.)."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "pat/ gor/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 12:11",
+      "content_sha256": "c255d6d4a8e19bf9eb22da0f285b457b2cc33eed373c0bf59ddeedaac2f4c870",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "12:11",
+      "published_at": "2026-12-31T12:11+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Udział banków w zadłużeniu w SPW na koniec listopada wzrósł do 53,0 proc. - podał resort finansów w komunikacie.",
+          "\"Udział banków (w tym NBP) w zadłużeniu w krajowych SPW na koniec listopada wzrósł do 53,0 proc. z 52,2 proc. w październiku (51,6 proc. na koniec grudnia 2025 r.), a udział inwestorów pozabankowych obniżył się do 34,2 proc. z 34,8 proc. w poprzednim miesiącu (36,6 proc. na koniec grudnia 2025 r.)\" - napisano w komunikacie.",
+          "Udział nierezydentów w zadłużeniu w krajowych SPW zmniejszył się natomiast do 12,8 proc. z 12,9 proc. na koniec października (11,8 proc. na koniec grudnia 2025 r.)."
+        ],
+        "interest_score": 51,
+        "impact_score": 32,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Ryzyko operacyjne lub finansowe",
+            "excerpt": "Udział banków w zadłużeniu w SPW na koniec listopada wzrósł do 53,0 proc. - podał resort finansów w komunikacie."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "PKO BP",
+            "sections": [
+              "finanse",
+              "makro"
+            ],
+            "terms": [
+              "stop* procentow*",
+              "RPP",
+              "kredyt*",
+              "bank*",
+              "NBP"
+            ],
+            "reason": "Działalność bankowa; temat może dotyczyć kosztu finansowania, popytu na kredyt lub wyniku odsetkowego.",
+            "source": "https://www.pkobp.pl/o-banku",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "bank*",
+              "NBP"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "c255d6d4a8e19bf9eb22da0f285b457b2cc33eed373c0bf59ddeedaac2f4c870"
+      }
+    },
+    {
+      "id": "4bd7a3b81a831ada",
+      "title": "Udział inwestorów zagranicznych w Skarbowych Papierach Wartościowych w listopadzie spadł o 0,8 mld zł do 220,8 mld zł – MF",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/udzial-inwestorow-zagranicznych-w-skarbowych-papierach-wartosciowych-w",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: obligacj"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "W listopadzie 2026 r. udział inwestorów zagranicznych w polskich obligacjach spadł o 0,8 mld zł do poziomu 220,8 mld zł - podał w komunikacie MF."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"W listopadzie zadłużenie w krajowych SPW wzrosło o 19,0 mld zł i wyniosło 1.731,5 mld zł. Złożył się na to wzrost zadłużenia wobec banków (w tym NBP) o 23,5 mld zł (do 917,8 mld zł) oraz spadek zadłużenia wobec krajowych inwestorów pozabankowych i nierezydentów o odpowiednio 3,7 mld zł (do 592,9 mld zł) i 0,8 mld zł (do 220,8 mld zł)\" - napisano w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "pat/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 12:10",
+      "content_sha256": "39f2baa730135b8eb89510fd70842352611117e243247d89397d426e9b4bdb91",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "12:10",
+      "published_at": "2026-12-31T12:10+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "W listopadzie 2026 r. udział inwestorów zagranicznych w polskich obligacjach spadł o 0,8 mld zł do poziomu 220,8 mld zł - podał w komunikacie MF.",
+          "\"W listopadzie zadłużenie w krajowych SPW wzrosło o 19,0 mld zł i wyniosło 1.731,5 mld zł.",
+          "Złożył się na to wzrost zadłużenia wobec banków (w tym NBP) o 23,5 mld zł (do 917,8 mld zł) oraz spadek zadłużenia wobec krajowych inwestorów pozabankowych i nierezydentów o odpowiednio 3,7 mld zł (do 592,9 mld zł) i 0,8 mld zł (do 220,8 mld zł)\" - napisano w komunikacie."
+        ],
+        "interest_score": 51,
+        "impact_score": 32,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Ryzyko operacyjne lub finansowe",
+            "excerpt": "\"W listopadzie zadłużenie w krajowych SPW wzrosło o 19,0 mld zł i wyniosło 1.731,5 mld zł."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "PKO BP",
+            "sections": [
+              "finanse",
+              "makro"
+            ],
+            "terms": [
+              "stop* procentow*",
+              "RPP",
+              "kredyt*",
+              "bank*",
+              "NBP"
+            ],
+            "reason": "Działalność bankowa; temat może dotyczyć kosztu finansowania, popytu na kredyt lub wyniku odsetkowego.",
+            "source": "https://www.pkobp.pl/o-banku",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "bank*",
+              "NBP"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "39f2baa730135b8eb89510fd70842352611117e243247d89397d426e9b4bdb91"
+      }
+    },
+    {
+      "id": "15eebede77925fd9",
+      "title": "W I kw. 2027 na rynku krajowym osiem przetargów sprzedaży obligacji z podażą 70-95 mld zł - MF",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/w-i-kw-2027-na-rynku-krajowym-osiem-przetargow-sprzedazy-obligacji-z-podaza-70",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: obligacj"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "W I kw. 2027 r. Ministerstwo Finansów planuje przeprowadzenie ośmiu przetargów sprzedaży obligacji z łączną podażą 70-95 mld zł - podał resort finansów w komunikacie. W I kw. MF planuje ponadto jeden przetarg zamiany obligacji. Możliwe są też emisje publiczne obligacji na rynkach zagranicznych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Podaż obligacji skarbowych na rynku krajowym w I kw. 2027 r. zakłada:"
+        },
+        {
+          "type": "paragraph",
+          "text": "- osiem przetargów sprzedaży z podażą 70,0-95,0 mld zł, struktura uzależniona od sytuacji rynkowej;"
+        },
+        {
+          "type": "paragraph",
+          "text": "- jeden przetarg zamiany; do odkupu byłyby oferowane obligacje zapadające w 2027 i 2028 roku."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Liczba przetargów i podaż bonów będzie wypadkową kształtowania się potrzeb pożyczkowych, wyników sprzedaży obligacji na rynku krajowym i poziomu finansowania zagranicznego\" - napisał MF w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Szczegółowe informacje związane z ofertą bonów skarbowych będą podawane w miesięcznych planach podaży skarbowych papierów wartościowych\" - dodano."
+        },
+        {
+          "type": "paragraph",
+          "text": "W ramach finansowania zagranicznego możliwe są emisje publiczne obligacji na rynkach zagranicznych i wpływy z kredytów z międzynarodowych instytucji finansowych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Szczegóły oferty na I kwartał 2027 r. znajdują się w załączniku do depeszy."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "pat/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 12:03",
+      "content_sha256": "d10279f028305080ec0f86ea38e91ca23d354f94ddec3f553c96aa6e73147331",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "12:03",
+      "published_at": "2026-12-31T12:03+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "W I kw. 2027 r. Ministerstwo Finansów planuje przeprowadzenie ośmiu przetargów sprzedaży obligacji z łączną podażą 70-95 mld zł - podał resort finansów w komunikacie.",
+          "Możliwe są też emisje publiczne obligacji na rynkach zagranicznych.",
+          "\"Liczba przetargów i podaż bonów będzie wypadkową kształtowania się potrzeb pożyczkowych, wyników sprzedaży obligacji na rynku krajowym i poziomu finansowania zagranicznego\" - napisał MF w komunikacie."
+        ],
+        "interest_score": 63,
+        "impact_score": 46,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Zmiana kapitału lub wypłaty",
+            "excerpt": "Możliwe są też emisje publiczne obligacji na rynkach zagranicznych."
+          },
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "W I kw. 2027 r. Ministerstwo Finansów planuje przeprowadzenie ośmiu przetargów sprzedaży obligacji z łączną podażą 70-95 mld zł - podał resort finansów w komunikacie."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "d10279f028305080ec0f86ea38e91ca23d354f94ddec3f553c96aa6e73147331"
+      }
+    },
+    {
+      "id": "c5f4e6d786528925",
+      "title": "MF planuje w styczniu 3 przetargi sprzedaży obligacji skarbowych z podażą 22-37 mld zł",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/mf-planuje-w-styczniu-3-przetargi-sprzedazy-obligacji-skarbowych-z-podaza-22-37",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: obligacj"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Ministerstwo Finansów planuje w styczniu 3 przetargi sprzedaży SPW: w dn. 7 I z podażą 7-11 mld zł, 21 I z podażą 8-14 mld zł i 27 I z podażą 7-12 mld zł - podał resort finansów w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na przetargu sprzedaży SPW oferowane będą papiery: OK0129, PS0132, NZ0332 i WS0437. Możliwe są też inne serie."
+        },
+        {
+          "type": "paragraph",
+          "text": "MF nie planuje w grudniu przetargów sprzedaży bonów skarbowych ani przetargu zamiany obligacji."
+        },
+        {
+          "type": "paragraph",
+          "text": "W załączniku szczegóły planu podaży SPW na styczeń 2027 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "tus/ gor/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 12:03",
+      "content_sha256": "90daa997c78d420de0fadd3fb6b822698ca43dd209fff426c88106133c791183",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "12:03",
+      "published_at": "2026-12-31T12:03+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Ministerstwo Finansów planuje w styczniu 3 przetargi sprzedaży SPW: w dn.",
+          "Na przetargu sprzedaży SPW oferowane będą papiery: OK0129, PS0132, NZ0332 i WS0437.",
+          "MF nie planuje w grudniu przetargów sprzedaży bonów skarbowych ani przetargu zamiany obligacji."
+        ],
+        "interest_score": 47,
+        "impact_score": 26,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "Ministerstwo Finansów planuje w styczniu 3 przetargi sprzedaży SPW: w dn."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "90daa997c78d420de0fadd3fb6b822698ca43dd209fff426c88106133c791183"
+      }
+    },
+    {
+      "id": "b7f316983d85f72d",
+      "title": "Tabela kursów średnich NBP nr 253/A/NBP/2026",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/tabela-kursow-srednich-nbp-nr-253anbp2026",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: NBP",
+          "Temat: walut"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Tabela kursów średnich waluty krajowej w stosunku do walut obcych ogłoszona 2026-12-31"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Nazwa waluty | Kod waluty | Średni | Zmiana proc.*"
+        },
+        {
+          "type": "paragraph",
+          "text": "| bat (Tajlandia) | 1 THB | 0,1227 | -0,32"
+        },
+        {
+          "type": "paragraph",
+          "text": "| dolar amerykański | 1 USD | 4,1874 | 0,13"
+        },
+        {
+          "type": "paragraph",
+          "text": "| dolar australijski | 1 AUD | 2,7155 | 0,19"
+        },
+        {
+          "type": "paragraph",
+          "text": "| dolar Hongkongu | 1 HKD | 0,5339 | 0,11"
+        },
+        {
+          "type": "paragraph",
+          "text": "| dolar kanadyjski | 1 CAD | 2,9029 | 0,18"
+        },
+        {
+          "type": "paragraph",
+          "text": "| dolar nowozelandzki | 1 NZD | 2,2346 | -0,25"
+        },
+        {
+          "type": "paragraph",
+          "text": "| dolar singapurski | 1 SGD | 3,2150 | 0,07"
+        },
+        {
+          "type": "paragraph",
+          "text": "| euro | 1 EUR | 4,4405 | 0,08"
+        },
+        {
+          "type": "paragraph",
+          "text": "| forint (Węgry) | 100 HUF | 1,2214 | 0,10"
+        },
+        {
+          "type": "paragraph",
+          "text": "| frank szwajcarski | 1 CHF | 4,8037 | -0,32"
+        },
+        {
+          "type": "paragraph",
+          "text": "| funt szterling | 1 GBP | 5,3279 | 0,26"
+        },
+        {
+          "type": "paragraph",
+          "text": "| hrywna (Ukraina) | 1 UAH | 0,0923 | -0,22"
+        },
+        {
+          "type": "paragraph",
+          "text": "| jen (Japonia) | 100 JPY | 2,5765 | 0,09"
+        },
+        {
+          "type": "paragraph",
+          "text": "| korona czeska | 1 CZK | 0,1814 | 0,11"
+        },
+        {
+          "type": "paragraph",
+          "text": "| korona duńska | 1 DKK | 0,5940 | 0,08"
+        },
+        {
+          "type": "paragraph",
+          "text": "| korona islandzka | 100 ISK | 3,2893 | 0,53"
+        },
+        {
+          "type": "paragraph",
+          "text": "| korona norweska | 1 NOK | 0,4198 | 0,41"
+        },
+        {
+          "type": "paragraph",
+          "text": "| korona szwedzka | 1 SEK | 0,3957 | 0,08"
+        },
+        {
+          "type": "paragraph",
+          "text": "| lej rumuński | 1 RON | 0,8300 | 0,08"
+        },
+        {
+          "type": "paragraph",
+          "text": "| lira turecka | 1 TRY | 0,0807 | 0,00"
+        },
+        {
+          "type": "paragraph",
+          "text": "| nowy izraelski szekel | 1 ILS | 1,2498 | -0,68"
+        },
+        {
+          "type": "paragraph",
+          "text": "| peso chilijskie | 100 CLP | 0,4093 | 0,39"
+        },
+        {
+          "type": "paragraph",
+          "text": "| peso filipińskie | 1 PHP | 0,0652 | 0,31"
+        },
+        {
+          "type": "paragraph",
+          "text": "| peso meksykańskie | 1 MXN | 0,2093 | -0,10"
+        },
+        {
+          "type": "paragraph",
+          "text": "| rand (Republika Południowej Afryki) | 1 ZAR | 0,2325 | -0,34"
+        },
+        {
+          "type": "paragraph",
+          "text": "| real (Brazylia) | 1 BRL | 0,7324 | -0,62"
+        },
+        {
+          "type": "paragraph",
+          "text": "| ringgit (Malezja) | 1 MYR | 1,0014 | -0,11"
+        },
+        {
+          "type": "paragraph",
+          "text": "| rupia indonezyjska | 10000 IDR | 2,2752 | 0,54"
+        },
+        {
+          "type": "paragraph",
+          "text": "| rupia indyjska | 100 INR | 4,4802 | 0,36"
+        },
+        {
+          "type": "paragraph",
+          "text": "| won południowokoreański | 100 KRW | 0,3146 | 0,25"
+        },
+        {
+          "type": "paragraph",
+          "text": "| yuan renminbi (Chiny) | 1 CNY | 0,6282 | 0,08"
+        },
+        {
+          "type": "heading",
+          "text": "| SDR (MFW) | 1 XDR | 5,5529 | 0,48"
+        },
+        {
+          "type": "paragraph",
+          "text": "* Zmiana wartości kursu waluty w porównaniu z notowaniem poprzednim w stosunku do złotego."
+        },
+        {
+          "type": "paragraph",
+          "text": "amp/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 11:57",
+      "content_sha256": "c3cc86b827648488223af1e15b080a222c47163bafbef087a3b8a4aaecbcd8aa",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "11:57",
+      "published_at": "2026-12-31T11:57+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "* Zmiana wartości kursu waluty w porównaniu z notowaniem poprzednim w stosunku do złotego.",
+          "To krótka informacja rynkowa; szczegóły i źródło danych sprawdzisz w pełnym tekście."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [
+          {
+            "name": "PKO BP",
+            "sections": [
+              "finanse",
+              "makro"
+            ],
+            "terms": [
+              "stop* procentow*",
+              "RPP",
+              "kredyt*",
+              "bank*",
+              "NBP"
+            ],
+            "reason": "Działalność bankowa; temat może dotyczyć kosztu finansowania, popytu na kredyt lub wyniku odsetkowego.",
+            "source": "https://www.pkobp.pl/o-banku",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "NBP"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "c3cc86b827648488223af1e15b080a222c47163bafbef087a3b8a4aaecbcd8aa"
+      }
+    },
+    {
+      "id": "2b6843cbc02a6c8f",
+      "title": "Inflacja CPI w grudniu stabilna – ING spodziewa się braku zmian stóp NBP przez cały 2027 r.",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/inflacja-cpi-w-grudniu-stabilna-ing-spodziewa-sie-braku-zmian-stop-nbp-przez",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro",
+        "energia"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: inflacj",
+          "Temat: NBP",
+          "Temat: stop procentowych"
+        ],
+        "energia": [
+          "Temat: energi",
+          "Temat: paliw"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Stabilizacja inflacji w grudniu i rządowe działania osłonowe w zakresie cen energii i paliw wspierają scenariusz stabilizacji stóp procentowych NBP w 2027 roku - oceniają ekonomiści ING. W czwartek GUS podał w szybkim szacunku, że inflacja CPI w grudniu wyniosła 3,2 proc. rdr, zgodnie z oczekiwaniami rynku."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Stabilizacja inflacji w grudniu w połączeniu z kontrolą cen energii w taryfach dla gospodarstw domowych (utrzymanie ceny energii elektrycznej i zamrożenie cen gazu w 2027) oraz wydłużeniem programu CPN o kolejny miesiąc (utrzymanie niższej stawki VAT i cen maksymalnych, ale przywrócenie wyższych stawek podatku akcyzowego na paliwa) wspierają nasze oczekiwania na brak zmian stóp procentowych NBP w styczniu i całym 2027 roku\" - napisali w komentarzu ekonomiści."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Taki scenariusz wspiera także swoista pseudo-normalizacja na rynkach ropy naftowej i gazu ziemnego w warunkach napięć geopolitycznych. Ceny ropy Brent pozostają wprawdzie wciąż o około połowę wyższe, a ceny gazu ziemnego TTF ponad dwukrotnie wyższe niż przed rozpoczęciem amerykańsko-izraelskiej wojny z Iranem, ale są znacznie niższe od tegorocznych szczytów\" - dodali."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ekonomiści ING oceniają, że obecnie nie widać sygnałów szerszej presji inflacji."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Na poziomie krajowym wciąż nie widać wyraźnych sygnałów szerzej zakrojonych wzrostów cen czy nasilenia oczekiwań inflacyjnych gospodarstw domowych, nawet pomimo osłabienia złotego w ostatnich miesiącach, które nie stanowi źródła niepokoju dla NBP, a może wspierać sprzedaż eksportową\" - napisali ekonomiści."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Dynamika wynagrodzeń pozostaje stosunkowo niska i prognozujemy, że będzie dalej stopniowo się obniżać w trakcie 2027, co zadziała stabilizująco na inflację bazową\" - dodali."
+        },
+        {
+          "type": "paragraph",
+          "text": "ING prognozuje, że w całym 2027 r. inflacja CPI w Polsce wyniesie średnio 3,1 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Ostatnie decyzje rządu i regulatora w sprawie cen nośników energii na początku 2027 i w całym nowym roku są zbieżne z naszymi założeniami w prognozie dla ścieżki inflacji. W 2027 spodziewamy się średniej inflacji na poziomie 3,1 proc. rdr zbliżonym do 2026 r.\" - prognozują ekonomiści."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jak wskazują, choć część szoków inflacyjnych wygaśnie, to pojawią się nowe źródła presji cenowej."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Stabilizacja na globalnym rynku energii i wspomniane decyzje odnośnie cen nośników energii dla gospodarstw domowych ograniczą wkład energii do CPI, choć efekt ten częściowo zniweluje słabszy PLN. Po korzystnym 2026, oczekujemy przyspieszenia wzrostu cen żywności w 2027 r.\" - napisali ekonomiści ING."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Spodziewamy się przedłużenia programu CPN na luty (niższa stawka VAT jest znacznie ważniejszym komponentem dla cen paliw niż podwyższona akcyza), a od marca na niższą presję inflacyjną zacznie działać wysoka baza odniesienia\" - dodali."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ekonomiści zaznaczają, że na początku roku ocena ewentualnych efektów pośrednich wzrostu cen energii będzie utrudniona przez ograniczoną dostępność danych statystycznych o inflacji w związku z coroczną aktualizacją koszyka inflacyjnego."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Spodziewamy się, że Rada Polityki Pieniężnej w częściowo zmienionym składzie osobowym (3 nowych członków) będzie bardziej wstrzemięźliwa w decyzjach ws. stóp procentowych. Spodziewamy się, że Rada Polityki Pieniężnej (RPP) może utrzymać stopy procentowe NBP bez zmian przez cały 2027 r.\" - napisali ekonomiści ING."
+        },
+        {
+          "type": "paragraph",
+          "text": "Główny Urząd Statystyczny podał w szybkim szacunku, że ceny towarów i usług konsumpcyjnych w grudniu 2026 r. wzrosły rdr o 3,2 proc., a w porównaniu z poprzednim miesiącem wzrosły o 0,1 proc. Ankietowani przez PAP Biznes analitycy oczekiwali wzrostu cen o 3,2 proc. rdr i braku zmian w ujęciu mdm."
+        },
+        {
+          "type": "paragraph",
+          "text": "W listopadzie wskaźnik CPI wynosił 3,1 proc. rdr i -0,2 proc. mdm."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "pat/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 11:42",
+      "content_sha256": "913e4778ac13c983bf6a114e5da86e72a8abaad8735f368117c0f9b0c75082e0",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "11:42",
+      "published_at": "2026-12-31T11:42+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Stabilizacja inflacji w grudniu i rządowe działania osłonowe w zakresie cen energii i paliw wspierają scenariusz stabilizacji stóp procentowych NBP w 2027 roku - oceniają ekonomiści ING.",
+          "\"Stabilizacja inflacji w grudniu w połączeniu z kontrolą cen energii w taryfach dla gospodarstw domowych (utrzymanie ceny energii elektrycznej i zamrożenie cen gazu w 2027) oraz wydłużeniem programu CPN o kolejny miesiąc (utrzymanie niższej stawki VAT i cen maksymalnych, ale przywrócenie wyższych stawek podatku akcyzowego na paliwa) wspierają nasze oczekiwania na brak zmian stóp procentowych NBP w styczniu i całym 2027 roku\" - napisali w komentarzu ekonomiści.",
+          "Spodziewamy się, że Rada Polityki Pieniężnej (RPP) może utrzymać stopy procentowe NBP bez zmian przez cały 2027 r.\" - napisali ekonomiści ING."
+        ],
+        "interest_score": 57,
+        "impact_score": 40,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Prognozy lub oczekiwania",
+            "excerpt": "W czwartek GUS podał w szybkim szacunku, że inflacja CPI w grudniu wyniosła 3,2 proc. rdr, zgodnie z oczekiwaniami rynku."
+          },
+          {
+            "factor": "Stopy procentowe lub regulacje",
+            "excerpt": "Stabilizacja inflacji w grudniu i rządowe działania osłonowe w zakresie cen energii i paliw wspierają scenariusz stabilizacji stóp procentowych NBP w 2027 roku - oceniają ekonomiści ING."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "Orlen",
+            "sections": [
+              "energia"
+            ],
+            "terms": [
+              "ropa",
+              "ropy",
+              "paliw*",
+              "gaz",
+              "gazu",
+              "energi*",
+              "offshore",
+              "wiatrow*"
+            ],
+            "reason": "Paliwa, gaz i energetyka, w tym morska energetyka wiatrowa.",
+            "source": "https://raportroczny.orlen.pl/sprawozdanie-z-dzialalnosci/nasza-dzialalnosc-w-2025-r/energy/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "ropy",
+              "paliw*",
+              "gazu"
+            ],
+            "checked_at": "2026-10-07"
+          },
+          {
+            "name": "PKO BP",
+            "sections": [
+              "finanse",
+              "makro"
+            ],
+            "terms": [
+              "stop* procentow*",
+              "RPP",
+              "kredyt*",
+              "bank*",
+              "NBP"
+            ],
+            "reason": "Działalność bankowa; temat może dotyczyć kosztu finansowania, popytu na kredyt lub wyniku odsetkowego.",
+            "source": "https://www.pkobp.pl/o-banku",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "stop* procentow*",
+              "NBP"
+            ],
+            "checked_at": "2026-10-07"
+          },
+          {
+            "name": "Dom Development",
+            "sections": [
+              "nieruchomosci",
+              "makro"
+            ],
+            "terms": [
+              "mieszkani*",
+              "deweloper*",
+              "kredyt*",
+              "stop* procentow*",
+              "nieruchomoś*"
+            ],
+            "reason": "Deweloper mieszkaniowy; temat może dotyczyć popytu, finansowania zakupu i podaży mieszkań.",
+            "source": "https://www.domd.pl/pl-pl/krakow/o-nas",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "stop* procentow*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "913e4778ac13c983bf6a114e5da86e72a8abaad8735f368117c0f9b0c75082e0"
+      }
+    },
+    {
+      "id": "ce4bf1a4fca1bf28",
+      "title": "W grudniu inflacja bazowa utrzymała się przy 3,2%, brak efektów drugiej rundy - PKO BP",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/w-grudniu-inflacja-bazowa-utrzymala-sie-przy-32-brak-efektow-drugiej-rundy-pko",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro",
+        "finanse"
+      ],
+      "companies": [
+        "PKO BP"
+      ],
+      "match_reasons": {
+        "makro": [
+          "Temat: inflacj"
+        ],
+        "finanse": [
+          "Firma: PKO BP"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "W grudniu inflacja bazowa mogła utrzymać się przy 3,2 proc. rdr, potwierdzając brak efektów drugiej rundy - szacują ekonomiści PKO BP. W czwartek GUS podał w szybkim szacunku, że inflacja CPI w grudniu wyniosła 3,2 proc. rdr, zgodnie z oczekiwaniami rynku."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Rok kończymy z kolejnymi dobrymi informacjami z frontu inflacyjnego. Inflacja CPI, wg wstępnych danych GUS, w grudniu wyniosła 3,2 proc. rdr wobec 3,1 proc. rdr w listopadzie, zgodnie z naszą prognozą (...). Inflacja bazowa według nas utrzymała się na poziomie 3,2 proc. rdr, potwierdzając brak efektów drugiej rundy\" - napisali na platformie X ekonomiści PKO BP."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Inflację obniżały ceny paliw, nieznacznie podbiły ceny nośników energii (powrót opłaty abonamentowej) i żywności. Jedyne zarzewie inflacji na dziś to ceny żywności, której miesięczne wzrosty sukcesywnie przyspieszają. Ale to nie jest argument za podwyżkami stóp\" - dodali."
+        },
+        {
+          "type": "paragraph",
+          "text": "Główny Urząd Statystyczny podał w szybkim szacunku, że ceny towarów i usług konsumpcyjnych w grudniu 2026 r. wzrosły rdr o 3,2 proc., a w porównaniu z poprzednim miesiącem wzrosły o 0,1 proc. Ankietowani przez PAP Biznes analitycy oczekiwali wzrostu cen o 3,2 proc. rdr i braku zmian w ujęciu mdm."
+        },
+        {
+          "type": "paragraph",
+          "text": "W listopadzie wskaźnik CPI wynosił 3,1 proc. rdr i -0,2 proc. mdm."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "pat/ asa/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 10:03",
+      "content_sha256": "8a499b48cf11ebb904e971c39c35bc6f6582d8d4620d6424887704725703c422",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "10:03",
+      "published_at": "2026-12-31T10:03+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "W grudniu inflacja bazowa mogła utrzymać się przy 3,2 proc. rdr, potwierdzając brak efektów drugiej rundy - szacują ekonomiści PKO BP.",
+          "W czwartek GUS podał w szybkim szacunku, że inflacja CPI w grudniu wyniosła 3,2 proc. rdr, zgodnie z oczekiwaniami rynku.",
+          "Inflacja bazowa według nas utrzymała się na poziomie 3,2 proc. rdr, potwierdzając brak efektów drugiej rundy\" - napisali na platformie X ekonomiści PKO BP."
+        ],
+        "interest_score": 43,
+        "impact_score": 32,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Prognozy lub oczekiwania",
+            "excerpt": "W czwartek GUS podał w szybkim szacunku, że inflacja CPI w grudniu wyniosła 3,2 proc. rdr, zgodnie z oczekiwaniami rynku."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "PKO BP",
+            "sections": [
+              "finanse",
+              "makro"
+            ],
+            "terms": [
+              "stop* procentow*",
+              "RPP",
+              "kredyt*",
+              "bank*",
+              "NBP"
+            ],
+            "reason": "Działalność bankowa; temat może dotyczyć kosztu finansowania, popytu na kredyt lub wyniku odsetkowego.",
+            "source": "https://www.pkobp.pl/o-banku",
+            "relation": "Wymieniona w tekście",
+            "matched_topics": [],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "8a499b48cf11ebb904e971c39c35bc6f6582d8d4620d6424887704725703c422"
+      }
+    },
+    {
+      "id": "1d0196bd908e0e1b",
+      "title": "Koleją przewieziono w listopadzie 41,2 mln pasażerów, o 7,5 proc. więcej rdr - UTK",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/koleja-przewieziono-w-listopadzie-412-mln-pasazerow-o-75-proc-wiecej-rdr-utk",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "przemysl"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "przemysl": [
+          "Temat: kolej"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "W listopadzie 2026 r. z usług kolei skorzystało ponad 41,2 mln pasażerów, o 2,9 mln więcej (+7,5 proc.) niż przed rokiem - podał UTK."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jak podano, praca przewozowa wyniosła prawie 2,7 mld pasażerokilometrów, co oznacza wzrost o prawie 182,6 mln (+7,3 proc.) rok do roku."
+        },
+        {
+          "type": "paragraph",
+          "text": "Od początku roku z usług kolei skorzystało prawie 436,1 mln pasażerów, o ponad 33,9 mln więcej (+8,4 proc.) niż w pierwszych 11 miesiącach 2025 r. Praca przewozowa osiągnęła ponad 30,5 mld pasażerokilometrów, co oznacza wzrost o prawie 2,4 mld (+8,4 proc.)."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "pat/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 09:45",
+      "content_sha256": "a78068a62327242bd0293e9e6a10059a15b541551ad9e25acb59fd79cc01a455",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "09:45",
+      "published_at": "2026-12-31T09:45+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "W listopadzie 2026 r. z usług kolei skorzystało ponad 41,2 mln pasażerów, o 2,9 mln więcej (+7,5 proc.) niż przed rokiem - podał UTK.",
+          "Jak podano, praca przewozowa wyniosła prawie 2,7 mld pasażerokilometrów, co oznacza wzrost o prawie 182,6 mln (+7,3 proc.) rok do roku.",
+          "Od początku roku z usług kolei skorzystało prawie 436,1 mln pasażerów, o ponad 33,9 mln więcej (+8,4 proc.) niż w pierwszych 11 miesiącach 2025 r. Praca przewozowa osiągnęła ponad 30,5 mld pasażerokilometrów, co oznacza wzrost o prawie 2,4 mld (+8,4 proc.)."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [
+          {
+            "name": "Budimex",
+            "sections": [
+              "przemysl"
+            ],
+            "terms": [
+              "budownictw*",
+              "infrastruktur*",
+              "kolej*",
+              "drog*",
+              "kontrakt*"
+            ],
+            "reason": "Budownictwo infrastrukturalne i kolejowe; możliwy związek z popytem na inwestycje i kontrakty.",
+            "source": "https://budimex.pl/o-nas/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "kolej*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "a78068a62327242bd0293e9e6a10059a15b541551ad9e25acb59fd79cc01a455"
+      }
+    },
+    {
+      "id": "ee4cca9234c80e8a",
+      "title": "Liczba pracujących w gospodarce narodowej w końcu lipca 2026 r. spadła o 0,1% rdr - GUS",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/liczba-pracujacych-w-gospodarce-narodowej-w-koncu-lipca-2026-r-spadla-o-01-rdr",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Liczba pracujących w gospodarce narodowej w końcu lipca 2026 r. wyniosła 15.063,5 tys. osób i spadła rdr o 0,1 proc. - podał GUS."
+        },
+        {
+          "type": "paragraph",
+          "text": "W porównaniu z czerwca 2026 r. spadła o 0,3 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na koniec lipca 2026 r. najwięcej osób pracowało w sekcji Przetwórstwo przemysłowe – 2.713,6 tys. osób, tj. 18,0 proc. ogółu pracujących w gospodarce narodowej. Udział ten był o 0,2 pkt. proc. mniejszy niż na koniec lipca 2025 r. i taki sam jak na koniec czerwca 2026 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Drugą pod względem liczby pracujących była sekcja Handel; naprawa pojazdów samochodowych, w której pracowało 2.128,3 tys. osób, tj. 14,1 proc. ogółu. Udział ten był mniejszy niż rok wcześniej o 0,3 pkt. proc. oraz taki sam, jak na koniec czerwca 2026 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "pat/ asa/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 09:42",
+      "content_sha256": "d38764bcdfeb328c37b7f2342f0cf7ca33c9e47e47dd2f46196c9f6f4effdf94",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "09:42",
+      "published_at": "2026-12-31T09:42+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Liczba pracujących w gospodarce narodowej w końcu lipca 2026 r. wyniosła 15.063,5 tys. osób i spadła rdr o 0,1 proc. - podał GUS.",
+          "W porównaniu z czerwca 2026 r. spadła o 0,3 proc.",
+          "Na koniec lipca 2026 r. najwięcej osób pracowało w sekcji Przetwórstwo przemysłowe – 2.713,6 tys. osób, tj. 18,0 proc. ogółu pracujących w gospodarce narodowej."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "d38764bcdfeb328c37b7f2342f0cf7ca33c9e47e47dd2f46196c9f6f4effdf94"
+      }
+    },
+    {
+      "id": "798443b98538a626",
+      "title": "Dzień na rynkach: w Europie wahania indeksów, spółki miedziowe mocno w górę",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/dzien-na-rynkach-w-europie-wahania-indeksow-spolki-miedziowe-mocno-w-gore",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: walut"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Na giełdach w Europie indeksy się wahają, a część rynków już ma wolne i przygotowuje się do świętowania Nowego Roku. Na rynku walutowym USD jest stabilny do JPY. Bitcoin jest po ok. 51.000 USD. Złoto zyskuje 1,3 proc. - informują maklerzy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Stoxx Europe 600 traci 0,13 proc., ale od początku roku zyskał 11,8 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "FTSE 100 rośnie o 0,18 proc., a w tym roku wzrósł o 10,4 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "CAC 40 zniżkuje o 0,60 proc., a w tym roku zyskał do tej pory 2,5 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "IBEX 35 traci 0,54 proc., a od początku 2026 +12,5 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Antofagasta zyskuje 9 proc., najmocniej od maja, w reakcji na mocny wzrost cen miedzi na globalnych giełdach metali. Antofagasta jest jednym z największych producentów miedzi na świecie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zwyżkują też inne spółki surowcowe: Glencore zyskuje 7,9 proc., najmocniej od roku, a Anglo American idzie w górę o 6,3 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Analitycy wskazują, że ryzyko wznowienia działań wojennych w Iranie i niepewność dotycząca amerykańskich ceł kładą się cieniem na perspektywy światowych rynków finansowych w zbliżającym się 2027 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dodają, że inwestorzy będą musieli w nowym roku stawić czoła niezwykle złożonym ryzykom."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tymczasem zaostrza się sytuacja związana z konfliktem w Iranie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wobec irańskich ataków w cieśninie Ormuz i braku odpowiedzi Teheranu w sprawie negocjacji prezydent Donald Trump poważnie rozważa powrót do zmasowanych uderzeń wojskowych na Iran - napisał „New York Times”, powołując się na źródła we władzach USA i Izraela. Otoczenie prezydenta Trumpa jest jednak podzielone w tej sprawie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dziennik zaznaczył, że Donald Trump nie podjął jeszcze ostatecznej decyzji w tej sprawie. Wcześniej w tym roku już kilkakrotnie rozważał wznowienie uderzeń, po czym się z tego wycofywał."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pentagon od dawna ma przygotowany dla prezydenta szereg wariantów działania, ale nie wiadomo, jaka dokładnie byłaby skala i termin operacji."
+        },
+        {
+          "type": "paragraph",
+          "text": "O tym, że Donald Trump rozważa wznowienie ataków, pisały też portal Axios i dziennik „Wall Street Journal”."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dziennik podał, że w środę wysocy rangą przedstawiciele administracji Donalda Trumpa spotkali się w Mar-a-Lago, rezydencji prezydenta na Florydzie, aby omówić możliwe warianty działania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent USA Donald Trump podpisał też ustawę zakazującą sprzedaży, importu i produkcji chińskich samochodów w USA co najmniej do 2042 roku - informowała w środę agencja Reutera, powołując się na przedstawiciela Białego Domu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Agencja podała, że przepisy pozwolą ministerstwu handlu przedłużać zakaz bezterminowo i mogą w praktyce zamknąć chińskim pojazdom dostęp do rynku USA."
+        },
+        {
+          "type": "paragraph",
+          "text": "Według przedstawiciela Białego Domu Trump podpisał ustawę w środę."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wcześniej prezydent nie wypowiadał się w tej sprawie konsekwentnie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Z jednej strony twierdził, że nieprawdą jest, że jest gotowy na dopuszczenie chińskich aut na amerykański rynek, a z drugiej wyrażał gotowość, by je dopuścić pod warunkiem budowy przez chińskich producentów fabryk w USA."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inną ważną informacją dla rynków jest ogłoszenie przez USA nowych ceł importowych - od 1 stycznia 2027 r. USA nałożą 15-procentowe cło na import miedzi rafinowanej."
+        },
+        {
+          "type": "paragraph",
+          "text": "Po tych doniesieniach cena miedzi na LME w Londynie rosła nawet o 9 proc. i przekraczała 13.000,00 USD za tonę."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Inwestorzy wkraczają w 2027 r., stojąc w obliczu niezwykle złożonego zestawu ryzyk\" - powiedział Ullal Ravindra Bhat, dyrektor zarządzający w Dalton Capital Advisors India."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Ryzyko waha się od przedłużających się konfliktów geopolitycznych i zaostrzającej się rywalizacji między globalnymi potęgami po niepewność co do destrukcyjnego potencjału AI\" - dodał."
+        },
+        {
+          "type": "paragraph",
+          "text": "Globalne rynki akcji miały w ostatnich miesiącach trudności z odzyskaniem dynamiki, bo inwestorzy zmagali się m.in. z perspektywą zaostrzenia polityki pieniężnej w USA, zbliżającymi się amerykańskimi ograniczeniami dotyczącymi eksportu układów scalonych do Chin i rosnącymi zagrożeniami cyberbezpieczeństwa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Niemal wszyscy członkowie FOMC oceniają dalsze podwyżki stóp proc. w USA za właściwe – wynika z protokołu z ostatniego posiedzenia Fedu. Z minutes wynika też, że kilkoro członków Fedu uważa podwyżkę stóp większą niż 25 pb. za zasadną, jeśli dane inflacyjne okażą się niekorzystne."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Jeśli chodzi o perspektywy polityki pieniężnej po obecnym posiedzeniu, niemal wszyscy uczestnicy uznali, że w ramach ich scenariuszy bazowych prawdopodobnie zasadne będą dalsze podwyżki przedziału docelowego stopy funduszy federalnych. Niektórzy uczestnicy posiedzenia wskazali, że podnieśli swoje oceny właściwej ścieżki dla stóp proc. w porównaniu z danymi przedstawionymi we wrześniowych prognozach, co wynika z silniejszej aktywności gospodarczej, szerszej i bardziej utrwalonej presji inflacyjnej oraz ryzyka dla wzrostu inflacji\" - napisano w protokole z posiedzenia Rezerwy Federalnej USA 8-9 grudnia."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Jeśli istniały jakiekolwiek wątpliwości co do zmiany jastrzębiej polityki Fed, to protokół z ostatniego posiedzenia - w grudniu - je rozwiał\" - powiedział Adam Phillips, dyrektor zarządzający ds. inwestycji w EP Wealth Advisors."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Perspektywa osłabienia gospodarczego zwiększa ryzyko, z jakim będą się musieli zmierzyć giełdowi gracze w nadchodzących miesiącach\" - dodał."
+        },
+        {
+          "type": "paragraph",
+          "text": "Indeks MSCI Country World zaliczy w kończącym się grudniu już 4. z rzędu miesięczny spadek."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na rynku walutowym japoński jen kosztuje 162,45 za 1 USD, stabilnie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Euro jest po 1,0587 USD, niżej o 0,1 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bitcoin kosztuje 50.990 USD za token, wyżej o 4,4 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Złoto jest wyceniane w transakcjach spot po 3.571 USD za uncję, wyżej o 1,3 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Baryłka ropy West Texas Intermediate jest na NYMEX w Nowym Jorku po 80,18 USD - wyżej o 5,00 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Brent na ICE jest wyceniana po 88,19 USD za baryłkę, w górę o 4,60 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "aj/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 09:41",
+      "content_sha256": "2e6138b48d8b0c1833d1f5919b15a15143cff3455aea21d7345ccca8449e4bf9",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "09:41",
+      "published_at": "2026-12-31T09:41+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Złoto zyskuje 1,3 proc. - informują maklerzy.",
+          "Zwyżkują też inne spółki surowcowe: Glencore zyskuje 7,9 proc., najmocniej od roku, a Anglo American idzie w górę o 6,3 proc.",
+          "Prezydent USA Donald Trump podpisał też ustawę zakazującą sprzedaży, importu i produkcji chińskich samochodów w USA co najmniej do 2042 roku - informowała w środę agencja Reutera, powołując się na przedstawiciela Białego Domu."
+        ],
+        "interest_score": 51,
+        "impact_score": 32,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "Złoto zyskuje 1,3 proc. - informują maklerzy."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "2e6138b48d8b0c1833d1f5919b15a15143cff3455aea21d7345ccca8449e4bf9"
+      }
+    },
+    {
+      "id": "48b65a00e3b049cd",
+      "title": "Inflacja CPI w grudniu wyniosła 3,2% rdr i 0,1% mdm - GUS",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/inflacja-cpi-w-grudniu-wyniosla-32-rdr-i-01-mdm-gus",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: inflacj"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Ceny towarów i usług konsumpcyjnych w grudniu 2026 r. wzrosły rdr o 3,2 proc., a w porównaniu z poprzednim miesiącem wzrosły o 0,1 proc. - podał w szybkim szacunku Główny Urząd Statystyczny."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ankietowani przez PAP Biznes analitycy oczekiwali wzrostu cen o 3,2 proc. rdr i braku zmian w ujęciu mdm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Poniżej poszczególne składniki wskaźnika inflacji za listopad i grudzień:"
+        },
+        {
+          "type": "paragraph",
+          "text": "| | grudzień | grudzień | listopad | listopad"
+        },
+        {
+          "type": "paragraph",
+          "text": "| | rdr | mdm | rdr | mdm"
+        },
+        {
+          "type": "paragraph",
+          "text": "| | | | |"
+        },
+        {
+          "type": "heading",
+          "text": "| INFLACJA OGÓŁEM | 3,2 | 0,1 | 3,1 | -0,2"
+        },
+        {
+          "type": "paragraph",
+          "text": "| | | | |"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Żywność i napoje bezalkoholowe | 1,2 | 1,1 | 0,3 | 0,5"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Energia elektryczna, gaz i inne paliwa | 7,2 | 1,0 | 6,2 | 0,3"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Paliwa i smary do prywatnych środków transportu | 5,1 | -5,4 | 10,1 | -7,6"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pełne dane GUS opublikuje 15 stycznia."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "pat/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 09:37",
+      "content_sha256": "bc79938baf59aad9cc44336e538e726a973cb4523153e93e057ef48ebf26877f",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "09:37",
+      "published_at": "2026-12-31T09:37+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Ceny towarów i usług konsumpcyjnych w grudniu 2026 r. wzrosły rdr o 3,2 proc., a w porównaniu z poprzednim miesiącem wzrosły o 0,1 proc. - podał w szybkim szacunku Główny Urząd Statystyczny.",
+          "Ankietowani przez PAP Biznes analitycy oczekiwali wzrostu cen o 3,2 proc. rdr i braku zmian w ujęciu mdm."
+        ],
+        "interest_score": 43,
+        "impact_score": 22,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Prognozy lub oczekiwania",
+            "excerpt": "Ceny towarów i usług konsumpcyjnych w grudniu 2026 r. wzrosły rdr o 3,2 proc., a w porównaniu z poprzednim miesiącem wzrosły o 0,1 proc. - podał w szybkim szacunku Główny Urząd Statystyczny."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "bc79938baf59aad9cc44336e538e726a973cb4523153e93e057ef48ebf26877f"
+      }
+    },
+    {
+      "id": "f4f19fafaf24ce11",
+      "title": "Znamy najnowsze dane o inflacji. GUS opublikował wstępny odczyt za grudzień",
+      "url": "https://strefainwestorow.pl/gospodarka/szacunkowy-odczyt-inflacja-grudzien-2026",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: inflacj",
+          "Temat: RPP",
+          "Temat: stop procentowych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Główny Urząd Statystyczny (GUS) opublikował szybki szacunek o wysokości inflacji w grudniu 2026 r. RPP nie dostała bodźca do podwyżek stóp procentowych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Szacunkowy wskaźnik cen towarów i usług konsumpcyjnych w grudniu wzrósł o 3,2 proc. r/r. To, w dużej mierze zasługa stabilnych cen paliw. Przypomnijmy, we wrześniu inflacja szkoczyła do 4,1 proc. by w październiku – w odpowiedzi na program CPN – wrócić do poziomu odchyleń od celu NBP."
+        },
+        {
+          "type": "paragraph",
+          "text": "Źródło: GUS"
+        },
+        {
+          "type": "paragraph",
+          "text": "POLSTR zastąpi WIBOR od 1 stycznia 2027 r. Rynek obligacji wciąż ma wiele pytań"
+        },
+        {
+          "type": "heading",
+          "text": "Inflacja trzyma się w ryzach"
+        },
+        {
+          "type": "paragraph",
+          "text": "Urząd statystyczny opublikował wstępne dane o wysokości inflacji w grudniu 2026 r. Wskaźnik CPI pokazał 3,2 proc. wzrost r/r, lekko podwyższając się względem poprzedniego miesiąca – 0,1 proc. Za sytuację odpowiada w dużej mierze działający od października program CPN – obniżający ceny paliw. Mimo to, właśnie ceny paliw i energii rosły najmocniej."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ponadto, mamy już potwierdzenie, że rządowa tarcza ochronna (CPN) została przedłużona do końca stycznia 2027 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dzisiejszy odczyt GUS pozwala przypuszczać, że Rada Polityki Pieniężnej (RPP) nie rozpocznie nowego roku od podwyżek stóp procentowych. Jednak biorąc pod uwagę, że program jest przedłużony tylko do końca stycznia – nie wiadomo, jak będzie się kształtować sytuacją w kolejnych miesiącach."
+        },
+        {
+          "type": "paragraph",
+          "text": "W 2026 r. Rada zdecydowała się tylko na jedną obniżkę stóp, która miała miejsce w marcu. Od tego czasu stopa referencyjna utrzymuje się na poziomie 3,75 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Najbliższe posiedzenie RPP odbędzie się w dniach 12-13 stycznia 2027 r. Z kolei w czwartek, 14 stycznia poznamy szczegóły decyzji podczas comiesięcznej konferencji Adama Glapińskiego, prezesa Narodowego Banku Polskiego."
+        }
+      ],
+      "author": "Wiola Hass",
+      "published_display": "31.12.2026 09:35",
+      "content_sha256": "b66effbdf0cb567af261b788ae418ee57e48e96bdc281f46de906489ab54e0c2",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "09:35",
+      "published_at": "2026-12-31T09:35+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Główny Urząd Statystyczny (GUS) opublikował szybki szacunek o wysokości inflacji w grudniu 2026 r. RPP nie dostała bodźca do podwyżek stóp procentowych.",
+          "Szacunkowy wskaźnik cen towarów i usług konsumpcyjnych w grudniu wzrósł o 3,2 proc. r/r. To, w dużej mierze zasługa stabilnych cen paliw.",
+          "Urząd statystyczny opublikował wstępne dane o wysokości inflacji w grudniu 2026 r. Wskaźnik CPI pokazał 3,2 proc. wzrost r/r, lekko podwyższając się względem poprzedniego miesiąca – 0,1 proc. Za sytuację odpowiada w dużej mierze działający od października program CPN – obniżający ceny paliw."
+        ],
+        "interest_score": 57,
+        "impact_score": 40,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Prognozy lub oczekiwania",
+            "excerpt": "Szacunkowy wskaźnik cen towarów i usług konsumpcyjnych w grudniu wzrósł o 3,2 proc. r/r. To, w dużej mierze zasługa stabilnych cen paliw."
+          },
+          {
+            "factor": "Stopy procentowe lub regulacje",
+            "excerpt": "Główny Urząd Statystyczny (GUS) opublikował szybki szacunek o wysokości inflacji w grudniu 2026 r. RPP nie dostała bodźca do podwyżek stóp procentowych."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "PKO BP",
+            "sections": [
+              "finanse",
+              "makro"
+            ],
+            "terms": [
+              "stop* procentow*",
+              "RPP",
+              "kredyt*",
+              "bank*",
+              "NBP"
+            ],
+            "reason": "Działalność bankowa; temat może dotyczyć kosztu finansowania, popytu na kredyt lub wyniku odsetkowego.",
+            "source": "https://www.pkobp.pl/o-banku",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "stop* procentow*",
+              "RPP",
+              "NBP"
+            ],
+            "checked_at": "2026-10-07"
+          },
+          {
+            "name": "Dom Development",
+            "sections": [
+              "nieruchomosci",
+              "makro"
+            ],
+            "terms": [
+              "mieszkani*",
+              "deweloper*",
+              "kredyt*",
+              "stop* procentow*",
+              "nieruchomoś*"
+            ],
+            "reason": "Deweloper mieszkaniowy; temat może dotyczyć popytu, finansowania zakupu i podaży mieszkań.",
+            "source": "https://www.domd.pl/pl-pl/krakow/o-nas",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "stop* procentow*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "b66effbdf0cb567af261b788ae418ee57e48e96bdc281f46de906489ab54e0c2"
+      }
+    },
+    {
+      "id": "f8b209113eea192c",
+      "title": "W poszukiwaniu sygnałów - 31 grudnia 2026",
+      "url": "https://strefainwestorow.pl/blog/w-poszukiwaniu-sygnalow/w-poszukiwaniu-sygnalow-31-grudnia-2026",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "heading",
+          "text": "Pełna treść dostępna jest tylko dla płatnych abonentów StrefaInwestorow.pl."
+        },
+        {
+          "type": "heading",
+          "text": "Zaloguj się"
+        },
+        {
+          "type": "heading",
+          "text": "Rejestracja w serwisie Strefa Inwestorów obecnie nie jest możliwa"
+        },
+        {
+          "type": "heading",
+          "text": "Rejestracja w serwisie Strefa Inwestorów odbywa się w ramach naborów. W tej chwili dołączenie do społeczności inwestorów nie jest możliwe."
+        },
+        {
+          "type": "heading",
+          "text": "Następny nabór już wkrótce."
+        },
+        {
+          "type": "heading",
+          "text": "Członkostwo w Strefie Inwestorów pozwoli Ci uzyskać dostęp do praktycznej wiedzy o inwestowaniu w formie artykułów, analiz, podcastów, webinarów, czy raportów. Pomoże Ci to skuteczniej inwestować Twoje pieniądze, trzymać rękę na pulsie w kwestiach gospodarczych, czy rozwijać biznes."
+        },
+        {
+          "type": "heading",
+          "text": "Zaloguj się"
+        }
+      ],
+      "author": "Ewa Walkowiak",
+      "published_display": "31.12.2026 09:32",
+      "content_sha256": "06073655eeae60693811eca5853ff00448d434dad80a5c8042d8a850fe93027e",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "09:32",
+      "published_at": "2026-12-31T09:32+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "W poszukiwaniu sygnałów - 31 grudnia 2026.",
+          "Szczegóły i dane źródłowe sprawdzisz w pełnej treści artykułu."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "06073655eeae60693811eca5853ff00448d434dad80a5c8042d8a850fe93027e"
+      }
+    },
+    {
+      "id": "fb1eb1d43746f66b",
+      "title": "Przy ograniczonej płynności na rynkach złoty się osłabia",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/przy-ograniczonej-plynnosci-na-rynkach-zloty-sie-oslabia",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Przy ograniczonej płynności na rynkach złoty osłabia się - notowania EUR/PLN rosną o 0,1 proc. i wynoszą 4,449; kurs USD/PLN zyskuje prawie 0,5 proc. do 4,212."
+        },
+        {
+          "type": "paragraph",
+          "text": "W czwartek o godz. 9.30 Główny Urząd Statystyczny opublikuje szybki szacunek inflacji CPI za grudzień. Według konsensusu PAP Biznes, ceny towarów i usług konsumpcyjnych w grudniu 2026 r. wzrosły w Polsce o 3,2 proc. rdr, a w ujęciu miesięcznym nie zmieniły się. W listopadzie wskaźnik CPI wyniósł 3,1 proc. rdr i -0,2 proc. mdm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dla rynku długu istotna może być publikacja planu podaży SPW na styczeń i I kw. 2027 r. Resort finansów opublikuje kalendarz przetargów o godz. 12.00."
+        },
+        {
+          "type": "paragraph",
+          "text": "| | 09:08 | 16:40 | 09:07"
+        },
+        {
+          "type": "paragraph",
+          "text": "| | | |"
+        },
+        {
+          "type": "heading",
+          "text": "| EUR/PLN | 4,449 | 4,4409 | 4,4328"
+        },
+        {
+          "type": "heading",
+          "text": "| USD/PLN | 4,2122 | 4,1831 | 4,1712"
+        },
+        {
+          "type": "heading",
+          "text": "| CHF/PLN | 4,827 | 4,8261 | 4,8074"
+        },
+        {
+          "type": "heading",
+          "text": "| EUR/USD | 1,0562 | 1,0616 | 1,0627"
+        },
+        {
+          "type": "paragraph",
+          "text": "| | | |"
+        },
+        {
+          "type": "heading",
+          "text": "| OK0129 | 4,46* | 4,47 | 4,5"
+        },
+        {
+          "type": "heading",
+          "text": "| PS1031 | 5,41* | 5,4 | 5,41"
+        },
+        {
+          "type": "heading",
+          "text": "| DS0436 | 6,06* | 6,07 | 6,07"
+        },
+        {
+          "type": "paragraph",
+          "text": "*dane z 30.12.2026"
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "pat/ osz/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 09:16",
+      "content_sha256": "8a4422828801f324bfc100d428973d246f6f74e878a4e879d58ba94470db1544",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "09:16",
+      "published_at": "2026-12-31T09:16+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Przy ograniczonej płynności na rynkach złoty osłabia się - notowania EUR/PLN rosną o 0,1 proc. i wynoszą 4,449; kurs USD/PLN zyskuje prawie 0,5 proc. do 4,212.",
+          "9.30 Główny Urząd Statystyczny opublikuje szybki szacunek inflacji CPI za grudzień.",
+          "Według konsensusu PAP Biznes, ceny towarów i usług konsumpcyjnych w grudniu 2026 r. wzrosły w Polsce o 3,2 proc. rdr, a w ujęciu miesięcznym nie zmieniły się."
+        ],
+        "interest_score": 51,
+        "impact_score": 32,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "Przy ograniczonej płynności na rynkach złoty osłabia się - notowania EUR/PLN rosną o 0,1 proc. i wynoszą 4,449; kurs USD/PLN zyskuje prawie 0,5 proc. do 4,212."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "8a4422828801f324bfc100d428973d246f6f74e878a4e879d58ba94470db1544"
+      }
+    },
+    {
+      "id": "58fb420cfda2d35c",
+      "title": "Zapasy gazu w magazynach UE poniżej 55%, w Polsce równo 81%",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/zapasy-gazu-w-magazynach-ue-ponizej-55-w-polsce-rowno-81",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "energia"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "energia": [
+          "Temat: gazu"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Zapasy gazu ziemnego w magazynach UE wynoszą 54,6 proc. wobec średniej 5-letniej na tę porę wynoszącej 71,9 proc. W magazynach znajduje się obecnie 617,71 TWh gazu - wynika z wyliczeń firmy Gas Infrastructure Europe."
+        },
+        {
+          "type": "paragraph",
+          "text": "W Niemczech magazyny gazu są obecnie zapełnione w 46,1 proc., a średnia 5-letnia to 74,4 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "We Francji to 50,3 proc. przy średniej 5-letniej na poziomie 69,8 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "We Włoszech w magazynach wypełnienie gazem wynosi 68,9 proc., w Austrii 53,6 proc., a w Hiszpanii 67,7 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "W Holandii zapełnienie magazynów gazem wynosi obecnie 45,0 proc., a średnia 5-letnia na tę porę to 60,5 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Węgrzy mają magazyny gazu wypełnione w 60,4 proc., a Czesi w 49,9 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "W Polsce w magazynach gazu jest 29,86 TWh tego paliwa, a ich zapełnienie wynosi 81,0 proc. wobec sezonowej średniej 5-letniej wynoszącej 89,5 proc. - wynika z danych Gas Infrastructure Europe."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "aj/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 08:45",
+      "content_sha256": "0adf73fb6a9565b99d7232db3d3627f41c5182bd6d5fa8feae53881e2b431c82",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "08:45",
+      "published_at": "2026-12-31T08:45+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Zapasy gazu ziemnego w magazynach UE wynoszą 54,6 proc. wobec średniej 5-letniej na tę porę wynoszącej 71,9 proc. W magazynach znajduje się obecnie 617,71 TWh gazu - wynika z wyliczeń firmy Gas Infrastructure Europe.",
+          "W Niemczech magazyny gazu są obecnie zapełnione w 46,1 proc., a średnia 5-letnia to 74,4 proc.",
+          "W Polsce w magazynach gazu jest 29,86 TWh tego paliwa, a ich zapełnienie wynosi 81,0 proc. wobec sezonowej średniej 5-letniej wynoszącej 89,5 proc. - wynika z danych Gas Infrastructure Europe."
+        ],
+        "interest_score": 51,
+        "impact_score": 32,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "Zapasy gazu ziemnego w magazynach UE wynoszą 54,6 proc. wobec średniej 5-letniej na tę porę wynoszącej 71,9 proc. W magazynach znajduje się obecnie 617,71 TWh gazu - wynika z wyliczeń firmy Gas Infrastructure Europe."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "Orlen",
+            "sections": [
+              "energia"
+            ],
+            "terms": [
+              "ropa",
+              "ropy",
+              "paliw*",
+              "gaz",
+              "gazu",
+              "energi*",
+              "offshore",
+              "wiatrow*"
+            ],
+            "reason": "Paliwa, gaz i energetyka, w tym morska energetyka wiatrowa.",
+            "source": "https://raportroczny.orlen.pl/sprawozdanie-z-dzialalnosci/nasza-dzialalnosc-w-2025-r/energy/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "gazu"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "0adf73fb6a9565b99d7232db3d3627f41c5182bd6d5fa8feae53881e2b431c82"
+      }
+    },
+    {
+      "id": "609ff81a3d8c1f2f",
+      "title": "Ropa mocno drożeje po doniesieniach z USA dot. Iranu",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/ropa-mocno-drozeje-po-doniesieniach-z-usa-dot-iranu",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "energia"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "energia": [
+          "Temat: ropa",
+          "Temat: ropy"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Ceny ropy na świecie mocno rosną w czwartek w reakcji na doniesienia o możliwych ponownych atakach militarnych USA na Iran, co zwiększa napięcie geopolityczne - podają maklerzy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Baryłka ropy West Texas Intermediate w dostawach na II jest na NYMEX w Nowym Jorku po 79,55 USD - wyżej o 4,18 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Brent na ICE na III jest wyceniana po 87,71 USD za baryłkę, w górę o 4,02 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ropa mocno zwyżkuje w ostatnim dniu roku po informacjach dotyczących planów USA wobec Iranu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wobec irańskich ataków w cieśninie Ormuz i braku odpowiedzi Teheranu w sprawie negocjacji prezydent Donald Trump poważnie rozważa powrót do zmasowanych uderzeń wojskowych na Iran - napisał „New York Times”, powołując się na źródła we władzach USA i Izraela. Otoczenie prezydenta Trumpa jest jednak podzielone w tej sprawie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dziennik zaznaczył, że Donald Trump nie podjął jeszcze ostatecznej decyzji w tej sprawie. Wcześniej w tym roku już kilkakrotnie rozważał wznowienie uderzeń, po czym się z tego wycofywał."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pentagon od dawna ma przygotowany dla prezydenta szereg wariantów działania, ale nie wiadomo, jaka dokładnie byłaby skala i termin operacji."
+        },
+        {
+          "type": "paragraph",
+          "text": "O tym, że Donald Trump rozważa wznowienie ataków, pisały też portal Axios i dziennik „Wall Street Journal”."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dziennik podał, że w środę wysocy rangą przedstawiciele administracji Donalda Trumpa spotkali się w Mar-a-Lago, rezydencji prezydenta na Florydzie, aby omówić możliwe warianty działania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Analitycy wskazują, że ropa naftowa zamknie 2026 r. \"z przytupem\", bo ceny surowca mocno zwyżkują ostatniego dnia roku."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tymczasem modele popytu i podaży ropy wskazują na nadwyżkę podaży surowca w ciągu najbliższych 12 miesięcy, przy czym napływ ropy z Bliskiego Wschodu osiągnie poziom zbliżony do \"przedwojennego\", a sprzedawcy ropy będą zmuszeni do obniżania cen surowca."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Zmienność na rynkach ropy będzie trwała\" - oceniła w wywiadzie dla Bloomberg TV Amrita Sen, współzałożycielka i dyrektor ds. badań w firmie konsultingowej Energy Aspects."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Nie ma żadnych buforów, więc za każdym razem, gdy dochodzi do eskalacji ataków, dochodzi też do wzrostów pokrycia krótkich pozycji\" - dodała."
+        },
+        {
+          "type": "paragraph",
+          "text": "Amerykańskie strategiczne rezerwy ropy naftowej ((SPR) są obecnie na rekordowo niskim poziomie - najniższym od 1982 r. Chińskie rafinerie zwiększają import ropy, aby uzupełnić swoje zapasy, a inne kraje zobowiązały się do rozbudowy swoich rezerw ropy."
+        },
+        {
+          "type": "paragraph",
+          "text": "W przyszłym roku tempo globalnego gromadzenia zapasów ropy naftowej powinno wynieść średnio ok. 800 tys. baryłek dziennie, jeśli ceny surowca utrzymają się w przedziale 80-90 USD za baryłkę - ocenia Xavier Tang, starszy analityk rynku w Vortexa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ropa WTI od początku tego roku zyskała 38,5 proc., a Brent zdrożała o 44,1 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zarówno ropa WTI, jak i benchmarkowa ropa Brent, zaliczy najmocniejszy roczny wzrost notowań od 5 lat - po 2026 r. pełnym zawirowań, zdominowanych przez konflikt na Bliskim Wschodzie."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "aj/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 07:43",
+      "content_sha256": "d99ab048a14ab664018f62f9d919a8bcc004945afccae98184b27eb883e947d3",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "07:43",
+      "published_at": "2026-12-31T07:43+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Ropa mocno zwyżkuje w ostatnim dniu roku po informacjach dotyczących planów USA wobec Iranu.",
+          "Analitycy wskazują, że ropa naftowa zamknie 2026 r. \"z przytupem\", bo ceny surowca mocno zwyżkują ostatniego dnia roku.",
+          "Ropa WTI od początku tego roku zyskała 38,5 proc., a Brent zdrożała o 44,1 proc."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [
+          {
+            "name": "Orlen",
+            "sections": [
+              "energia"
+            ],
+            "terms": [
+              "ropa",
+              "ropy",
+              "paliw*",
+              "gaz",
+              "gazu",
+              "energi*",
+              "offshore",
+              "wiatrow*"
+            ],
+            "reason": "Paliwa, gaz i energetyka, w tym morska energetyka wiatrowa.",
+            "source": "https://raportroczny.orlen.pl/sprawozdanie-z-dzialalnosci/nasza-dzialalnosc-w-2025-r/energy/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "ropa",
+              "ropy"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "d99ab048a14ab664018f62f9d919a8bcc004945afccae98184b27eb883e947d3"
+      }
+    },
+    {
+      "id": "45d4d88ead564426",
+      "title": "Dzień na rynkach: małe obroty w Azji w ostatnim dniu 2026 r. – ryzyka ceł i konfliktu w Iranie ciążą na perspektywach 2027 r.",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/dzien-na-rynkach-male-obroty-w-azji-w-ostatnim-dniu-2026-r-ryzyka-cel-i",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: walut"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T14:57:05+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Na giełdach w Azji w czwartek widać małe obroty, bo wiele rynków w regionie ma już wolne w ostatnim dniu 2026 r. Na rynku walutowym USD jest stabilny do euro i JPY. Bitcoin jest po ok. 51.160 USD. Złoto zyskuje 1,2 proc. - informują maklerzy."
+        },
+        {
+          "type": "paragraph",
+          "text": "W Japonii w czwartek wolne, a w środę Nikkei 225 zwyżkował o 0,50 proc. Topix był wyżej o 0,63 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "W Chinach SCI zyskuje 0,54 proc., a CSI 300 rośnie o 0,61 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "W Hongkongu Hang Seng jest wyżej o 0,22 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "W Korei Południowej KOSPI spadł w środę o 1,16 proc., a w czwartek jest tu już wolny dzień."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na Tajwanie TAIEX zniżkował o 0,62 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "W Indiach Sensex 30 idzie w górę o 0,04 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wskaźnik SE Thai wzrósł w środę o 0,09 proc., a czwartek jest tu wolnym dniem."
+        },
+        {
+          "type": "paragraph",
+          "text": "Indeks PSEi na Filipinach poszedł w górę o 0,51 proc. we wtorek, a w środę i czwartek rynek jest zamknięty."
+        },
+        {
+          "type": "paragraph",
+          "text": "W Dżakarcie wskaźnik Jakarta Comp zwyżkował w środę o 0,60 proc. Czwartek jest tu wolny."
+        },
+        {
+          "type": "paragraph",
+          "text": "W Nowej Zelandii NZX50 spadł o 0,59 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Regionalny indeks MSCI dla Azji i Pacyfiku poszedł w dół o 0,1 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na giełdach w Azji w czwartek widać małe obroty, bo wiele rynków w regionie ma już wolne w ostatnim dniu 2026 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Analitycy wskazują, że ryzyko wznowienia działań wojennych w Iranie i niepewność dotycząca amerykańskich ceł kładą się cieniem na perspektywy światowych rynków finansowych w zbliżającym się 2027 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dodają, że inwestorzy będą musieli w nowym roku stawić czoła niezwykle złożonym ryzykom."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tymczasem zaostrza się sytuacja związana z konfliktem w Iranie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wobec irańskich ataków w cieśninie Ormuz i braku odpowiedzi Teheranu w sprawie negocjacji prezydent Donald Trump poważnie rozważa powrót do zmasowanych uderzeń wojskowych na Iran - napisał „New York Times”, powołując się na źródła we władzach USA i Izraela. Otoczenie prezydenta Trumpa jest jednak podzielone w tej sprawie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dziennik zaznaczył, że Donald Trump nie podjął jeszcze ostatecznej decyzji w tej sprawie. Wcześniej w tym roku już kilkakrotnie rozważał wznowienie uderzeń, po czym się z tego wycofywał."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pentagon od dawna ma przygotowany dla prezydenta szereg wariantów działania, ale nie wiadomo, jaka dokładnie byłaby skala i termin operacji."
+        },
+        {
+          "type": "paragraph",
+          "text": "O tym, że Donald Trump rozważa wznowienie ataków, pisały też portal Axios i dziennik „Wall Street Journal”."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dziennik podał, że w środę wysocy rangą przedstawiciele administracji Donalda Trumpa spotkali się w Mar-a-Lago, rezydencji prezydenta na Florydzie, aby omówić możliwe warianty działania."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent USA Donald Trump podpisał też ustawę zakazującą sprzedaży, importu i produkcji chińskich samochodów w USA co najmniej do 2042 roku - informowała w środę agencja Reutera, powołując się na przedstawiciela Białego Domu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Agencja podała, że przepisy pozwolą ministerstwu handlu przedłużać zakaz bezterminowo i mogą w praktyce zamknąć chińskim pojazdom dostęp do rynku USA."
+        },
+        {
+          "type": "paragraph",
+          "text": "Według przedstawiciela Białego, Domu Trump podpisał ustawę w środę."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wcześniej prezydent nie wypowiadał się w tej sprawie konsekwentnie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Z jednej strony twierdził, że nieprawdą jest, że jest gotowy na dopuszczenie chińskich aut na amerykański rynek, a z drugiej wyrażał gotowość, by je dopuścić pod warunkiem budowy przez chińskich producentów fabryk w USA."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inną ważną informacją dla rynków jest ogłoszenie przez USA nowych ceł importowych - od 1 stycznia 2027 r. USA nałożą 15-procentowe cło na import miedzi rafinowanej."
+        },
+        {
+          "type": "paragraph",
+          "text": "Po tych doniesieniach cena miedzi na LME w Londynie rosła nawet o 8,5 proc. - do 13.029,50 USD za tonę."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Inwestorzy wkraczają w 2027 r. stojąc w obliczu niezwykle złożonego zestawu ryzyk\" - powiedział Ullal Ravindra Bhat, dyrektor zarządzający w Dalton Capital Advisors India."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Ryzyko waha się od przedłużających się konfliktów geopolitycznych i zaostrzającej się rywalizacji między globalnymi potęgami po niepewność co do destrukcyjnego potencjału AI\" - dodał."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na rynku walutowym japoński jen kosztuje 162,43 za 1 USD, stabilnie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Euro jest po 1,0592 USD, bez zmian."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bitcoin kosztuje 51.161 USD za token, wyżej o 4,8 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rentowność 10-letnich australijskich obligacji skarbowych wynosi 4,88 proc., wyżej o 3 pb."
+        },
+        {
+          "type": "paragraph",
+          "text": "Złoto jest wyceniane w transakcjach spot po 3.567 USD za uncję, wyżej o 1,2 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "W Europie kontrakty na FTSE 100 zniżkują o 0,24 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Indeksy na europejskich giełdach zwyżkowały na koniec sesji w środę."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na zamknięciu sesji indeks Euro Stoxx 50 zyskał 0,23 proc., niemiecki DAX zwyżkował o 0,35 proc., francuski CAC 40 poszedł w górę o 0,11 proc., a brytyjski FTSE wzrósł o 0,03 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Benchmarkowy indeks Stoxx Europe 600 zwyżkował o 0,16 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kontrakty na indeksy w USA są w przedziale od -0,35 proc. do -0,17 proc."
+        },
+        {
+          "type": "paragraph",
+          "text": "W środę akcje na amerykańskich giełdach spadły trzeci dzień z rzędu, głównie za sprawą akcji kluczowych spółek technologicznych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dow Jones Industrial na zamknięciu spadł o 0,98 proc. i wyniósł 49.962,51 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "S&P 500 na koniec dnia stracił 0,84 proc. i wyniósł 7.331,44 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nasdaq Composite zniżkował o 0,83 proc. do 24.729,82 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "aj/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 07:23",
+      "content_sha256": "bfe1b60ac0d3c53adddad3095bc65102803fe60cad8bbf0d68c3c8ce6221519c",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T14:57:05+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
+      "published_time": "07:23",
+      "published_at": "2026-12-31T07:23+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Na giełdach w Azji w czwartek widać małe obroty, bo wiele rynków w regionie ma już wolne w ostatnim dniu 2026 r. Na rynku walutowym USD jest stabilny do euro i JPY.",
+          "Złoto zyskuje 1,2 proc. - informują maklerzy.",
+          "Prezydent USA Donald Trump podpisał też ustawę zakazującą sprzedaży, importu i produkcji chińskich samochodów w USA co najmniej do 2042 roku - informowała w środę agencja Reutera, powołując się na przedstawiciela Białego Domu."
+        ],
+        "interest_score": 51,
+        "impact_score": 32,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "Złoto zyskuje 1,2 proc. - informują maklerzy."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "bfe1b60ac0d3c53adddad3095bc65102803fe60cad8bbf0d68c3c8ce6221519c"
+      }
+    },
     {
       "id": "5898d37f1b892895",
       "title": "Przewidywane najważniejsze wydarzenia gospodarcze 2026-12-31",
@@ -1167,7 +4868,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-12-31T06:24:01+00:00",
+      "discovered_at": "2026-12-31T14:57:05+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -1514,7 +5215,7 @@
       "published_display": "30.12.2026 21:08",
       "content_sha256": "fe36f79276afccd86aa90b69cd7d0ccada03582c891cc43f00ea1c6842b80258",
       "saved_at": "2026-12-31T00:07:35+00:00",
-      "content_checked_at": "2026-12-31T06:24:01+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -3637,7 +7338,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-12-31T06:24:01+00:00",
+      "discovered_at": "2026-12-31T14:57:05+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -3936,7 +7637,7 @@
       "published_display": "30.12.2026 17:03",
       "content_sha256": "d11343a1128d3324e469ef77aa472c05946e7fcc9288f63fa6eb9420888d72f3",
       "saved_at": "2026-12-30T18:45:34+00:00",
-      "content_checked_at": "2026-12-31T06:24:01+00:00",
+      "content_checked_at": "2026-12-31T14:57:05+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -933503,7 +937204,7 @@
           "Temat: walut"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933521,7 +937222,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933540,7 +937241,7 @@
           "Temat: surowc"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933558,7 +937259,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933576,7 +937277,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933594,7 +937295,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933612,7 +937313,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933630,7 +937331,7 @@
           "Temat: energety"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933648,7 +937349,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933666,7 +937367,7 @@
           "Temat: przemysł"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933684,7 +937385,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933702,7 +937403,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933720,7 +937421,7 @@
           "Temat: infrastruktur"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -934388,7 +938089,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -934406,7 +938107,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934424,7 +938125,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934442,7 +938143,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934460,7 +938161,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934478,7 +938179,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934496,7 +938197,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934516,7 +938217,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934534,7 +938235,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934554,7 +938255,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934572,7 +938273,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934590,7 +938291,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934608,7 +938309,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934628,7 +938329,7 @@
           "Firma: Trans Polonia"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934646,7 +938347,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934664,7 +938365,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934682,7 +938383,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934702,7 +938403,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934720,7 +938421,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934738,7 +938439,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934756,7 +938457,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934774,7 +938475,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934794,7 +938495,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934812,7 +938513,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934830,7 +938531,7 @@
           "Temat: gra"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934848,7 +938549,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -934866,7 +938567,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -934884,7 +938585,7 @@
           "Temat: obligacj"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -934902,7 +938603,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -934920,7 +938621,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -934938,7 +938639,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 222,
+      "attempts": 223,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -934956,7 +938657,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 62,
+      "attempts": 63,
       "discovered_at": "2026-12-15T08:02:42+00:00"
     },
     {
@@ -934974,7 +938675,7 @@
           "Temat: obligacj"
         ]
       },
-      "attempts": 35,
+      "attempts": 36,
       "discovered_at": "2026-12-22T01:27:17+00:00"
     }
   ],
@@ -934985,6 +938686,58 @@
     },
     {
       "url": "https://strefainwestorow.pl/wiadomosci/20261214/zamkniecia-na-gieldach-w-europie-tabela",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/artykuly/swiece_japonskie/swiece_japonskie_formacje_tweezers_jako_sygnal_odwrocenia_trendu",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/artykuly/dywidendy",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/artykuly/obligacje",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/artykuly/debiut-ipo",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/artykuly/rekomendacje",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/artykuly/raporty",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-28/wyniki-finansowe-mex-polska-iii-kwartal-2025-plany-rozwoju",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-12-02/emisja-akcji-ipo-newconnect-plany-rozwoju-do-rzeczy",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-26/wyniki-finansowe-pcc-rokita-3q25",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-25/wyniki-finansowe-benefit-systems-za-iii-kwartal-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-21/wyniki-finansowe-neuca-3-kwartal-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-20/wyniki-finansowe-grupa-sniezka-iii-kwartal-3q-2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-19/wyniki-unimot-za-iii-kwartal-2025",
       "error": "ValueError"
     },
     {
@@ -935109,146 +938862,6 @@
     },
     {
       "url": "https://strefainwestorow.pl/w-zielonej-strefie/infrastruktura",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/w-zielonej-strefie/oze",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-25/wyniki-finansowe-rex-concepts-1h26",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-24/wyniki-finansowe-ot-logistics-1h26",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-17/wyniki-finansowe-unimot-1h26",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-16/wyniki-finansowe-ambra-2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-08/wyniki-finansowe-gpw-1h26",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-09-08/wyniki-finansowe-benefit-systems-1h26",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-08-28/wyniki-finansowe-grupy-neuca-za-i-polrocze-2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-08-28/wyniki-finansowe-pcc-exol-1h26",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-08-21/wyniki-finansowe-grupy-kghm-za-i-polrocze-2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-08-20/wyniki-finansowe-pcc-rokita-1h26",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-07-01/wyniki-finansowe-rex-concepts-1q26",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-06-12/synektik-wyniki-finansowe-2025-2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-29/wyniki-finansowe-pcc-rokita-i-kwartal-2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-27/wyniki-finansowe-unimot-za-i-kwartal-2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-26/wyniki-finansowe-pcc-exol-za-i-kwartal-2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-22/wyniki-finansowe-grupy-neuca-za-1q2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-20/wyniki-finansowe-benefit-systems-i-kwartal-2026-rok-czat",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-15/wyniki-finansowe-kghm-1q2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-15/wyniki-finansowe-lug-za-i-kwartal-2026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-05-07/wyniki-finansowe-grupy-ambra-za-iii-kwartal-20252026-r-czat",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-23/wyniki-finansowe-gaming-factory-2025-rok-plany-rozwoju",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-23/wyniki-finansowe-unimot-2025-rok",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-16/mex-polska-wyniki-finansowe-2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-04-08/grupa-pracuj-wyniki-finansowe-2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-27/wyniki-finansowe-grupy-neuca-2025-rok",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-31/wyniki-finansowe-pcc-rokita-za-2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-27/wyniki-finansowe-grupy-kghm-iv-kwartal-2025-rok",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-26/wyniki-finansowe-pcc-exol-2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-26/wyniki-finansowe-benefit-systems-2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-18/synektik-podzial-syn2bio",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-03-06/unimot-wplyw-konfliktu-na-bliskim-wschodzie-rynek-paliw-w-polsce",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-02-23/wideokonferencja-ambra-wyniki-finansowe-1h20252026",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2026-02-13/wyniki-finansowe-lug-2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-12-16/nowa-strategia-bnp-paribas-bank-polska-na-lata-2026-2030-czat",
       "error": "ValueError"
     }
   ],
