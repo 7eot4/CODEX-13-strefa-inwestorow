@@ -1,8 +1,1010 @@
 {
   "schema_version": 4,
-  "last_checked": "2026-12-31T00:07:35+00:00",
+  "last_checked": "2026-12-31T06:24:01+00:00",
   "mode": "full_text",
   "articles": [
+    {
+      "id": "5898d37f1b892895",
+      "title": "Przewidywane najważniejsze wydarzenia gospodarcze 2026-12-31",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/przewidywane-najwazniejsze-wydarzenia-gospodarcze-2026-12-31",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T06:24:01+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Przewidywane najważniejsze wydarzenia gospodarcze 2026-12-31"
+        },
+        {
+          "type": "heading",
+          "text": "WTOREK, 5 STYCZNIA"
+        },
+        {
+          "type": "paragraph",
+          "text": "11:00 - TEXT - Konferencja wynikowa Spółki"
+        },
+        {
+          "type": "paragraph",
+          "text": "Webinar Text na temat wyników finansowych Grupy."
+        },
+        {
+          "type": "paragraph",
+          "text": "UWAGA: Przedstawione zapowiedzi odzwierciedlają stan wiedzy na dzień ich publikacji i są codziennie aktualizowane. Zapowiedzi powstają na podstawie oficjalnych informacji przesłanych do PAP przez zainteresowane instytucje lub publicznych wypowiedzi ich przedstawicieli. Zapowiedzi nie należy traktować, jako zaproszenia."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 07:03",
+      "content_sha256": "b2bf442b46d07ae3f339496042ec96f29ef8662429c0af6e29f3b71c8cb4cb8c",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T06:24:01+00:00",
+      "content_checked_at": "2026-12-31T06:24:01+00:00",
+      "published_time": "07:03",
+      "published_at": "2026-12-31T07:03+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Webinar Text na temat wyników finansowych Grupy.",
+          "UWAGA: Przedstawione zapowiedzi odzwierciedlają stan wiedzy na dzień ich publikacji i są codziennie aktualizowane.",
+          "Zapowiedzi powstają na podstawie oficjalnych informacji przesłanych do PAP przez zainteresowane instytucje lub publicznych wypowiedzi ich przedstawicieli."
+        ],
+        "interest_score": 51,
+        "impact_score": 32,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Wyniki i rentowność",
+            "excerpt": "11:00 - TEXT - Konferencja wynikowa Spółki"
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "b2bf442b46d07ae3f339496042ec96f29ef8662429c0af6e29f3b71c8cb4cb8c"
+      }
+    },
+    {
+      "id": "6acad2025f6a666d",
+      "title": "Kalendarium rynku NewConnect 2026-12-31",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/kalendarium-rynku-newconnect-2026-12-31",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T06:24:01+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Kalendarium rynku NewConnect 2026-12-31"
+        },
+        {
+          "type": "heading",
+          "text": "CZWARTEK, 7 STYCZNIA"
+        },
+        {
+          "type": "paragraph",
+          "text": "11:00 - SUNTECH - Nadzwyczajne walne zgromadzenie"
+        },
+        {
+          "type": "paragraph",
+          "text": "W sprawie emisji akcji zwykłych na okaziciela serii H."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 07:03",
+      "content_sha256": "4d92ab35a9fe2e0bc87be36aff83fd4f2f682cd55b40b63eb1aa57a005735461",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T06:24:01+00:00",
+      "content_checked_at": "2026-12-31T06:24:01+00:00",
+      "published_time": "07:03",
+      "published_at": "2026-12-31T07:03+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "W sprawie emisji akcji zwykłych na okaziciela serii H.",
+          "Wątek do dalszej analizy: zmiana kapitału lub wypłaty."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "4d92ab35a9fe2e0bc87be36aff83fd4f2f682cd55b40b63eb1aa57a005735461"
+      }
+    },
+    {
+      "id": "6d4ae466dd3b5316",
+      "title": "Kalendarium rynku kapitałowego GPW 2026-12-31",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/kalendarium-rynku-kapitalowego-gpw-2026-12-31",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T06:24:01+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Kalendarium rynku kapitałowego GPW 2026-12-31"
+        },
+        {
+          "type": "heading",
+          "text": "PONIEDZIAŁEK, 4 STYCZNIA"
+        },
+        {
+          "type": "paragraph",
+          "text": "- TEXT - Dzień wypłaty dywidendy"
+        },
+        {
+          "type": "paragraph",
+          "text": "Zaliczka na poczet dywidendy w wysokości 1,21 PLN na akcję."
+        },
+        {
+          "type": "heading",
+          "text": "WTOREK, 5 STYCZNIA"
+        },
+        {
+          "type": "paragraph",
+          "text": "11:00 - KOGENERA - Nadzwyczajne walne zgromadzenie"
+        },
+        {
+          "type": "paragraph",
+          "text": "W sprawie wyrażenia zgody na nabywanie składników aktywów trwałych."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 07:03",
+      "content_sha256": "9845dc7f38a4977e2631857b9b89e70c857ca8e0dd29e9d5c5acd4d98ac493a2",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T06:24:01+00:00",
+      "content_checked_at": "2026-12-31T06:24:01+00:00",
+      "published_time": "07:03",
+      "published_at": "2026-12-31T07:03+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Zaliczka na poczet dywidendy w wysokości 1,21 PLN na akcję.",
+          "W sprawie wyrażenia zgody na nabywanie składników aktywów trwałych."
+        ],
+        "interest_score": 49,
+        "impact_score": 30,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Zmiana kapitału lub wypłaty",
+            "excerpt": "Zaliczka na poczet dywidendy w wysokości 1,21 PLN na akcję."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "9845dc7f38a4977e2631857b9b89e70c857ca8e0dd29e9d5c5acd4d98ac493a2"
+      }
+    },
+    {
+      "id": "2478094661282257",
+      "title": "Chiński PMI w usługach w grudniu 2026 r.: 50,0 pkt. – powyżej konsensusu",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/chinski-pmi-w-uslugach-w-grudniu-2026-r-500-pkt-powyzej-konsensusu",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "przemysl"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "przemysl": [
+          "Temat: logistyk"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T06:24:01+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Indeks PMI, określający koniunkturę w sektorze usług Chin w grudniu wyniósł 50,0 pkt. wobec 49,7 pkt. w poprzednim miesiącu - podano w wyliczeniach biura statystycznego i Federacji Logistyki i Zakupów. Analitycy spodziewali się wskaźnika PMI na poziomie 49,7 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Composite wyniósł 50,4 pkt. wobec 50,0 pkt. miesiąc wcześniej."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wartość wskaźnika PMI powyżej 50 punktów oznacza ożywienie w sektorze."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "aj/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 06:53",
+      "content_sha256": "58100d51c358b2fb081753709bb15ac3a76a9fb75a241ae85c3f89a7b0bb31e5",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T06:24:01+00:00",
+      "content_checked_at": "2026-12-31T06:24:01+00:00",
+      "published_time": "06:53",
+      "published_at": "2026-12-31T06:53+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Indeks PMI, określający koniunkturę w sektorze usług Chin w grudniu wyniósł 50,0 pkt. wobec 49,7 pkt. w poprzednim miesiącu - podano w wyliczeniach biura statystycznego i Federacji Logistyki i Zakupów.",
+          "Analitycy spodziewali się wskaźnika PMI na poziomie 49,7 pkt.",
+          "Composite wyniósł 50,4 pkt. wobec 50,0 pkt. miesiąc wcześniej."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "58100d51c358b2fb081753709bb15ac3a76a9fb75a241ae85c3f89a7b0bb31e5"
+      }
+    },
+    {
+      "id": "6661f2c7dfde829d",
+      "title": "Indeks PMI w Chinach w przemyśle w XII: 49,5 pkt. Konsensus: 49,5 pkt.",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/indeks-pmi-w-chinach-w-przemysle-w-xii-495-pkt-konsensus-495-pkt",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "przemysl"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "przemysl": [
+          "Temat: przemysł",
+          "Temat: logistyk"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T06:24:01+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Indeks PMI, określający koniunkturę w sektorze przemysłowym Chin, w grudniu wyniósł 49,5 pkt. wobec 49,4 pkt. miesiąc wcześniej - podano w wyliczeniach biura statystycznego i Federacji Logistyki. Analitycy szacowali PMI na 49,5 pkt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wartość wskaźnika PMI powyżej 50 punktów oznacza ożywienie w sektorze, a poniżej - kurczenie się branży."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "aj/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 06:52",
+      "content_sha256": "3fc2611900d64dd0210c361f81ddd268c3e633d075e9cde497c4e1a2e2742c5f",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T06:24:01+00:00",
+      "content_checked_at": "2026-12-31T06:24:01+00:00",
+      "published_time": "06:52",
+      "published_at": "2026-12-31T06:52+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Indeks PMI, określający koniunkturę w sektorze przemysłowym Chin, w grudniu wyniósł 49,5 pkt. wobec 49,4 pkt. miesiąc wcześniej - podano w wyliczeniach biura statystycznego i Federacji Logistyki.",
+          "Wartość wskaźnika PMI powyżej 50 punktów oznacza ożywienie w sektorze, a poniżej - kurczenie się branży."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "3fc2611900d64dd0210c361f81ddd268c3e633d075e9cde497c4e1a2e2742c5f"
+      }
+    },
+    {
+      "id": "a2c0374289109d1f",
+      "title": "Rentowności obligacji wybranych państw (tabela)",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/rentownosci-obligacji-wybranych-panstw-tabela",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "makro",
+        "przemysl"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "makro": [
+          "Temat: rentowności",
+          "Temat: obligacj"
+        ],
+        "przemysl": [
+          "Temat: kolej"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T06:24:01+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Poniżej zestawienie rentowności obligacji wybranych państw. W tabeli kolejno rentowność aktualna, rentowność dzień wcześniej, pięć dni wcześniej, miesiąc wcześniej, trzy miesiące wcześniej i dwanaście miesięcy wcześniej (w proc.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "| | Obligacje | Rentowności | | | | |"
+        },
+        {
+          "type": "heading",
+          "text": "| | | 31.12.2026 | 1D | 5D | 1M | 3M | 12M"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Polska | 2-letnie | 4,50 | 4,52 | 4,56 | 4,59 | 4,90 | 3,84"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Polska | 5-letnie | 5,42 | 5,42 | 5,44 | 5,48 | 5,97 | 4,58"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Polska | 10-letnie | 6,07 | 6,08 | 6,07 | 6,06 | 6,34 | 5,17"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Węgry | 3-letnie | 5,46 | 5,44 | 5,45 | 5,48 | 5,87 | 6,25"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Węgry | 5-letnie | 5,42 | 5,40 | 5,38 | 5,46 | 5,94 | 6,43"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Węgry | 10-letnie | 5,39 | 5,35 | 5,35 | 5,44 | 5,89 | 6,82"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Czechy | 2-letnie | 4,37 | 4,36 | 4,37 | 4,29 | 4,18 | 3,72"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Czechy | 5-letnie | 4,70 | 4,70 | 4,70 | 4,69 | 4,65 | 4,14"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Czechy | 10-letnie | 5,32 | 5,31 | 5,30 | 5,23 | 5,35 | 4,66"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Turcja | 2-letnie | 38,09 | 38,03 | 38,28 | 38,57 | 36,62 | 33,99"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Turcja | 5-letnie | 36,36 | 36,26 | 36,35 | 37,58 | 35,56 | 30,88"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Turcja | 10-letnie | 34,62 | 34,60 | 34,76 | 34,84 | 32,82 | 27,09"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Irlandia | 2-letnie | 3,07 | 3,07 | 3,05 | 3,05 | 3,13 | 2,03"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Irlandia | 5-letnie | 3,10 | 3,11 | 3,08 | 3,09 | 3,39 | 2,50"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Irlandia | 10-letnie | 3,43 | 3,43 | 3,39 | 3,37 | 3,70 | 3,01"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Włochy | 2-letnie | 3,38 | 3,38 | 3,40 | 3,37 | 3,50 | 2,20"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Włochy | 5-letnie | 3,82 | 3,83 | 3,81 | 3,78 | 4,01 | 2,85"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Włochy | 10-letnie | 4,36 | 4,36 | 4,32 | 4,25 | 4,61 | 3,55"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Portugalia | 2-letnie | 3,04 | 3,05 | 3,07 | 3,04 | 3,27 | 2,07"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Portugalia | 5-letnie | 3,28 | 3,29 | 3,28 | 3,25 | 3,59 | 2,49"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Portugalia | 10-letnie | 3,73 | 3,73 | 3,70 | 3,64 | 4,01 | 3,15"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Hiszpania | 2-letnie | 3,17 | 3,18 | 3,18 | 3,13 | 3,29 | 2,27"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Hiszpania | 5-letnie | 3,34 | 3,35 | 3,35 | 3,32 | 3,62 | 2,64"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Hiszpania | 10-letnie | 3,86 | 3,85 | 3,83 | 3,78 | 4,13 | 3,29"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Niemcy | 2-letnie | 3,04 | 3,06 | 3,07 | 3,05 | 3,21 | 2,12"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Niemcy | 5-letnie | 3,09 | 3,10 | 3,08 | 3,08 | 3,36 | 2,45"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Niemcy | 10-letnie | 3,29 | 3,29 | 3,26 | 3,25 | 3,59 | 2,86"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Francja | 2-letnie | 3,48 | 3,51 | 3,52 | 3,47 | 3,62 | 2,32"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Francja | 5-letnie | 4,06 | 4,07 | 4,08 | 4,04 | 4,22 | 2,85"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Francja | 10-letnie | 4,72 | 4,72 | 4,71 | 4,62 | 4,86 | 3,56"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Wielka Brytania | 2-letnie | 4,65 | 4,69 | 4,68 | 4,87 | 4,89 | 3,73"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Wielka Brytania | 5-letnie | 4,69 | 4,72 | 4,70 | 4,87 | 4,98 | 3,95"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Wielka Brytania | 10-letnie | 5,07 | 5,08 | 5,05 | 5,17 | 5,42 | 4,50"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Japonia | 2-letnie | 1,94 | 1,93 | 1,89 | 1,79 | 1,95 | 1,18"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Japonia | 5-letnie | 2,21 | 2,21 | 2,15 | 2,08 | 2,38 | 1,55"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Japonia | 10-letnie | 2,79 | 2,80 | 2,74 | 2,65 | 3,07 | 2,07"
+        },
+        {
+          "type": "paragraph",
+          "text": "| USA | 2-letnie | 4,85 | 4,86 | 4,86 | 4,76 | 4,89 | 3,45"
+        },
+        {
+          "type": "paragraph",
+          "text": "| USA | 5-letnie | 4,89 | 4,89 | 4,86 | 4,78 | 5,09 | 3,68"
+        },
+        {
+          "type": "paragraph",
+          "text": "| USA | 10-letnie | 5,07 | 5,06 | 5,01 | 4,95 | 5,28 | 4,12"
+        },
+        {
+          "type": "paragraph",
+          "text": "Rentowności dla typowych obligacji, podane za agencją Bloomberg."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "aj/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 06:45",
+      "content_sha256": "615aa30c378049f8b80d0ecd82b8224912869aba8a8b2e978eab3430864e5577",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T06:24:01+00:00",
+      "content_checked_at": "2026-12-31T06:24:01+00:00",
+      "published_time": "06:45",
+      "published_at": "2026-12-31T06:45+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Poniżej zestawienie rentowności obligacji wybranych państw.",
+          "Rentowności dla typowych obligacji, podane za agencją Bloomberg."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [
+          {
+            "name": "Budimex",
+            "sections": [
+              "przemysl"
+            ],
+            "terms": [
+              "budownictw*",
+              "infrastruktur*",
+              "kolej*",
+              "drog*",
+              "kontrakt*"
+            ],
+            "reason": "Budownictwo infrastrukturalne i kolejowe; możliwy związek z popytem na inwestycje i kontrakty.",
+            "source": "https://budimex.pl/o-nas/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "kolej*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "615aa30c378049f8b80d0ecd82b8224912869aba8a8b2e978eab3430864e5577"
+      }
+    },
+    {
+      "id": "0fa58f1524c9da29",
+      "title": "Najważniejsze indeksy giełdowe w Azji",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/najwazniejsze-indeksy-gieldowe-w-azji",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T06:24:01+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Poniżej aktualne indeksy wybranych giełd w Azji:"
+        },
+        {
+          "type": "paragraph",
+          "text": "***Japonia i Korea z 30.12."
+        },
+        {
+          "type": "paragraph",
+          "text": "| | Kraj | Wartość (pkt.) | 1D (%) | 1W (%) | 1M (%) | 1Y (%) | YTD (%)"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Nikkei 225 | Japonia | 61060,46 | 0,50 | 1,44 | 1,86 | 21,30 | 21,30"
+        },
+        {
+          "type": "paragraph",
+          "text": "| SCI | Chiny | 3593,73 | 0,28 | 0,28 | -2,20 | -9,45 | -9,45"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Hang Seng | Hongkong | 22773,48 | 0,22 | 0,80 | -0,56 | -11,15 | -11,15"
+        },
+        {
+          "type": "paragraph",
+          "text": "| KOSPI | Korea Płd. | 5177,80 | -1,16 | 0,08 | -1,22 | 20,14 | 22,87"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Sensex | Indie | 81702,72 | 0,19 | -1,52 | -3,90 | -4,13 | -4,13"
+        },
+        {
+          "type": "paragraph",
+          "text": "Indeks Nikkei 225 zamyka się o 7.30 czasu polskiego, KOSPI o 7.05, Shanghai Composite Index o 8.00, Hang Seng o 09.00, a Sensex o 11.45."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "aj/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 06:43",
+      "content_sha256": "0e90d55c22e37bd8ad3d9b32189383321191d45d73bc98214e02cf8ff8f7eee3",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T06:24:01+00:00",
+      "content_checked_at": "2026-12-31T06:24:01+00:00",
+      "published_time": "06:43",
+      "published_at": "2026-12-31T06:43+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Indeks Nikkei 225 zamyka się o 7.30 czasu polskiego, KOSPI o 7.05, Shanghai Composite Index o 8.00, Hang Seng o 09.00, a Sensex o 11.45.",
+          "To krótka informacja rynkowa; szczegóły i źródło danych sprawdzisz w pełnym tekście."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "0e90d55c22e37bd8ad3d9b32189383321191d45d73bc98214e02cf8ff8f7eee3"
+      }
+    },
+    {
+      "id": "c395df1adf03a255",
+      "title": "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela)",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T06:24:01+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Poniżej zamknięcia i zmiany indeksów w USA, Kanadzie, Meksyku, Brazylii i Kolumbii:"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Indeks | Kraj | Wartość (pkt.) | 1D (%) | 1W (%) | 1M (%) | 1Y (%) | YTD (%)"
+        },
+        {
+          "type": "heading",
+          "text": "| S&P 500 | USA | 7331,44 | -0,84 | 0,18 | -0,18 | 7,10 | 7,10"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Dow Jones Industrial | USA | 49962,51 | -0,98 | 0,36 | -1,69 | 3,95 | 3,95"
+        },
+        {
+          "type": "paragraph",
+          "text": "| NASDAQ Comp. | USA | 24729,82 | -0,83 | -0,07 | 1,02 | 6,40 | 6,40"
+        },
+        {
+          "type": "paragraph",
+          "text": "| Russell 2000 | USA | 2645,175 | -1,53 | -1,18 | -3,86 | 6,58 | 6,58"
+        },
+        {
+          "type": "paragraph",
+          "text": "| S&P/TSX Comp. | Kanada | 35318,87 | -0,60 | 1,04 | 1,05 | 11,38 | 11,38"
+        },
+        {
+          "type": "paragraph",
+          "text": "| IPC | Meksyk | 70631,05 | -0,24 | -0,06 | -1,83 | 9,83 | 9,83"
+        },
+        {
+          "type": "paragraph",
+          "text": "| IBOVESPA | Brazylia | 168104,04 | -0,07 | 0,43 | -1,28 | 4,71 | 4,33"
+        },
+        {
+          "type": "paragraph",
+          "text": "| COLCAP | Kolumbia | 2353,66 | 1,51 | 1,06 | 0,41 | 13,76 | 13,81"
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "aj/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 06:41",
+      "content_sha256": "ec441d7670affa127629078336791935d4ed62b1b6f6bdcbcc3a6bc2c9f319f9",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T06:24:01+00:00",
+      "content_checked_at": "2026-12-31T06:24:01+00:00",
+      "published_time": "06:41",
+      "published_at": "2026-12-31T06:41+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela).",
+          "Szczegóły i dane źródłowe sprawdzisz w pełnej treści artykułu."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "ec441d7670affa127629078336791935d4ed62b1b6f6bdcbcc3a6bc2c9f319f9"
+      }
+    },
+    {
+      "id": "dbc157bafab3073c",
+      "title": "Trump podpisał ustawę zakazującą sprzedaży chińskich samochodów",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/trump-podpisal-ustawe-zakazujaca-sprzedazy-chinskich-samochodow",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "przemysl"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "przemysl": [
+          "Temat: produkcj"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T06:24:01+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Prezydent USA Donald Trump podpisał ustawę zakazującą sprzedaży, importu i produkcji chińskich samochodów w USA co najmniej do 2042 roku - poinformowała w środę agencja Reutera, powołując się na przedstawiciela Białego Domu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Agencja podała, że przepisy pozwolą ministerstwu handlu przedłużać zakaz bezterminowo i mogą w praktyce zamknąć chińskim pojazdom dostęp do rynku USA."
+        },
+        {
+          "type": "paragraph",
+          "text": "Według przedstawiciela Białego, Domu Trump podpisał ustawę w środę. Wcześniej prezydent nie wypowiadał się w tej sprawie konsekwentnie. Z jednej strony twierdził, że nieprawdą jest, że jest gotowy na dopuszczenie chińskich aut na amerykański rynek, a z drugiej wyrażał gotowość, by je dopuścić pod warunkiem budowy przez chińskich producentów fabryk w USA."
+        },
+        {
+          "type": "paragraph",
+          "text": "Reuters ocenił podpisanie tej ustawy jako jedno z najważniejszych posunięć Waszyngtonu w sektorze motoryzacyjnym od wielu lat."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ustawodawcy argumentują, że chińscy producenci samochodów mogliby zdobyć znaczący udział w amerykańskim rynku, wymuszając zamykanie fabryk i zagrażając bezpieczeństwu narodowemu USA, ponieważ ich auta zbierają dane od amerykańskich kierowców."
+        },
+        {
+          "type": "paragraph",
+          "text": "W USA chińskie auta praktycznie nie były dotąd obecne, m.in. ze względu na zaporowe, 100-procentowe cła wprowadzone jeszcze przez administrację prezydenta Joe Bidena."
+        },
+        {
+          "type": "paragraph",
+          "text": "Krytycy twierdzą, że ustawa zablokuje dostęp do tanich, wysokiej jakości pojazdów elektrycznych w czasie, gdy amerykańskie firmy rezygnują z modeli elektrycznych. Przepisy wywołały ostry sprzeciw Chin, które uważają eksport samochodów za kluczowy filar wzrostu gospodarczego."
+        },
+        {
+          "type": "paragraph",
+          "text": "Z Waszyngtonu Natalia Dziurdzińska (PAP)"
+        },
+        {
+          "type": "paragraph",
+          "text": "ndz/ sp/ doa/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 06:28",
+      "content_sha256": "e670cc1fc653a7caca00376573563d500bc9f4ef16cdc1c29e433eade12b011b",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T06:24:01+00:00",
+      "content_checked_at": "2026-12-31T06:24:01+00:00",
+      "published_time": "06:28",
+      "published_at": "2026-12-31T06:28+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Prezydent USA Donald Trump podpisał ustawę zakazującą sprzedaży, importu i produkcji chińskich samochodów w USA co najmniej do 2042 roku - poinformowała w środę agencja Reutera, powołując się na przedstawiciela Białego Domu.",
+          "Według przedstawiciela Białego, Domu Trump podpisał ustawę w środę.",
+          "Ustawodawcy argumentują, że chińscy producenci samochodów mogliby zdobyć znaczący udział w amerykańskim rynku, wymuszając zamykanie fabryk i zagrażając bezpieczeństwu narodowemu USA, ponieważ ich auta zbierają dane od amerykańskich kierowców."
+        ],
+        "interest_score": 61,
+        "impact_score": 44,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "Prezydent USA Donald Trump podpisał ustawę zakazującą sprzedaży, importu i produkcji chińskich samochodów w USA co najmniej do 2042 roku - poinformowała w środę agencja Reutera, powołując się na przedstawiciela Białego Domu."
+          },
+          {
+            "factor": "Stopy procentowe lub regulacje",
+            "excerpt": "Prezydent USA Donald Trump podpisał ustawę zakazującą sprzedaży, importu i produkcji chińskich samochodów w USA co najmniej do 2042 roku - poinformowała w środę agencja Reutera, powołując się na przedstawiciela Białego Domu."
+          }
+        ],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "e670cc1fc653a7caca00376573563d500bc9f4ef16cdc1c29e433eade12b011b"
+      }
+    },
+    {
+      "id": "46537bcc44c766e6",
+      "title": "Grupa Azoty przedłużyła kontrakty gazowe z Orlenem do 2030 r. za ok. 25 mld zł",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261231/grupa-azoty-przedluzyla-kontrakty-gazowe-z-orlenem-do-2030-r-za-ok-25-mld-zl",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "energia",
+        "przemysl"
+      ],
+      "companies": [
+        "Grupa Azoty"
+      ],
+      "match_reasons": {
+        "energia": [
+          "Temat: gazu",
+          "Temat: gazow"
+        ],
+        "przemysl": [
+          "Firma: Grupa Azoty"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2026-12-31T06:24:01+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Grupa Azoty i jej spółki zależne przedłużyły umowy z Orlenem na dostawy gazu ziemnego do końca 2030 r. Łączna szacowana wartość kontraktów w całym okresie ich obowiązywania wynosi około 25 mld zł netto - podała Grupa Azoty w komunikacie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Umowy uwzględniają warunki handlowe do końca 2030 r. i zabezpieczą co najmniej 90 proc. zapotrzebowania spółek."
+        },
+        {
+          "type": "paragraph",
+          "text": "Łączna szacowana wartość kontraktów indywidualnych dla całej grupy kapitałowej wynosi około 25 mld zł netto w okresie ich obowiązywania, czyli od 1 października 2023 r. do 31 grudnia 2030 r."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Przedłużenie kontraktów z Orlenem zapewnia długoterminową stabilność dostaw kluczowego dla nas surowca. Zawarta umowa rozpoczyna normalizację naszej współpracy, która ma charakter strategiczny dla obu spółek. To kolejny ważny krok w procesie odbudowy Grupy Azoty, jej konkurencyjności i pozycji na europejskim rynku nawozów\" - powiedział, cytowany w komunikacie prasowym, prezes Grupy Azoty Marcin Celejewski."
+        },
+        {
+          "type": "paragraph",
+          "text": "Umowa ramowa zawarta została 13 kwietnia 2016 r. na czas nieoznaczony i reguluje jednakowy dla odbiorców tryb zawierania i wypowiadania kontraktów indywidualnych, w tym opis procesów związanych z realizacją umowy. Zawarty aneks do umowy m.in. dostosowuje ją do zmieniających się regulacji prawnych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jak podano, ostateczny wpływ uzgodnionych warunków handlowych na koszty zakupu gazu będzie zależał od sytuacji rynkowej oraz rzeczywistych wolumenów zakupów."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Ustalone warunki handlowe zwiększają naszą elastyczność zakupową i możliwości poprawy ekonomiki zakupu gazu. Biorąc pod uwagę skalę jego zużycia i znaczenie dla naszej działalności produkcyjnej, przedłużenie kontraktów na zmienionych zasadach było jednym z kluczowych procesów w obszarze zakupów, wymagającym dużego zaangażowania po stronie grupy. Efektywne zarządzanie zakupami w skali całej grupy jest jednym z fundamentów odbudowy naszej konkurencyjności i dalszego rozwoju\" – dodała wiceprezes Grupy Azoty Małgorzata Królak."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "doa/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "31.12.2026 06:15",
+      "content_sha256": "823f8a93e74d98a2c5da55228fd4225b3fd783482fe93c3d0472fad45d61153d",
+      "date": "2026-12-31",
+      "saved_at": "2026-12-31T06:24:01+00:00",
+      "content_checked_at": "2026-12-31T06:24:01+00:00",
+      "published_time": "06:15",
+      "published_at": "2026-12-31T06:15+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Grupa Azoty i jej spółki zależne przedłużyły umowy z Orlenem na dostawy gazu ziemnego do końca 2030 r. Łączna szacowana wartość kontraktów w całym okresie ich obowiązywania wynosi około 25 mld zł netto - podała Grupa Azoty w komunikacie.",
+          "Umowy uwzględniają warunki handlowe do końca 2030 r. i zabezpieczą co najmniej 90 proc. zapotrzebowania spółek.",
+          "Łączna szacowana wartość kontraktów indywidualnych dla całej grupy kapitałowej wynosi około 25 mld zł netto w okresie ich obowiązywania, czyli od 1 października 2023 r. do 31 grudnia 2030 r."
+        ],
+        "interest_score": 47,
+        "impact_score": 36,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [
+          {
+            "factor": "Produkt, sprzedaż lub kontrakt",
+            "excerpt": "Grupa Azoty i jej spółki zależne przedłużyły umowy z Orlenem na dostawy gazu ziemnego do końca 2030 r. Łączna szacowana wartość kontraktów w całym okresie ich obowiązywania wynosi około 25 mld zł netto - podała Grupa Azoty w komunikacie."
+          }
+        ],
+        "watch_companies": [
+          {
+            "name": "Orlen",
+            "sections": [
+              "energia"
+            ],
+            "terms": [
+              "ropa",
+              "ropy",
+              "paliw*",
+              "gaz",
+              "gazu",
+              "energi*",
+              "offshore",
+              "wiatrow*"
+            ],
+            "reason": "Paliwa, gaz i energetyka, w tym morska energetyka wiatrowa.",
+            "source": "https://raportroczny.orlen.pl/sprawozdanie-z-dzialalnosci/nasza-dzialalnosc-w-2025-r/energy/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "gazu"
+            ],
+            "checked_at": "2026-10-07"
+          },
+          {
+            "name": "Budimex",
+            "sections": [
+              "przemysl"
+            ],
+            "terms": [
+              "budownictw*",
+              "infrastruktur*",
+              "kolej*",
+              "drog*",
+              "kontrakt*"
+            ],
+            "reason": "Budownictwo infrastrukturalne i kolejowe; możliwy związek z popytem na inwestycje i kontrakty.",
+            "source": "https://budimex.pl/o-nas/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "kontrakt*"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "823f8a93e74d98a2c5da55228fd4225b3fd783482fe93c3d0472fad45d61153d"
+      }
+    },
     {
       "id": "069518ab6dcd166a",
       "title": "Dzień na rynkach: giełdy w USA w dół trzeci dzień z rzędu, big tech pod presją",
@@ -165,7 +1167,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-12-31T00:07:35+00:00",
+      "discovered_at": "2026-12-31T06:24:01+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -512,7 +1514,7 @@
       "published_display": "30.12.2026 21:08",
       "content_sha256": "fe36f79276afccd86aa90b69cd7d0ccada03582c891cc43f00ea1c6842b80258",
       "saved_at": "2026-12-31T00:07:35+00:00",
-      "content_checked_at": "2026-12-31T00:07:35+00:00",
+      "content_checked_at": "2026-12-31T06:24:01+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -2635,7 +3637,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2026-12-31T00:07:35+00:00",
+      "discovered_at": "2026-12-31T06:24:01+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -2934,7 +3936,7 @@
       "published_display": "30.12.2026 17:03",
       "content_sha256": "d11343a1128d3324e469ef77aa472c05946e7fcc9288f63fa6eb9420888d72f3",
       "saved_at": "2026-12-30T18:45:34+00:00",
-      "content_checked_at": "2026-12-31T00:07:35+00:00",
+      "content_checked_at": "2026-12-31T06:24:01+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -932501,7 +933503,7 @@
           "Temat: walut"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932519,7 +933521,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932538,7 +933540,7 @@
           "Temat: surowc"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932556,7 +933558,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932574,7 +933576,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932592,7 +933594,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932610,7 +933612,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932628,7 +933630,7 @@
           "Temat: energety"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932646,7 +933648,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932664,7 +933666,7 @@
           "Temat: przemysł"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932682,7 +933684,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932700,7 +933702,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932718,7 +933720,7 @@
           "Temat: infrastruktur"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932736,7 +933738,7 @@
           "Temat: OZE"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932754,7 +933756,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932774,7 +933776,7 @@
           "Firma: OT Logistics"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932794,7 +933796,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932812,7 +933814,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932830,7 +933832,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932848,7 +933850,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932866,7 +933868,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932884,7 +933886,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932904,7 +933906,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932922,7 +933924,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932940,7 +933942,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932958,7 +933960,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932976,7 +933978,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -932996,7 +933998,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933014,7 +934016,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933032,7 +934034,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933050,7 +934052,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933070,7 +934072,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933088,7 +934090,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933106,7 +934108,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933124,7 +934126,7 @@
           "Temat: gaming"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933144,7 +934146,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933162,7 +934164,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933180,7 +934182,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933198,7 +934200,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933216,7 +934218,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933236,7 +934238,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933254,7 +934256,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933272,7 +934274,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933290,7 +934292,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933311,7 +934313,7 @@
           "Temat: paliw"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933329,7 +934331,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933347,7 +934349,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933368,7 +934370,7 @@
           "Temat: bank"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -933532,7 +934534,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -933552,7 +934554,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -933570,7 +934572,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -933588,7 +934590,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -933606,7 +934608,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -933626,7 +934628,7 @@
           "Firma: Trans Polonia"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -933644,7 +934646,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -933662,7 +934664,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -933680,7 +934682,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -933700,7 +934702,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -933718,7 +934720,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -933736,7 +934738,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -933754,7 +934756,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -933772,7 +934774,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -933792,7 +934794,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -933810,7 +934812,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -933828,7 +934830,7 @@
           "Temat: gra"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -933846,7 +934848,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 221,
+      "attempts": 222,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -933954,7 +934956,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 61,
+      "attempts": 62,
       "discovered_at": "2026-12-15T08:02:42+00:00"
     },
     {
@@ -933972,7 +934974,7 @@
           "Temat: obligacj"
         ]
       },
-      "attempts": 34,
+      "attempts": 35,
       "discovered_at": "2026-12-22T01:27:17+00:00"
     }
   ],
@@ -933983,6 +934985,26 @@
     },
     {
       "url": "https://strefainwestorow.pl/wiadomosci/20261214/zamkniecia-na-gieldach-w-europie-tabela",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-19/wyniki-finansowe-pcc-exol-3q2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/20251117/wyniki-finansowe-kghm-3q2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/20251114/wyniki-finansowe-lug-3q2025",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-06/wyniki-finansowe-grupy-ambra",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-10-20/strategia-i-plany-rozwoju-baked-games",
       "error": "ValueError"
     },
     {
@@ -934227,58 +935249,6 @@
     },
     {
       "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-12-16/nowa-strategia-bnp-paribas-bank-polska-na-lata-2026-2030-czat",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/artykuly/swiece_japonskie/swiece_japonskie_formacje_tweezers_jako_sygnal_odwrocenia_trendu",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/artykuly/dywidendy",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/artykuly/obligacje",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/artykuly/debiut-ipo",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/artykuly/rekomendacje",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/artykuly/raporty",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-28/wyniki-finansowe-mex-polska-iii-kwartal-2025-plany-rozwoju",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-12-02/emisja-akcji-ipo-newconnect-plany-rozwoju-do-rzeczy",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-26/wyniki-finansowe-pcc-rokita-3q25",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-25/wyniki-finansowe-benefit-systems-za-iii-kwartal-2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-21/wyniki-finansowe-neuca-3-kwartal-2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-20/wyniki-finansowe-grupa-sniezka-iii-kwartal-3q-2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-11-19/wyniki-unimot-za-iii-kwartal-2025",
       "error": "ValueError"
     }
   ],
