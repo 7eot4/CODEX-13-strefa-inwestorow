@@ -1,8 +1,274 @@
 {
   "schema_version": 4,
-  "last_checked": "2027-01-02T03:31:49+00:00",
+  "last_checked": "2027-01-02T10:53:22+00:00",
   "mode": "full_text",
   "articles": [
+    {
+      "id": "a54bf1c3faaf42e9",
+      "title": "Siły amerykańskie zawiesiły ochronę żeglugi w cieśninie Ormuz",
+      "url": "https://strefainwestorow.pl/wiadomosci/20270102/sily-amerykanskie-zawiesily-ochrone-zeglugi-w-ciesninie-ormuz",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "energia",
+        "przemysl"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "energia": [
+          "Temat: gaz"
+        ],
+        "przemysl": [
+          "Temat: transport"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2027-01-02T10:53:22+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Siły amerykańskie zawiesiły w sobotę wsparcie dla bezpieczeństwa statków zamierzających przepłynąć cieśninę Ormuz - podał Reuters, powołując się na agencję Bloomberga. Nie podano terminu ewentualnego wznowienia ochrony statków transportujących ropę i gaz."
+        },
+        {
+          "type": "paragraph",
+          "text": "Decyzja o zawieszeniu ochrony została ogłoszona w związku ze wznowieniem amerykańsko-izraelskich ataków na Iran."
+        },
+        {
+          "type": "paragraph",
+          "text": "Siły USA odradzają tranzyt przez Ormuz, twierdząc, że nie mogą zagwarantować bezpieczeństwa statkom ani ich załogom."
+        },
+        {
+          "type": "paragraph",
+          "text": "W grudniu 2026 roku Centralne Dowództwo (CENTCOM) USA odpowiedzialne m.in. za Bliski Wschód poinformowało, że w ciągu kilku miesięcy pod ochroną amerykańskich sił zbrojnych przepłynęło około 4,5 tys. statków handlowych."
+        },
+        {
+          "type": "paragraph",
+          "text": "Po wznowionych w nocy z piątku na sobotę atakach amerykańsko-izraelskich na Iran tamtejszy Korpus Strażników Rewolucji Islamskiej (IRGC) zapowiedział od godziny 14.30 czasu polskiego ataki na terminale naftowe w Zatoce Perskiej i Zatoce Omańskiej oraz na cumujące tam statki."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dowództwo marynarki wojennej IRGC zastrzegło sobie prawo do atakowania wszystkich jednostek morskich „naruszających irańskie przepisy”, czyli m.in. niekorzystających z wyznaczonych i akceptowanych przez Teheran szlaków żeglugowych przez cieśninę Ormuz. (PAP)"
+        },
+        {
+          "type": "paragraph",
+          "text": "ptg/ ap/ pr/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "02.01.2027 10:52",
+      "content_sha256": "4b660eb39445d3938ba5f2ca975400ef5c8a23da2e70913dc165490023f029b3",
+      "date": "2027-01-02",
+      "saved_at": "2027-01-02T10:53:22+00:00",
+      "content_checked_at": "2027-01-02T10:53:22+00:00",
+      "published_time": "10:52",
+      "published_at": "2027-01-02T10:52+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "Siły amerykańskie zawiesiły w sobotę wsparcie dla bezpieczeństwa statków zamierzających przepłynąć cieśninę Ormuz - podał Reuters, powołując się na agencję Bloomberga.",
+          "Decyzja o zawieszeniu ochrony została ogłoszona w związku ze wznowieniem amerykańsko-izraelskich ataków na Iran.",
+          "Siły USA odradzają tranzyt przez Ormuz, twierdząc, że nie mogą zagwarantować bezpieczeństwa statkom ani ich załogom."
+        ],
+        "interest_score": 25,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [
+          {
+            "name": "Orlen",
+            "sections": [
+              "energia"
+            ],
+            "terms": [
+              "ropa",
+              "ropy",
+              "paliw*",
+              "gaz",
+              "gazu",
+              "energi*",
+              "offshore",
+              "wiatrow*"
+            ],
+            "reason": "Paliwa, gaz i energetyka, w tym morska energetyka wiatrowa.",
+            "source": "https://raportroczny.orlen.pl/sprawozdanie-z-dzialalnosci/nasza-dzialalnosc-w-2025-r/energy/",
+            "relation": "Powiązanie branżowe — wniosek",
+            "matched_topics": [
+              "gaz"
+            ],
+            "checked_at": "2026-10-07"
+          }
+        ],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "4b660eb39445d3938ba5f2ca975400ef5c8a23da2e70913dc165490023f029b3"
+      }
+    },
+    {
+      "id": "9fa98dd76eb36ad4",
+      "title": "USA i Izrael wznowiły bombardowania Iranu, prezydent Iranu zapowiada miażdżący odwet",
+      "url": "https://strefainwestorow.pl/wiadomosci/20270102/usa-i-izrael-wznowily-bombardowania-iranu-prezydent-iranu-zapowiada-miazdzacy",
+      "source": "Strefa Inwestorów",
+      "kind": "article",
+      "sections": [
+        "pozostale"
+      ],
+      "companies": [],
+      "match_reasons": {
+        "pozostale": [
+          "Wiadomość spoza podstawowych reguł tematycznych"
+        ]
+      },
+      "attempts": 0,
+      "discovered_at": "2027-01-02T10:53:22+00:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "W nocy z piątku na sobotę siły Izraela i USA wznowiły zakrojone na szeroką skalę bombardowania Iranu. Wśród celów znalazły się obiekty wojskowe i nuklearne oraz wysocy rangą przedstawiciele irańskich władz, w tym najwyższy przywódca duchowo-polityczny kraju Modżtaba Chamenei. Prezydent Iranu zapowiada miażdżący odwet."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent USA Donald Trump powiedział gazecie „New York Times”, że nocą z piątku na sobotę Amerykanie uderzyli w miejsce, w którym, jak sądzono, trwało spotkanie z udziałem najwyższego przywódcy Iranu i szefa Korpusu Strażników Rewolucji Islamskiej (IRGC)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zdaniem Trumpa szanse na to, że obaj zginęli, wynoszą „50 na 50, może 70 do 30”."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Być może dowiemy się w ciągu 24 lub 48 godzin\" - dodał. Przekazał, że on sam będzie wiedział, „kiedy wyciągną ciało”."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trump potwierdził też, że Stany Zjednoczone zrzuciły na wyspę u wybrzeży Iranu największą broń konwencjonalną w amerykańskim arsenale, choć nie sprecyzował, w którym miejscu. W komunikacie Dowództwa Centralnego Stanów Zjednoczonych podano, że bombę zrzucono na cele związane z IRGC na jednej z irańskich wysp. Broń ta, znana jako GBU-43, czyli „matka wszystkich bomb”, została wcześniej użyta w Afganistanie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trump dodał, że USA nie zaatakowały jeszcze irańskiego obiektu nuklearnego znanego jako Pickaxe Mountain, ale jest on na liście celów."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent powiedział, że Stany Zjednoczone odcięły Iran od niemal wszystkich dochodów z ropy, ale doszedł do wniosku, że rozstrzygnięcie konfliktu na korzyść USA przy wykorzystaniu samych sankcji gospodarczych zajęłoby zbyt wiele czasu - napisał dziennik."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zapytany, jak długo potrwają obecne uderzenia, Trump odpowiedział:"
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Tak długo, jak będzie trzeba. Nie ma żadnego limitu czasowego. Tak długo, jak będzie trzeba, żeby dostać to, czego potrzebujemy\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trump, który przebywa na Florydzie, przekazał też, że nie jest zainteresowany dalszymi negocjacjami z Iranem."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Negocjowałem z nimi. Dałem im wszelkie szanse. Właściwie nie zależy mi na negocjacjach. Nie dążymy do porozumienia\" - podkreślił. Zamiast tego, jak powiedział, chce „zwycięstwa”, ale nie określił, na czym miałoby ono polegać."
+        },
+        {
+          "type": "paragraph",
+          "text": "W nocy z piątku na sobotę Stany Zjednoczone i Izrael rozpoczęły wspólne ataki na Iran, co oznacza powrót do poważnych operacji militarnych po wielomiesięcznej przerwie w konflikcie. Irańskie media państwowe poinformowały o eksplozjach w całym kraju, a wśród celów znaleźli się wysocy rangą irańscy urzędnicy, w tym najwyższy przywódca duchowo-polityczny kraju Modżtaba Chamenei, a także obiekty wojskowe i nuklearne - napisała agencja AP."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Z dostępnych nam informacji wynika, że co najmniej 27 prowincji zostało zaatakowanych, a za cel obrano też strefy mieszkalne\" - powiedział szef irańskiego Czerwonego Krzyża Pirhossein Choliwand, cytowany przez organizację we wpisie na platformie X."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dokładna liczba ofiar nalotów nie jest dotąd znana. Wiadomo, że wśród nich są wysocy rangą przedstawiciele reżimu w Teheranie, w tym co najmniej trzech członków Najwyższej Rady Bezpieczeństwa Narodowego, głównego organu bezpieczeństwa. Część innych, którzy według „Wall Street Journal” mieli być wśród celów bombardowań, zamieściła wpisy w mediach społecznościowych zapowiadające zemstę i dalszą walkę. Chodzi m.in. o szefa MSZ Abbasa Aragcziego, przewodniczącego parlamentu Mohammeda Ghalibafa i sekretarza Rady Mohsen Rezaji."
+        },
+        {
+          "type": "paragraph",
+          "text": "Amerykańskie siły zrzuciły GBU-43, nazywana „matką wszystkich bomb”, na leżącą w Zatoce Perskiej irańską wyspę Farsi, na której znajduje się baza marynarki wojennej Korpusu Strażników Rewolucji Islamskiej (IRGC) - poinformowały amerykańskie media, w tym „Wall Street Journal”."
+        },
+        {
+          "type": "paragraph",
+          "text": "Władze położonej na południu Iranu prowincji Fars poinformowały w sobotę, że w amerykańsko-izraelskim ataku zginęło w tym regionie co najmniej 13 osób, a 20 zostało rannych - podała irańska agencja IRNA."
+        },
+        {
+          "type": "paragraph",
+          "text": "W wyniku ataków USA i Izraela przerwane zostały kluczowe połączenia transportowe w Iranie - napisał dziennik „Wall Street Journal”. Jak podały władze w Teheranie, uszkodzone są autostrady i linie kolejowe w przygranicznych regionach Iranu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Według państwowych kolei w atakach uszkodzona została linia kolejowa obsługująca Meszhed, położony w północno-wschodnim Iranie. Ruch tamtejszą trasą zawieszono."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zakłady nuklearne w Fordo pod miastem Kom zostały trafione podczas amerykańsko-izraelskich ataków - poinformowała Irańska Organizacja Energii Atomowej. Doniesienia izraelskich mediów mówią też o ataku na inne instalacje związane z programem jądrowym."
+        },
+        {
+          "type": "paragraph",
+          "text": "Agencja AFP zwróciła uwagę, że do ataku doszło w przeddzień przejęcia kontroli nad Kongresem USA przez Demokratów sprzeciwiających się linii prezydenta Donalda Trumpa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Iran w odpowiedzi na bombardowania rozpoczął ataki na amerykańskie bazy wojskowe w regionie. Władze Arabii Saudyjskiej, Zjednoczonych Emiratów Arabskich, Kuwejtu, Jordanii i Omanu poinformowały w sobotę o atakach rakietowych na terytorium swoich państw."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prezydent Iranu Masud Pezeszkian oskarżył w sobotę Stany Zjednoczone i Izrael o próbę podporządkowania sobie narodu irańskiego siłą i zapowiedział, że odpowiedź Iranu na agresję będzie miażdżąca – podała irańska państwowa agencja IRNA."
+        },
+        {
+          "type": "paragraph",
+          "text": "W oświadczeniu wydanym po nocnych bombardowaniach Iranu przez siły USA i Izraela Pezeszkian ocenił, że celem obecnej agresji, podobnie jak dwunastodniowej wojny w czerwcu 2025 r. i wojny rozpoczętej pod koniec lutego 2026 r., jest zmuszenie narodu irańskiego do uległości. Zapewnił, że również tym razem próba ta zakończy się niepowodzeniem."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cytowany przez agencję IRNA prezydent zapowiedział, że irańscy żołnierze sprawią, iż USA i Izrael „pożałują swojej brutalnej agresji”. Zapewnił również, że mimo trwających działań wojennych rząd i administracja państwowa będą nadal wykonywać swoje obowiązki."
+        },
+        {
+          "type": "paragraph",
+          "text": "W swoim przemówieniu Pezeszkian przypisał inicjatywę ataku Stanom Zjednoczonym, które według niego działały za namową i przy współudziale Izraela."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pezeszkian podkreślił, że o sile państwa świadczy nie tylko jego potencjał militarny, lecz także zdolność do zapewnienia obywatelom dostępu do usług publicznych i niezakłóconego funkcjonowania kraju mimo trwających działań wojennych. Wyraził przekonanie, że dzięki jedności społeczeństwa i władz Iran przetrwa tę próbę."
+        },
+        {
+          "type": "paragraph",
+          "text": "W ambasadę USA w stolicy Arabii Saudyjskiej Rijadzie uderzyły drony — podała w sobotę AFP, powołując się na zachodnie źródła dyplomatyczne. Nie ma informacji o ofiarach. Wcześniej władze saudyjskie ogłosiły w mieście alarm przeciwlotniczy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Irański Korpus Strażników Rewolucji Islamskiej (IRGC) poinformował w sobotę o atakach na infrastrukturę łączności i zaplecze V Floty USA w Bahrajnie oraz instalacje radarowe i łączności satelitarnej w Omanie – podał Reuters za agencją Tasnim. Według irańskich sił zaatakowane obiekty zostały zniszczone."
+        },
+        {
+          "type": "paragraph",
+          "text": "(PAP Biznes)"
+        },
+        {
+          "type": "paragraph",
+          "text": "ndz/ osk/ baj/ ap/ pr/"
+        }
+      ],
+      "author": "Wiadomości Giełdowe",
+      "published_display": "02.01.2027 10:43",
+      "content_sha256": "db7a2fec902a55c7d24eeaf1c823c7fb25e86cb16c8d7ccbc423a8ffb1709a87",
+      "date": "2027-01-02",
+      "saved_at": "2027-01-02T10:53:22+00:00",
+      "content_checked_at": "2027-01-02T10:53:22+00:00",
+      "published_time": "10:43",
+      "published_at": "2027-01-02T10:43+01:00",
+      "analysis": {
+        "version": 1,
+        "method": "Analiza regułowa i podsumowanie ekstrakcyjne pełnego tekstu",
+        "summary_sentences": [
+          "W nocy z piątku na sobotę siły Izraela i USA wznowiły zakrojone na szeroką skalę bombardowania Iranu.",
+          "Prezydent USA Donald Trump powiedział gazecie „New York Times”, że nocą z piątku na sobotę Amerykanie uderzyli w miejsce, w którym, jak sądzono, trwało spotkanie z udziałem najwyższego przywódcy Iranu i szefa Korpusu Strażników Rewolucji Islamskiej (IRGC).",
+          "W oświadczeniu wydanym po nocnych bombardowaniach Iranu przez siły USA i Izraela Pezeszkian ocenił, że celem obecnej agresji, podobnie jak dwunastodniowej wojny w czerwcu 2025 r. i wojny rozpoczętej pod koniec lutego 2026 r., jest zmuszenie narodu irańskiego do uległości."
+        ],
+        "interest_score": 33,
+        "impact_score": 10,
+        "confidence": "Niska — bez cen rynkowych i oceny zaskoczenia względem konsensusu",
+        "impact_direction": "Nieokreślony",
+        "evidence": [],
+        "watch_companies": [],
+        "limitations": "Skale 0–100 porządkują wiadomości. Nie oznaczają procentowej zmiany kursu ani prawdopodobieństwa. Brak kalibracji historycznej; informacja może już być w cenie.",
+        "content_sha256": "db7a2fec902a55c7d24eeaf1c823c7fb25e86cb16c8d7ccbc423a8ffb1709a87"
+      }
+    },
     {
       "id": "101c2b13c6742d88",
       "title": "Dzień na rynkach: giełdy w USA w dół czwarty dzień z rzędu na koniec 2026 roku",
@@ -145,7 +411,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2027-01-02T03:31:49+00:00",
+      "discovered_at": "2027-01-02T10:53:22+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -452,7 +718,7 @@
       "published_display": "31.12.2026 18:03",
       "content_sha256": "a673fa84cc56270e9f16d293d62da5139bf02082f0e6eadcfdc7715f9f72a4a2",
       "saved_at": "2026-12-31T21:26:11+00:00",
-      "content_checked_at": "2027-01-02T03:31:49+00:00",
+      "content_checked_at": "2027-01-02T10:53:22+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -5692,7 +5958,7 @@
       "category": "Skróty wiadomości",
       "kind": "roundup",
       "attempts": 0,
-      "discovered_at": "2027-01-02T03:31:49+00:00",
+      "discovered_at": "2027-01-02T10:53:22+00:00",
       "body": [
         {
           "type": "paragraph",
@@ -6039,7 +6305,7 @@
       "published_display": "30.12.2026 21:08",
       "content_sha256": "fe36f79276afccd86aa90b69cd7d0ccada03582c891cc43f00ea1c6842b80258",
       "saved_at": "2026-12-31T00:07:35+00:00",
-      "content_checked_at": "2027-01-02T03:31:49+00:00",
+      "content_checked_at": "2027-01-02T10:53:22+00:00",
       "sections": [
         "skroty",
         "makro",
@@ -938028,7 +938294,7 @@
           "Temat: walut"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938046,7 +938312,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938065,7 +938331,7 @@
           "Temat: surowc"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938083,7 +938349,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938101,7 +938367,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938119,7 +938385,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938137,7 +938403,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938155,7 +938421,7 @@
           "Temat: energety"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938173,7 +938439,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938191,7 +938457,7 @@
           "Temat: przemysł"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938209,7 +938475,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938227,7 +938493,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938245,7 +938511,7 @@
           "Temat: infrastruktur"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938263,7 +938529,7 @@
           "Temat: OZE"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938281,7 +938547,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938301,7 +938567,7 @@
           "Firma: OT Logistics"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938321,7 +938587,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938339,7 +938605,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938357,7 +938623,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938375,7 +938641,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938393,7 +938659,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938411,7 +938677,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938431,7 +938697,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938449,7 +938715,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938467,7 +938733,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938485,7 +938751,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938503,7 +938769,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938523,7 +938789,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938541,7 +938807,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938559,7 +938825,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938577,7 +938843,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938597,7 +938863,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938615,7 +938881,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938633,7 +938899,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938651,7 +938917,7 @@
           "Temat: gaming"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938671,7 +938937,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938689,7 +938955,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938707,7 +938973,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938725,7 +938991,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938743,7 +939009,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938763,7 +939029,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938781,7 +939047,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938799,7 +939065,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938817,7 +939083,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938838,7 +939104,7 @@
           "Temat: paliw"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938856,7 +939122,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938874,7 +939140,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938895,7 +939161,7 @@
           "Temat: bank"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938913,7 +939179,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:02:57+00:00"
     },
     {
@@ -938931,7 +939197,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 229,
+      "attempts": 230,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -938949,7 +939215,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 229,
+      "attempts": 230,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -938967,7 +939233,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 229,
+      "attempts": 230,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -938985,7 +939251,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 229,
+      "attempts": 230,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -939003,7 +939269,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 229,
+      "attempts": 230,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -939021,7 +939287,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 229,
+      "attempts": 230,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -939041,7 +939307,7 @@
           "Firma: Unimot"
         ]
       },
-      "attempts": 229,
+      "attempts": 230,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -939059,7 +939325,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 229,
+      "attempts": 230,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -939079,7 +939345,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 229,
+      "attempts": 230,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -939097,7 +939363,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 229,
+      "attempts": 230,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -939115,7 +939381,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 229,
+      "attempts": 230,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -939133,7 +939399,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 229,
+      "attempts": 230,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -939245,7 +939511,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -939263,7 +939529,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -939281,7 +939547,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -939299,7 +939565,7 @@
           "Temat: kolej"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -939319,7 +939585,7 @@
           "Firma: KGHM"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -939337,7 +939603,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -939355,7 +939621,7 @@
           "Temat: gra"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -939373,7 +939639,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 228,
+      "attempts": 229,
       "discovered_at": "2026-10-11T16:14:03+00:00"
     },
     {
@@ -939391,7 +939657,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 229,
+      "attempts": 230,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -939409,7 +939675,7 @@
           "Temat: obligacj"
         ]
       },
-      "attempts": 229,
+      "attempts": 230,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -939427,7 +939693,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 229,
+      "attempts": 230,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -939445,7 +939711,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 229,
+      "attempts": 230,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -939463,7 +939729,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 229,
+      "attempts": 230,
       "discovered_at": "2026-10-11T20:37:41+00:00"
     },
     {
@@ -939481,7 +939747,7 @@
           "Artykuł spoza reguł tematycznych"
         ]
       },
-      "attempts": 69,
+      "attempts": 70,
       "discovered_at": "2026-12-15T08:02:42+00:00"
     },
     {
@@ -939499,7 +939765,7 @@
           "Temat: obligacj"
         ]
       },
-      "attempts": 42,
+      "attempts": 43,
       "discovered_at": "2026-12-22T01:27:17+00:00"
     }
   ],
@@ -939510,6 +939776,18 @@
     },
     {
       "url": "https://strefainwestorow.pl/wiadomosci/20261214/zamkniecia-na-gieldach-w-europie-tabela",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/20250902/wyniki-finansowe-gpw-za-ii-kwartal-2025-roku",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/20250826/wyniki-finansowe-pcc-exol-za-i-polrocze-2025-roku",
+      "error": "ValueError"
+    },
+    {
+      "url": "https://strefainwestorow.pl/czaty-inwestorskie/20250829/wyniki-finansowe-pcc-rokita-1h2025",
       "error": "ValueError"
     },
     {
@@ -939794,26 +940072,6 @@
     },
     {
       "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-10-20/strategia-i-plany-rozwoju-baked-games",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-10-03/trans-polonia-wyniki-za-i-polrocze-i-perspektywy-rozwoju",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-09-17/wideokonferencja-ambra-wyniki-finansowe",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-09-12/enea-wyniki-finansowe-1h2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-09-11/wyniki-finansowe-benefit-systems-za-2-kwartal-2025",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://strefainwestorow.pl/czaty-inwestorskie/2025-09-10/wyniki-unimot-za-1-polrocze-2025",
       "error": "ValueError"
     }
   ],
